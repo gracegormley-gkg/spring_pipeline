@@ -388,6 +388,159 @@ def _create_message(client, kwargs: dict, *, stream: bool):
         return s.get_final_message()
 
 
+# --- Claude Code CLI backend --------------------------------------------------
+# LLM_BACKEND=claude_cli sends every call through `claude -p` (Claude Code's
+# headless mode) instead of the SDK, so calls draw on the logged-in Claude plan
+# rather than a Bedrock or API key. Same prompts, same pinned model versions
+# (the Bedrock ids are mapped to first-party ids below), same retry loop, same
+# usage records -- `cost_usd` becomes a list-price notional figure, not a bill.
+#
+# What differs from the SDK path, measured 2026-11-18 on Claude Code 2.1.327:
+#   - temperature cannot be set. The CLI has no flag for it. Opus already
+#     ignored it; on Sonnet the default applies, so a RE_EXTRACT retry is a
+#     plain resample. Every usage record says `temperature_applied: False`.
+#   - each call carries ~700-1,000 input tokens of CLI overhead on top of the
+#     pipeline's own prompt, even with the system prompt replaced.
+#   - `max_tokens` is enforced through CLAUDE_CODE_MAX_OUTPUT_TOKENS, and
+#     thinking is switched off (MAX_THINKING_TOKENS=0) to match the SDK calls,
+#     which never asked for it.
+# Isolation: no tools, no MCP servers, no slash commands, no user/project
+# settings (so no hooks), no saved session, an empty working directory (so no
+# CLAUDE.md), and the pipeline's system prompt replaces Claude Code's. Bedrock
+# and API-key variables are stripped from the child's environment so it cannot
+# silently bill a key instead of the plan.
+
+CLI_BACKEND = "claude_cli"
+CLI_BINARY_ENV = "CLAUDE_CLI_BIN"
+# Whole-call timeout. Unlike the SDK's inter-chunk timeout this bounds the full
+# response, and the M2 reduce call (up to 24k output tokens on Opus) can take
+# several minutes on its own.
+CLI_TIMEOUT_S = float(os.environ.get("CLAUDE_CLI_TIMEOUT_S", "1200"))
+_CLI_STRIPPED_ENV = (
+    "AWS_BEARER_TOKEN_BEDROCK",
+    "CLAUDE_CODE_USE_BEDROCK",
+    "CLAUDE_CODE_USE_VERTEX",
+    "ANTHROPIC_API_KEY",
+    "ANTHROPIC_AUTH_TOKEN",
+)
+_cli_workdir: Optional[str] = None
+_cli_workdir_lock = threading.Lock()
+
+
+def backend() -> str:
+    """'sdk' (Bedrock / API key, the default) or 'claude_cli'. Read per call."""
+    value = os.environ.get("LLM_BACKEND", "sdk").strip().lower() or "sdk"
+    if value not in ("sdk", CLI_BACKEND):
+        raise RuntimeError(f"LLM_BACKEND must be 'sdk' or '{CLI_BACKEND}', got {value!r}")
+    return value
+
+
+def cli_model_id(model: str) -> str:
+    """
+    Map a Bedrock inference-profile id to the first-party id the CLI takes.
+
+        us.anthropic.claude-sonnet-4-6                -> claude-sonnet-4-6
+        us.anthropic.claude-haiku-4-5-20251001-v1:0   -> claude-haiku-4-5-20251001
+    """
+    m = model.strip()
+    for prefix in ("us.", "eu.", "apac.", "global."):
+        if m.startswith(prefix):
+            m = m[len(prefix):]
+            break
+    if m.startswith("anthropic."):
+        m = m[len("anthropic."):]
+    if "-v" in m and ":" in m:
+        m = m[: m.rindex("-v")]
+    return m
+
+
+class CLIError(RuntimeError):
+    """A `claude -p` call that returned an error. Carries the API status if any."""
+
+    def __init__(self, message: str, status_code: Optional[int] = None):
+        super().__init__(message)
+        self.status_code = status_code
+
+
+def _cli_dir() -> str:
+    global _cli_workdir
+    with _cli_workdir_lock:
+        if _cli_workdir is None:
+            import tempfile
+
+            _cli_workdir = tempfile.mkdtemp(prefix="eis_claude_cli_")
+        return _cli_workdir
+
+
+def _cli_create_message(model: str, system: str, user: str, *, max_tokens: int):
+    """One `claude -p` call, returned in the SDK message shape call_with_usage reads."""
+    import subprocess
+    import tempfile
+    from types import SimpleNamespace
+
+    workdir = _cli_dir()
+    # The system prompt goes through a file and the user turn through stdin: a
+    # single argv string is capped at 128 KiB on Linux, and chunks exceed that.
+    with tempfile.NamedTemporaryFile(
+        "w", dir=workdir, suffix=".system.txt", delete=False, encoding="utf-8"
+    ) as fh:
+        fh.write(system)
+        system_file = fh.name
+    env = {k: v for k, v in os.environ.items() if k not in _CLI_STRIPPED_ENV}
+    env["CLAUDE_CODE_MAX_OUTPUT_TOKENS"] = str(max_tokens)
+    env["MAX_THINKING_TOKENS"] = "0"
+    cmd = [
+        os.environ.get(CLI_BINARY_ENV, "claude"), "-p",
+        "--model", cli_model_id(model),
+        "--system-prompt-file", system_file,
+        "--tools", "",
+        "--strict-mcp-config",
+        "--disable-slash-commands",
+        "--no-session-persistence",
+        "--setting-sources", "",
+        "--output-format", "json",
+    ]
+    try:
+        proc = subprocess.run(
+            cmd, input=user, capture_output=True, text=True, cwd=workdir,
+            env=env, timeout=CLI_TIMEOUT_S,
+        )
+    except subprocess.TimeoutExpired as e:
+        raise TimeoutError(f"claude -p exceeded {CLI_TIMEOUT_S:.0f}s") from e
+    finally:
+        try:
+            os.unlink(system_file)
+        except OSError:
+            pass
+
+    try:
+        out = json.loads(proc.stdout)
+    except json.JSONDecodeError:
+        detail = (proc.stderr or proc.stdout or "").strip()[:500]
+        raise CLIError(f"claude -p exited {proc.returncode} without JSON: {detail}")
+
+    if out.get("is_error"):
+        status = out.get("api_error_status")
+        raise CLIError(
+            f"claude -p error ({out.get('subtype')}, status={status}): "
+            f"{str(out.get('result'))[:500]}",
+            status_code=int(status) if isinstance(status, (int, str)) and str(status).isdigit() else None,
+        )
+
+    u = out.get("usage") or {}
+    usage = SimpleNamespace(
+        input_tokens=u.get("input_tokens", 0),
+        output_tokens=u.get("output_tokens", 0),
+        cache_creation_input_tokens=u.get("cache_creation_input_tokens", 0),
+        cache_read_input_tokens=u.get("cache_read_input_tokens", 0),
+    )
+    return SimpleNamespace(
+        content=[SimpleNamespace(type="text", text=out.get("result") or "")],
+        usage=usage,
+        stop_reason=out.get("stop_reason"),
+    )
+
+
 # --- Temperature override ---------------------------------------------------
 # None means "use whatever the call site asked for".
 #
@@ -444,7 +597,8 @@ def call_with_usage(
     should leave it on, because a truncated object is unrecoverable and the
     resulting error otherwise points at the wrong culprit.
     """
-    client = _get_client()
+    use_cli = backend() == CLI_BACKEND
+    client = None if use_cli else _get_client()
     last_exc: Optional[Exception] = None
     omit_temperature = "opus" in model.lower()
     use_stream = (
@@ -460,7 +614,10 @@ def call_with_usage(
             )
             if not omit_temperature:
                 kwargs["temperature"] = effective_temperature(temperature)
-            resp = _create_message(client, kwargs, stream=use_stream)
+            if use_cli:
+                resp = _cli_create_message(model, system, user, max_tokens=max_tokens)
+            else:
+                resp = _create_message(client, kwargs, stream=use_stream)
             text = "".join(
                 getattr(b, "text", "") for b in resp.content
                 if getattr(b, "type", "") == "text"
@@ -473,6 +630,9 @@ def call_with_usage(
             # the 6,000 budget it replaced was also believed to be ample until it
             # truncated 4 of 8 documents.
             usage["max_tokens"] = max_tokens
+            usage["backend"] = CLI_BACKEND if use_cli else "sdk"
+            if use_cli:
+                usage["temperature_applied"] = False
             usage["output_headroom"] = (
                 round(1.0 - (usage.get("output_tokens", 0) / max_tokens), 4)
                 if max_tokens

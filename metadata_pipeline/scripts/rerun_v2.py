@@ -115,14 +115,22 @@ def check() -> bool:
            f"{len(dirty)} changed file(s)" if dirty else "")
 
     # Credentials: present, never printed.
-    has_bedrock = bool(os.environ.get("AWS_BEARER_TOKEN_BEDROCK"))
-    has_api = bool(os.environ.get("ANTHROPIC_API_KEY"))
-    region = os.environ.get("AWS_REGION") or os.environ.get("AWS_DEFAULT_REGION") or "us-east-1"
-    report(has_bedrock or has_api, "model credentials set",
-           "Bedrock key" if has_bedrock else ("Anthropic API key" if has_api
-           else "add AWS_BEARER_TOKEN_BEDROCK to spring_pipeline/.env"))
-    if has_bedrock:
-        report(region.startswith("us-"), "AWS region is a US region", region)
+    if llm.backend() == llm.CLI_BACKEND:
+        # Calls go through `claude -p` on the logged-in Claude plan; `ping`
+        # proves the login and the pinned model ids actually work.
+        cli = shutil.which(os.environ.get(llm.CLI_BINARY_ENV, "claude"))
+        report(bool(cli), "model backend is claude_cli (Claude plan, no Bedrock)",
+               cli or "`claude` not on PATH; install Claude Code or set CLAUDE_CLI_BIN")
+    else:
+        has_bedrock = bool(os.environ.get("AWS_BEARER_TOKEN_BEDROCK"))
+        has_api = bool(os.environ.get("ANTHROPIC_API_KEY"))
+        region = os.environ.get("AWS_REGION") or os.environ.get("AWS_DEFAULT_REGION") or "us-east-1"
+        report(has_bedrock or has_api, "model credentials set",
+               "Bedrock key" if has_bedrock else ("Anthropic API key" if has_api
+               else "add AWS_BEARER_TOKEN_BEDROCK to spring_pipeline/.env, "
+                    "or set LLM_BACKEND=claude_cli"))
+        if has_bedrock:
+            report(region.startswith("us-"), "AWS region is a US region", region)
 
     # Libraries. Without shapely the location containment check returns False
     # instead of raising, so the wrong interpreter degrades `location` silently.

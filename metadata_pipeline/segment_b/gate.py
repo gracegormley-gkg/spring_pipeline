@@ -1560,6 +1560,8 @@ def build_manifest(
         "artifact_stage": stage,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "code_version": code_version(),
+        # "sdk" (Bedrock / API key) or "claude_cli" (`claude -p` on a Claude plan).
+        "llm_backend": os.environ.get("LLM_BACKEND", "sdk").strip().lower() or "sdk",
         "plan_ref": "MCAL_PLAN 3.12",
         "schema_keys": list(MANIFEST_REQUIRED_KEYS),
         "n_fields": len(fields),
