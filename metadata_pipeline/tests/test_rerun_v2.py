@@ -101,3 +101,26 @@ class TestResume:
     def test_each_record_carries_the_commit(self, rerun):
         rerun._run(["a"], "t", max_usd=None)
         assert _records(rerun, "t")[0]["commit"] == "a" * 40
+
+
+class TestConsecutiveFailures:
+    """A plan usage limit or expired login fails every document; stop early."""
+
+    def test_two_failures_in_a_row_stop_the_batch(self, rerun):
+        rerun.fail = {"b", "c", "d"}
+        summary = rerun._run(["a", "b", "c", "d", "e"], "t", max_usd=None)
+        assert rerun.calls == ["a", "b", "c"]
+        assert summary["n_ok"] == 1
+        errors = {d["doc_id"]: d.get("error") for d in summary["docs"]}
+        assert errors["d"].startswith("not run")
+
+    def test_a_success_resets_the_count(self, rerun):
+        rerun.fail = {"b", "d"}
+        summary = rerun._run(["a", "b", "c", "d", "e"], "t", max_usd=None)
+        assert rerun.calls == ["a", "b", "c", "d", "e"]
+        assert summary["n_ok"] == 3
+
+    def test_zero_disables_the_stop(self, rerun):
+        rerun.fail = {"a", "b", "c"}
+        rerun._run(["a", "b", "c"], "t", max_usd=None, max_consecutive_failures=0)
+        assert rerun.calls == ["a", "b", "c"]

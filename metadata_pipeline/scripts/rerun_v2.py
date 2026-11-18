@@ -85,8 +85,15 @@ PROGRESS_DIR = OUT / "_progress"
 # --- check ------------------------------------------------------------------
 
 
-def check() -> bool:
-    """Free preflight. Prints one line per check; True if all pass."""
+def check(allow_reduced_geocoder: bool = False) -> bool:
+    """
+    Free preflight. Prints one line per check; True if all pass.
+
+    `allow_reduced_geocoder` accepts a reduced geocoder stack (one of GNIS,
+    PAD-US or MAPBOX_TOKEN missing). The run is still valid, but every
+    document's `location` field is force-gated to HUMAN_REVIEW and the location
+    bucket gets no calibration data from it -- as in the v1 batch.
+    """
     ok = True
 
     def report(passed: bool, label: str, detail: str = "") -> None:
@@ -148,8 +155,13 @@ def check() -> bool:
     # Extractor settings the calibration depends on.
     import config as segment_a_config
     report(segment_a_config.SUMMARY_MAP_MODEL == "sonnet", "summary map model is sonnet")
-    stack = settings.geocoder_precheck()["stack"]
-    report(stack == "full", "geocoder stack is full", stack)
+    pre = settings.geocoder_precheck()
+    stack = pre["stack"]
+    if stack != "full" and allow_reduced_geocoder:
+        print(f"  [ok] geocoder stack is {stack}, allowed by --allow-reduced-geocoder "
+              f"(missing {', '.join(pre['missing'])}; location will be force-gated)")
+    else:
+        report(stack == "full", "geocoder stack is full", stack)
 
     # Inputs: every document loads.
     missing = []
@@ -193,6 +205,8 @@ def ping() -> bool:
 
 # --- runs -------------------------------------------------------------------
 
+MAX_CONSECUTIVE_FAILURES = 2
+
 
 def _archive_v1_summary() -> None:
     src, dst = OUT / "batch_summary.json", OUT / "batch_summary.v1.json"
@@ -222,6 +236,7 @@ def _run(
     batch_id: str,
     max_usd: float | None,
     max_hours: float | None = None,
+    max_consecutive_failures: int | None = None,
 ) -> dict:
     """
     Run `doc_ids` one at a time, resumably.
@@ -235,6 +250,12 @@ def _run(
     `max_hours` stops starting new documents once this invocation has run that
     long, so a run against a degraded endpoint ends instead of grinding on. Like
     the budget cap, it is checked between documents: the one in flight finishes.
+
+    `max_consecutive_failures` (default MAX_CONSECUTIVE_FAILURES) stops the
+    batch after that many documents in a row fail: past that point the cause is
+    almost always the endpoint or the account (a rate or plan usage limit, an
+    expired login), not the documents, and carrying on fails every remaining
+    document after spending on each. Pass 0 to disable.
 
     Resuming is refused if the code changed since the earlier attempts: a batch
     whose documents came from two commits does not describe one extractor.
@@ -258,7 +279,14 @@ def _run(
 
     stage = segb.critic_mod.resolve_stage(None)
     todo = [d for d in doc_ids if d not in done]
+    if max_consecutive_failures is None:
+        max_consecutive_failures = MAX_CONSECUTIVE_FAILURES
+    failed_in_a_row = 0
     for i, doc_id in enumerate(todo, 1):
+        if max_consecutive_failures and failed_in_a_row >= max_consecutive_failures:
+            print(f"{failed_in_a_row} documents failed in a row; stopping before {doc_id}. "
+                  f"Check the log, fix the cause, and rerun the same command to continue.")
+            break
         if max_usd is not None and spent >= max_usd:
             print(f"Budget cap ${max_usd:.2f} reached (${spent:.2f} spent); "
                   f"stopping before {doc_id}. Raise --max-usd and rerun to continue.")
@@ -280,6 +308,7 @@ def _run(
         with path.open("a", encoding="utf-8") as fh:
             fh.write(json.dumps(record, default=str) + "\n")
         spent += _cost(record)
+        failed_in_a_row = failed_in_a_row + 1 if record.get("error") else 0
 
     latest = _latest_per_doc(_read_progress(batch_id))
     docs = [latest.get(d) or {"doc_id": d, "error": "not run: budget or time limit"}
@@ -366,6 +395,10 @@ def run_all(max_usd: float, max_hours: float) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument(
+        "--allow-reduced-geocoder", action="store_true",
+        help="run without the full geocoder stack; location is force-gated to review",
+    )
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check", help="free preflight")
     sub.add_parser("ping", help="one tiny call to Sonnet and Opus (~$0.01)")
@@ -387,9 +420,10 @@ def main() -> int:
         handler.setFormatter(logging.Formatter(fmt))
         logging.getLogger().addHandler(handler)
 
+    allow = args.allow_reduced_geocoder
     if args.cmd == "check":
-        return 0 if check() else 1
-    if not check():
+        return 0 if check(allow) else 1
+    if not check(allow):
         return 1
     if args.cmd == "ping":
         return 0 if ping() else 1
