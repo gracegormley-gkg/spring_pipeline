@@ -1,0 +1,122 @@
+{
+  "title": {
+    "value": "Los Angeles regional core transit system improvements alternatives analysis : environmental impact statement.",
+    "confidence": "high",
+    "sources": [
+      "inventory index (MARC 245$ab)"
+    ]
+  },
+  "year": {
+    "value": 1979,
+    "confidence": "high",
+    "sources": [
+      "NUL",
+      "regex (first 3 pages)"
+    ],
+    "note": "NUL=1980 disagrees with regex=1979 \u2014 flag",
+    "adjudication": {
+      "year": 1979,
+      "source_type": "cover",
+      "confidence": "high",
+      "candidates": [
+        {
+          "year": 1979,
+          "count": 1,
+          "pages": [
+            1
+          ],
+          "source_types": [
+            "cover"
+          ],
+          "best_source": "cover"
+        },
+        {
+          "year": 2023,
+          "count": 1,
+          "pages": [
+            1
+          ],
+          "source_types": [
+            "cover"
+          ],
+          "best_source": "cover"
+        },
+        {
+          "year": 1974,
+          "count": 1,
+          "pages": [
+            4
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        },
+        {
+          "year": 1975,
+          "count": 1,
+          "pages": [
+            4
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        },
+        {
+          "year": 1977,
+          "count": 1,
+          "pages": [
+            28
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        },
+        {
+          "year": 1990,
+          "count": 1,
+          "pages": [
+            28
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        }
+      ],
+      "evidence_quote": "ON ADMINISTRATION in cooperation with SOUTHERN CALIFORNIA RAPID TRANSIT DISTRICT April, 1979 Draft Environmental Impact Statement/Environmental Impact Report pursuant to Section 102(",
+      "note": "modal_candidate_was_2023; disagrees_with_m1:1980; The cover page explicitly states April, 1979; the '2023' candidate is a document identifier (79-09/23), not a year."
+    },
+    "m1_value": 1980,
+    "source_type": "cover"
+  },
+  "eis_type": {
+    "value": "Draft",
+    "confidence": "high",
+    "sources": [
+      "regex (first page)",
+      "Sonnet (first 2 pages)"
+    ],
+    "evidence": "DRAFT ALTERNATIVES ANALYSIS/ENVIRONMENTAL IMPACT STATEMENT",
+    "regex_hits": [
+      {
+        "label": "Draft",
+        "offset": 312,
+        "matched": "Draft Environmental Impact Statement"
+      }
+    ],
+    "regex_label": "Draft",
+    "selection_rule": "earliest match in first page"
+  },
+  "lead_agency": {
+    "value": [
+      "Urban Mass Transportation Administration"
+    ],
+    "confidence": "high",
+    "sources": [
+      "NUL"
+    ]
+  }
+}

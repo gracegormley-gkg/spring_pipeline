@@ -15,7 +15,7 @@
     "verdict": "PASS_WITH_NOTE",
     "verdict_before_override": null,
     "failure_tag": null,
-    "note": "The cover page (page 1) reads 'FINAL ENVIRONMENTAL STATEMENT / Proposed / ENDANGERED SPECIES CONSERVATION ACT OF 1973', with no mention of 'incomplete appendices'. The parenthetical '(incomplete appendices)' in the extracted title appears to be catalogue metadata describing the physical state of this copy rather than text from the cover page itself. This is a minor discrepancy but does not affect ",
+    "note": "The cover page (PAGE 1) reads 'FINAL ENVIRONMENTAL STATEMENT / Proposed / ENDANGERED SPECIES CONSERVATION ACT OF 1973'. The extracted title includes '(incomplete appendices)' which does not appear on the cover page or in the cited pages. This qualifier may be a catalogue-level annotation rather than part of the document's own title. The core title matches the cover page. No failure tag fits precis",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [
@@ -51,7 +51,7 @@
     "bucket": "M1",
     "overrides": [],
     "notes": [
-      "The cover page (page 1) reads 'FINAL ENVIRONMENTAL STATEMENT / Proposed / ENDANGERED SPECIES CONSERVATION ACT OF 1973', with no mention of 'incomplete appendices'. The parenthetical '(incomplete appendices)' in the extracted title appears to be catalogue metadata describing the physical state of this copy rather than text from the cover page itself. This is a minor discrepancy but does not affect "
+      "The cover page (PAGE 1) reads 'FINAL ENVIRONMENTAL STATEMENT / Proposed / ENDANGERED SPECIES CONSERVATION ACT OF 1973'. The extracted title includes '(incomplete appendices)' which does not appear on the cover page or in the cited pages. This qualifier may be a catalogue-level annotation rather than part of the document's own title. The core title matches the cover page. No failure tag fits precis"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
@@ -76,16 +76,20 @@
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 3950,
-      "output_tokens": 270,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 3,
+      "output_tokens": 273,
+      "cache_creation_input_tokens": 1936,
+      "cache_read_input_tokens": 2688,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8635
     },
     "empty_but_valid": false,
     "extraction_missing": false
   },
   "year": {
-    "evidence_quote": "Final: AUG 7 1973",
+    "evidence_quote": "AUG 7 1973",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
@@ -102,7 +106,7 @@
     "verdict": "PASS",
     "verdict_before_override": null,
     "failure_tag": null,
-    "note": "The final statement date 'AUG 7 1973' appears on page 4 (transmittal/summary section) and also on page 1 (cover). The year 1973 is clearly supported and unambiguous.",
+    "note": "The date 'AUG 7 1973' appears on page 1 as a signature/approval date and is confirmed on page 4 as the Final statement date forwarded to CEQ. The source_type 'signature' is appropriate. No higher-priority date conflicts with 1973. OCR digits are unambiguous.",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [
@@ -113,12 +117,12 @@
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 4,
+      "coverage": null,
+      "matched_page": 1,
       "normalized_match_span": [
-        4,
-        149,
-        165
+        1,
+        283,
+        293
       ],
       "pages_searched": [
         1,
@@ -133,13 +137,13 @@
         "1973"
       ],
       "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
+      "reason": "partial_ratio=100.0 coverage=n/a"
     },
     "field": "year",
     "bucket": "M1",
     "overrides": [],
     "notes": [
-      "The final statement date 'AUG 7 1973' appears on page 4 (transmittal/summary section) and also on page 1 (cover). The year 1973 is clearly supported and unambiguous."
+      "The date 'AUG 7 1973' appears on page 1 as a signature/approval date and is confirmed on page 4 as the Final statement date forwarded to CEQ. The source_type 'signature' is appropriate. No higher-priority date conflicts with 1973. OCR digits are unambiguous."
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
@@ -164,10 +168,14 @@
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 4217,
-      "output_tokens": 224,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 3,
+      "output_tokens": 243,
+      "cache_creation_input_tokens": 1916,
+      "cache_read_input_tokens": 2975,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8785
     },
     "empty_but_valid": false,
     "extraction_missing": false
@@ -247,10 +255,14 @@
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 4078,
+      "input_tokens": 3,
       "output_tokens": 173,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "cache_creation_input_tokens": 1920,
+      "cache_read_input_tokens": 2832,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.9135
     },
     "empty_but_valid": false,
     "extraction_missing": false
@@ -271,7 +283,7 @@
     "verdict": "PASS_WITH_NOTE",
     "verdict_before_override": null,
     "failure_tag": "T05_commenter_mislabeled_as_cooperator",
-    "note": "Page 2 presents 'Department of the Interior, Bureau of Sport Fisheries and Wildlife' as a single combined preparer/lead entity. The Bureau of Sport Fisheries and Wildlife is a sub-agency of the Department of the Interior, not a separate co-lead agency. The document does not designate them as joint leads; rather, the Bureau prepared the statement on behalf of the Department. Listing them as two sep",
+    "note": "Page 2 reads 'Department of the Interior, Bureau of Sport Fisheries and Wildlife' as a single joint entry in the summary header, and page 1 similarly shows the Bureau as the preparer under the Department. The document does not formally designate two separate joint lead agencies; rather, the Bureau of Sport Fisheries and Wildlife is a sub-agency within the Department of the Interior acting as the o",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [
@@ -305,7 +317,7 @@
     "bucket": "M1",
     "overrides": [],
     "notes": [
-      "Page 2 presents 'Department of the Interior, Bureau of Sport Fisheries and Wildlife' as a single combined preparer/lead entity. The Bureau of Sport Fisheries and Wildlife is a sub-agency of the Department of the Interior, not a separate co-lead agency. The document does not designate them as joint leads; rather, the Bureau prepared the statement on behalf of the Department. Listing them as two sep"
+      "Page 2 reads 'Department of the Interior, Bureau of Sport Fisheries and Wildlife' as a single joint entry in the summary header, and page 1 similarly shows the Bureau as the preparer under the Department. The document does not formally designate two separate joint lead agencies; rather, the Bureau of Sport Fisheries and Wildlife is a sub-agency within the Department of the Interior acting as the o"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
@@ -330,10 +342,14 @@
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 4024,
-      "output_tokens": 294,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 3,
+      "output_tokens": 343,
+      "cache_creation_input_tokens": 1939,
+      "cache_read_input_tokens": 2759,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8285
     },
     "empty_but_valid": false,
     "extraction_missing": false
@@ -342,32 +358,31 @@
     "evidence_quote": "An estimated 10 species would become extinct within 10 years and possibly 25 or 30 species in 20 years.",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
+      "Q2": "no",
+      "Q3": "no",
       "Q4": "yes",
       "Q5": "no",
-      "Q6a": "yes",
+      "Q6a": "no",
       "Q6b": "yes",
       "Q7": "no",
       "Q8": "yes"
     },
-    "verdict": "PASS",
+    "verdict": "RE_EXTRACT",
     "verdict_before_override": null,
-    "failure_tag": null,
-    "note": "All major claims verify against cited pages. The bill description (p.2), the six alternatives (p.3), the Devil's Hole pupfish and Puerto Rican parrot examples (pp.35,49), the extinction estimates for Alternative 6 (p.71), the penalty figures of $10,000/$20,000 (p.2), the state objectors and supporters (pp.129,131,133,145), and the Florida Audubon Society's objection to Commerce jurisdiction (p.96)",
+    "failure_tag": "T03_outside_text_fabrication",
+    "note": "Multiple claims in the extracted value are not supported by the cited pages: (1) The claim that 'about 80 percent of U.S. Red Book species are geographically isolated, while the remaining 20 percent are wide-ranging species whose recovery could reshape grasslands, forests, and deserts' \u2014 no such 80/20 percentage breakdown appears anywhere in the cited pages. The document discusses geographically i",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [
       2,
       3,
-      8,
-      35,
-      49,
-      56,
+      7,
+      9,
+      40,
       71,
-      96,
-      131,
-      145
+      82,
+      98,
+      243
     ],
     "quote_check": {
       "verified": "yes",
@@ -390,41 +405,32 @@
         8,
         9,
         10,
-        33,
-        34,
-        35,
-        36,
-        37,
-        47,
-        48,
-        49,
-        50,
-        51,
-        54,
-        55,
-        56,
-        57,
-        58,
+        11,
+        38,
+        39,
+        40,
+        41,
+        42,
         69,
         70,
         71,
         72,
         73,
-        94,
-        95,
+        80,
+        81,
+        82,
+        83,
+        84,
         96,
         97,
         98,
-        129,
-        130,
-        131,
-        132,
-        133,
-        143,
-        144,
-        145,
-        146,
-        147
+        99,
+        100,
+        241,
+        242,
+        243,
+        244,
+        245
       ],
       "numeric_ok": true,
       "quote_numbers": [
@@ -441,7 +447,7 @@
     "bucket": "summary_narrative",
     "overrides": [],
     "notes": [
-      "All major claims verify against cited pages. The bill description (p.2), the six alternatives (p.3), the Devil's Hole pupfish and Puerto Rican parrot examples (pp.35,49), the extinction estimates for Alternative 6 (p.71), the penalty figures of $10,000/$20,000 (p.2), the state objectors and supporters (pp.129,131,133,145), and the Florida Audubon Society's objection to Commerce jurisdiction (p.96)"
+      "Multiple claims in the extracted value are not supported by the cited pages: (1) The claim that 'about 80 percent of U.S. Red Book species are geographically isolated, while the remaining 20 percent are wide-ranging species whose recovery could reshape grasslands, forests, and deserts' \u2014 no such 80/20 percentage breakdown appears anywhere in the cited pages. The document discusses geographically i"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
@@ -449,14 +455,13 @@
       "cited_pages": [
         2,
         3,
-        8,
-        35,
-        49,
-        56,
+        7,
+        9,
+        40,
         71,
-        96,
-        131,
-        145
+        82,
+        98,
+        243
       ],
       "pages_included": [
         1,
@@ -469,54 +474,49 @@
         8,
         9,
         10,
-        33,
-        34,
-        35,
-        36,
-        37,
-        47,
-        48,
-        49,
-        50,
-        51,
-        54,
-        55,
-        56,
-        57,
-        58,
+        11,
+        38,
+        39,
+        40,
+        41,
+        42,
         69,
         70,
         71,
         72,
         73,
-        94,
-        95,
+        80,
+        81,
+        82,
+        83,
+        84,
         96,
         97,
         98,
-        129,
-        130,
-        131,
-        132,
-        133,
-        143,
-        144,
-        145,
-        146,
-        147
+        99,
+        100,
+        241,
+        242,
+        243,
+        244,
+        245
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 72198
+      "n_chars": 62276
     },
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 18210,
-      "output_tokens": 377,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 3,
+      "output_tokens": 564,
+      "cache_creation_input_tokens": 13701,
+      "cache_read_input_tokens": 3053,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.718
     },
     "empty_but_valid": false,
     "extraction_missing": false
@@ -525,28 +525,28 @@
     "evidence_quote": "increases penalties for civil violations from $5,000 to $10,000 and criminal violations from $10,000 to $20,000",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "n/a",
+      "Q2": "no",
+      "Q3": "yes",
       "Q4": "yes",
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "yes",
-      "Q9": "n/a"
+      "Q9": "yes"
     },
-    "verdict": "PASS",
+    "verdict": "RE_EXTRACT",
     "verdict_before_override": null,
-    "failure_tag": null,
-    "note": "All claims verified: H.R. 4758 title (p.1), BSFW/Interior preparation (p.1), repeal of 1969 Act (p.7), Group 1/Group 2 terminology (p.8), $15M ceiling removal (p.9, p.278), transfer of taking authority from states (p.277), high seas ban (p.277), civil $5K\u2192$10K and criminal $10K\u2192$20K penalties (p.278), grazing/hunting/fishing permits suspended or revoked (p.278), Commerce Secretary for marine speci",
+    "failure_tag": "T03_outside_text_fabrication",
+    "note": "The claim that 'Management authority would be divided between the Secretary of the Interior and the Secretary of Commerce under Reorganization Plan Numbered 4 of 1970' does not appear in the cited pages (2, 7, 9, 63, 67). The cited pages refer only to the Secretary (of the Interior) and do not mention the Secretary of Commerce or Reorganization Plan Numbered 4 of 1970. This appears to be prior-inj",
     "judge_model": "opus",
     "judge_model_id": "us.anthropic.claude-opus-4-7",
     "source_pages": [
       2,
       7,
-      8,
-      96,
-      278
+      9,
+      63,
+      67
     ],
     "quote_check": {
       "verified": "yes",
@@ -569,16 +569,16 @@
         8,
         9,
         10,
-        94,
-        95,
-        96,
-        97,
-        98,
-        276,
-        277,
-        278,
-        279,
-        280
+        11,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
       ],
       "numeric_ok": true,
       "quote_numbers": [
@@ -594,7 +594,7 @@
     "bucket": "summary_narrative",
     "overrides": [],
     "notes": [
-      "All claims verified: H.R. 4758 title (p.1), BSFW/Interior preparation (p.1), repeal of 1969 Act (p.7), Group 1/Group 2 terminology (p.8), $15M ceiling removal (p.9, p.278), transfer of taking authority from states (p.277), high seas ban (p.277), civil $5K\u2192$10K and criminal $10K\u2192$20K penalties (p.278), grazing/hunting/fishing permits suspended or revoked (p.278), Commerce Secretary for marine speci"
+      "The claim that 'Management authority would be divided between the Secretary of the Interior and the Secretary of Commerce under Reorganization Plan Numbered 4 of 1970' does not appear in the cited pages (2, 7, 9, 63, 67). The cited pages refer only to the Secretary (of the Interior) and do not mention the Secretary of Commerce or Reorganization Plan Numbered 4 of 1970. This appears to be prior-inj"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
@@ -602,9 +602,9 @@
       "cited_pages": [
         2,
         7,
-        8,
-        96,
-        278
+        9,
+        63,
+        67
       ],
       "pages_included": [
         1,
@@ -617,35 +617,39 @@
         8,
         9,
         10,
-        94,
-        95,
-        96,
-        97,
-        98,
-        276,
-        277,
-        278,
-        279,
-        280
+        11,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 36711
+      "n_chars": 30685
     },
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-opus-4-7",
-      "input_tokens": 17783,
+      "input_tokens": 6,
       "output_tokens": 401,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "cache_creation_input_tokens": 10690,
+      "cache_read_input_tokens": 4594,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.7995
     },
     "empty_but_valid": false,
     "extraction_missing": false
   },
   "summary.affected_community": {
-    "evidence_quote": "Attwater's is confined to a small area in 12 counties of coastal Texas.\n\nLess than 2,000 birds remain.",
+    "evidence_quote": "Prohibition against taking or possessing Group 1 or 2 endangered species shall not apply to American Indians, Aleuts, or Eskimos when animal is used for own consumption or ritual purposes in accordance with a treaty, Executive Order, or Federal statute.",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
@@ -656,57 +660,51 @@
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "yes",
-      "Q9": "n/a"
+      "Q9": "yes"
     },
     "verdict": "PASS",
     "verdict_before_override": null,
     "failure_tag": null,
-    "note": "All named populations and figures verify on cited pages: Devil's Hole pupfish in bedroom-sized spring in Ash Meadows NV (p.35); Okaloosa darter in five streams on Eglin AFB FL (p.35); <2,000 Attwater's in 12 coastal Texas counties (p.36); <300 pairs Kirtland's warblers in half a dozen Michigan counties (p.37); ~6,000 Utah prairie dogs in three counties (p.37); 14-15 Puerto Rican parrots (p.49). Hu",
+    "note": "All claims verify against cited pages: land developers (p.62), farmers/ranchers and red wolf (p.55), state agencies losing authority over resident animals (p.60), sport hunters/anglers/falconers/timber/water projects/pesticides/mining/petroleum (pp.42-43, 53-56), trade products including furs and shells (pp.41-42), American Indians/Aleuts/Eskimos exemption (p.278), twenty-five species in Red Book ",
     "judge_model": "opus",
     "judge_model_id": "us.anthropic.claude-opus-4-7",
     "source_pages": [
       2,
-      35,
-      36,
-      37,
-      49,
-      54,
+      43,
       55,
+      62,
       278
     ],
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 36,
+      "matched_page": 278,
       "normalized_match_span": [
-        36,
-        1614,
-        1713
+        278,
+        74,
+        322
       ],
       "pages_searched": [
         1,
         2,
         3,
         4,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        39,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
+        41,
+        42,
+        43,
+        44,
+        45,
         53,
         54,
         55,
         56,
         57,
+        60,
+        61,
+        62,
+        63,
+        64,
         276,
         277,
         278,
@@ -715,8 +713,8 @@
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "12",
-        "2000"
+        "1",
+        "2"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
@@ -725,19 +723,16 @@
     "bucket": "summary_narrative",
     "overrides": [],
     "notes": [
-      "All named populations and figures verify on cited pages: Devil's Hole pupfish in bedroom-sized spring in Ash Meadows NV (p.35); Okaloosa darter in five streams on Eglin AFB FL (p.35); <2,000 Attwater's in 12 coastal Texas counties (p.36); <300 pairs Kirtland's warblers in half a dozen Michigan counties (p.37); ~6,000 Utah prairie dogs in three counties (p.37); 14-15 Puerto Rican parrots (p.49). Hu"
+      "All claims verify against cited pages: land developers (p.62), farmers/ranchers and red wolf (p.55), state agencies losing authority over resident animals (p.60), sport hunters/anglers/falconers/timber/water projects/pesticides/mining/petroleum (pp.42-43, 53-56), trade products including furs and shells (pp.41-42), American Indians/Aleuts/Eskimos exemption (p.278), twenty-five species in Red Book "
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
     "evidence_meta": {
       "cited_pages": [
         2,
-        35,
-        36,
-        37,
-        49,
-        54,
+        43,
         55,
+        62,
         278
       ],
       "pages_included": [
@@ -745,14 +740,217 @@
         2,
         3,
         4,
-        33,
-        34,
-        35,
+        41,
+        42,
+        43,
+        44,
+        45,
+        53,
+        54,
+        55,
+        56,
+        57,
+        60,
+        61,
+        62,
+        63,
+        64,
+        276,
+        277,
+        278,
+        279,
+        280
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 42540
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 442,
+      "cache_creation_input_tokens": 14867,
+      "cache_read_input_tokens": 4507,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.779
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.alternatives_overview": {
+    "evidence_quote": "An estimated 10 species would become extinct within 10 years and possibly 25 or 30 species in 20 years.",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a"
+    },
+    "verdict": "PASS_WITH_NOTE",
+    "verdict_before_override": null,
+    "failure_tag": "T04_undefined_acronym",
+    "note": "The acronym 'EIS' is used without expansion on first use within the extracted value. While the document itself expands 'Environmental Impact Statement' in its title/header, the field text uses 'EIS' as its first acronym reference without inline expansion. All six alternatives are accurately summarized from pages 3, 70, 71, and the Oregon Game Commission suggestions regarding P.L. 89-669 and 91-135",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      3,
+      71,
+      174,
+      175
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 71,
+      "normalized_match_span": [
+        71,
+        334,
+        436
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        69,
+        70,
+        71,
+        72,
+        73,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "10",
+        "10",
+        "25",
+        "30",
+        "20"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.alternatives_overview",
+    "bucket": "summary_narrative",
+    "overrides": [],
+    "notes": [
+      "The acronym 'EIS' is used without expansion on first use within the extracted value. While the document itself expands 'Environmental Impact Statement' in its title/header, the field text uses 'EIS' as its first acronym reference without inline expansion. All six alternatives are accurately summarized from pages 3, 70, 71, and the Oregon Game Commission suggestions regarding P.L. 89-669 and 91-135"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        71,
+        174,
+        175
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        69,
+        70,
+        71,
+        72,
+        73,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 21885
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 424,
+      "cache_creation_input_tokens": 8394,
+      "cache_read_input_tokens": 4497,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.788
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.environmental_impact": {
+    "evidence_quote": "Restoration of the three prairie chickens to one or two areas in all States within their former ranges is conceivable.",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "no",
+      "Q9": "no",
+      "Q10": "n/a"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T02_numeric_hallucination",
+    "note": "The '80 percent / 20 percent' split of Red Book species between geographically isolated and wide-ranging species does not appear in the cited pages. Page 42 mentions '179 species and subspecies included in the Red Book' and 'approximately 40 have a past history of sporting use,' but no 80/20 geographic-isolation breakdown is stated. Additionally, the extracted value attributes the challenge to the",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      2,
+      38,
+      40,
+      50,
+      53,
+      56,
+      239
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 50,
+      "normalized_match_span": [
+        50,
+        414,
+        531
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
         36,
         37,
         38,
         39,
-        47,
+        40,
+        41,
+        42,
         48,
         49,
         50,
@@ -763,51 +961,262 @@
         55,
         56,
         57,
-        276,
-        277,
-        278,
-        279,
-        280
+        58,
+        237,
+        238,
+        239,
+        240,
+        241
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.environmental_impact",
+    "bucket": "summary_numeric",
+    "overrides": [],
+    "notes": [
+      "The '80 percent / 20 percent' split of Red Book species between geographically isolated and wide-ranging species does not appear in the cited pages. Page 42 mentions '179 species and subspecies included in the Red Book' and 'approximately 40 have a past history of sporting use,' but no 80/20 geographic-isolation breakdown is stated. Additionally, the extracted value attributes the challenge to the"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        2,
+        38,
+        40,
+        50,
+        53,
+        56,
+        239
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        237,
+        238,
+        239,
+        240,
+        241
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 50919
+      "n_chars": 44741
     },
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-opus-4-7",
-      "input_tokens": 20973,
-      "output_tokens": 460,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 6,
+      "output_tokens": 496,
+      "cache_creation_input_tokens": 14706,
+      "cache_read_input_tokens": 4698,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.752
     },
     "empty_but_valid": false,
     "extraction_missing": false
   },
-  "summary.alternatives_overview": {
-    "evidence_quote": "Alternative 6: If the present authority under the Endangered Species Act of 1969 were repealed, efforts for restoration of most species would collapse.",
+  "summary.public_response": {
+    "evidence_quote": "Concern over a stronger Federal authority for regulation of the taking of endangered species appeared most frequently in State comments, particularly from State game and fish agencies.",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
+      "Q2": "no",
       "Q3": "yes",
-      "Q4": "yes",
+      "Q4": "no",
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "n/a",
-      "Q9": "n/a"
+      "Q9": "yes",
+      "Q10": "yes"
     },
-    "verdict": "PASS",
+    "verdict": "RE_EXTRACT",
     "verdict_before_override": null,
-    "failure_tag": null,
-    "note": "All six alternatives are present on page 3 and elaborated on pages 69-71. The extinction estimate (10 species/10 years, 25-30/20 years) matches page 71. The bill flexibility mention (permits, hardship exemptions, state programs) is not on cited pages 3 or 71 but is descriptive of the proposal context rather than an alternative; the core alternatives overview is fully supported.",
+    "failure_tag": "T03_outside_text_fabrication",
+    "note": "Multiple fabrications/unsupported claims. The extracted value lists specific states (Maine, Indiana, Nebraska, Nevada, Kansas, Washington, Montana, Arizona, Oregon, and Texas) as the particular state game and fish agencies raising concern over federal authority, but page 243 only says this concern appeared 'particularly from State game and fish agencies' without enumerating them in this context. W",
     "judge_model": "opus",
     "judge_model_id": "us.anthropic.claude-opus-4-7",
     "source_pages": [
-      3,
-      71
+      73,
+      82,
+      131,
+      142,
+      152,
+      241,
+      243
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 243,
+      "normalized_match_span": [
+        243,
+        160,
+        341
+      ],
+      "pages_searched": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        129,
+        130,
+        131,
+        132,
+        133,
+        140,
+        141,
+        142,
+        143,
+        144,
+        150,
+        151,
+        152,
+        153,
+        154,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.public_response",
+    "bucket": "summary_narrative",
+    "overrides": [],
+    "notes": [
+      "Multiple fabrications/unsupported claims. The extracted value lists specific states (Maine, Indiana, Nebraska, Nevada, Kansas, Washington, Montana, Arizona, Oregon, and Texas) as the particular state game and fish agencies raising concern over federal authority, but page 243 only says this concern appeared 'particularly from State game and fish agencies' without enumerating them in this context. W"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        73,
+        82,
+        131,
+        142,
+        152,
+        241,
+        243
+      ],
+      "pages_included": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        80,
+        81,
+        82,
+        83,
+        84,
+        129,
+        130,
+        131,
+        132,
+        133,
+        140,
+        141,
+        142,
+        143,
+        144,
+        150,
+        151,
+        152,
+        153,
+        154,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 46939
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 765,
+      "cache_creation_input_tokens": 16373,
+      "cache_read_input_tokens": 4624,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.6175
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary_of_interest": {
+    "evidence_quote": "An estimated 10 species would become extinct within 10 years and possibly 25 or 30 species in 20 years.",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7a": "no",
+      "Q7b": "no",
+      "Q7c": "n/a",
+      "Q7d": "yes"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T17_manufactured_salience",
+    "note": "Multiple entries fail support checks. Entry 3 (Arizona 'acre-years'/Commitments rewrite) has page=null and the quote is not found in cited pages \u2014 the extractor itself flagged quote_verified=false. Entry 4 (Florida Audubon Society / Department of Commerce) has page=null and the quote is not found in the provided evidence pages \u2014 again flagged quote_verified=false by extractor. Entry 2 claim assert",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      71,
+      144,
+      152,
+      175
     ],
     "quote_check": {
       "verified": "yes",
@@ -816,417 +1225,8 @@
       "matched_page": 71,
       "normalized_match_span": [
         71,
-        17,
-        164
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        69,
-        70,
-        71,
-        72,
-        73
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "6",
-        "1969"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "field": "summary.alternatives_overview",
-    "bucket": "summary_narrative",
-    "overrides": [],
-    "notes": [
-      "All six alternatives are present on page 3 and elaborated on pages 69-71. The extinction estimate (10 species/10 years, 25-30/20 years) matches page 71. The bill flexibility mention (permits, hardship exemptions, state programs) is not on cited pages 3 or 71 but is descriptive of the proposal context rather than an alternative; the core alternatives overview is fully supported."
-    ],
-    "schema_violations": [],
-    "off_vocabulary_failure_tag": null,
-    "evidence_meta": {
-      "cited_pages": [
-        3,
-        71
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        69,
-        70,
-        71,
-        72,
-        73
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 13888
-    },
-    "capacity_findings": [],
-    "usage": {
-      "model": "us.anthropic.claude-opus-4-7",
-      "input_tokens": 9289,
-      "output_tokens": 352,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
-    },
-    "empty_but_valid": false,
-    "extraction_missing": false
-  },
-  "summary.environmental_impact": {
-    "evidence_quote": "About 20 percent of the species and subspecies appearing in the 1973 U.S. \"Red Book\" are wide ranging in distribution being characteristic of one biome or ranging over two or more biomes",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
-      "Q4": "no",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes",
-      "Q9": "yes",
-      "Q10": "n/a"
-    },
-    "verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "failure_tag": "T02_numeric_hallucination",
-    "note": "The value states 'About 80 percent of species in the 1973 U.S. \"Red Book\" are \"geographic isolates\"' \u2014 this figure is not supported. Page 29 says about 20 percent are wide-ranging across biomes; the complementary 80 percent figure for 'geographic isolates' is not stated on the cited pages, and the term 'geographic isolates' does not appear. Also, the value states the preliminary estimate could add",
-    "judge_model": "opus",
-    "judge_model_id": "us.anthropic.claude-opus-4-7",
-    "source_pages": [
-      2,
-      10,
-      29,
-      47,
-      53,
-      56
-    ],
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 29,
-      "normalized_match_span": [
-        29,
-        978,
-        1161
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        8,
-        9,
-        10,
-        11,
-        12,
-        27,
-        28,
-        29,
-        30,
-        31,
-        45,
-        46,
-        47,
-        48,
-        49,
-        51,
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "20",
-        "1973"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "field": "summary.environmental_impact",
-    "bucket": "summary_numeric",
-    "overrides": [],
-    "notes": [
-      "The value states 'About 80 percent of species in the 1973 U.S. \"Red Book\" are \"geographic isolates\"' \u2014 this figure is not supported. Page 29 says about 20 percent are wide-ranging across biomes; the complementary 80 percent figure for 'geographic isolates' is not stated on the cited pages, and the term 'geographic isolates' does not appear. Also, the value states the preliminary estimate could add"
-    ],
-    "schema_violations": [],
-    "off_vocabulary_failure_tag": null,
-    "evidence_meta": {
-      "cited_pages": [
-        2,
-        10,
-        29,
-        47,
-        53,
-        56
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        8,
-        9,
-        10,
-        11,
-        12,
-        27,
-        28,
-        29,
-        30,
-        31,
-        45,
-        46,
-        47,
-        48,
-        49,
-        51,
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 46236
-    },
-    "capacity_findings": [],
-    "usage": {
-      "model": "us.anthropic.claude-opus-4-7",
-      "input_tokens": 18886,
-      "output_tokens": 415,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
-    },
-    "empty_but_valid": false,
-    "extraction_missing": false
-  },
-  "summary.public_response": {
-    "evidence_quote": "Replies were received, in most cases with comments, from 24 States",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "n/a",
-      "Q4": "no",
-      "Q5": "yes",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "n/a",
-      "Q9": "yes",
-      "Q10": "n/a"
-    },
-    "verdict": "HUMAN_REVIEW",
-    "verdict_before_override": "HUMAN_REVIEW",
-    "failure_tag": null,
-    "note": "Q5 fires: the value attributes a stance to 'A.R. Marshall of the University of Miami' \u2014 the cited pages (94-98) contain the Florida Audubon Society letter, but I cannot locate any mention of 'A.R. Marshall' or 'University of Miami' in the cited evidence. This appears to be either an unsupported attribution to an individual or a private individual stance, either way triggering HUMAN_REVIEW. Additio; policy_private_individual; rubric_Q5_private_individual_stance",
-    "judge_model": "opus",
-    "judge_model_id": "us.anthropic.claude-opus-4-7",
-    "source_pages": [
-      73,
-      75,
-      78,
-      96,
-      145,
-      152,
-      158,
-      163,
-      233
-    ],
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 73,
-      "normalized_match_span": [
-        73,
-        810,
-        874
-      ],
-      "pages_searched": [
-        71,
-        72,
-        73,
-        74,
-        75,
-        76,
-        77,
-        78,
-        79,
-        80,
-        94,
-        95,
-        96,
-        97,
-        98,
-        143,
-        144,
-        145,
-        146,
-        147,
-        150,
-        151,
-        152,
-        153,
-        154,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161,
-        162,
-        163,
-        164,
-        165,
-        231,
-        232,
-        233,
-        234,
-        235
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "24"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "field": "summary.public_response",
-    "bucket": "summary_narrative",
-    "overrides": [
-      "policy_private_individual"
-    ],
-    "notes": [
-      "Q5 fires: the value attributes a stance to 'A.R. Marshall of the University of Miami' \u2014 the cited pages (94-98) contain the Florida Audubon Society letter, but I cannot locate any mention of 'A.R. Marshall' or 'University of Miami' in the cited evidence. This appears to be either an unsupported attribution to an individual or a private individual stance, either way triggering HUMAN_REVIEW. Additio",
-      "policy_private_individual",
-      "rubric_Q5_private_individual_stance"
-    ],
-    "schema_violations": [],
-    "off_vocabulary_failure_tag": null,
-    "evidence_meta": {
-      "cited_pages": [
-        73,
-        75,
-        78,
-        96,
-        145,
-        152,
-        158,
-        163,
-        233
-      ],
-      "pages_included": [
-        71,
-        72,
-        73,
-        74,
-        75,
-        76,
-        77,
-        78,
-        79,
-        80,
-        94,
-        95,
-        96,
-        97,
-        98,
-        143,
-        144,
-        145,
-        146,
-        147,
-        150,
-        151,
-        152,
-        153,
-        154,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161,
-        162,
-        163,
-        164,
-        165,
-        231,
-        232,
-        233,
-        234,
-        235
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 59537
-    },
-    "capacity_findings": [],
-    "usage": {
-      "model": "us.anthropic.claude-opus-4-7",
-      "input_tokens": 25194,
-      "output_tokens": 552,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
-    },
-    "empty_but_valid": false,
-    "extraction_missing": false
-  },
-  "summary_of_interest": {
-    "evidence_quote": "The Environmental Statement has been revised to include the alternative of continuing administration of the program under the present authority (alternative 5).",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7a": "yes",
-      "Q7b": "no",
-      "Q7c": "n/a",
-      "Q7d": "yes"
-    },
-    "verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "failure_tag": "T01_missing_citation",
-    "note": "Two of the six entries have page=null and their evidence quotes are flagged quote_verified=false. Entry 1 (Kansas 'precedent setting') and entry 4 ('1,000 species') both lack page cites and their claimed quotes were not located in the cited page ranges provided. The remaining four entries verify cleanly on their cited pages (71, 96, 143, 278). Because two entries fail the citation requirement, the",
-    "judge_model": "opus",
-    "judge_model_id": "us.anthropic.claude-opus-4-7",
-    "source_pages": [
-      71,
-      96,
-      143,
-      278
-    ],
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 143,
-      "normalized_match_span": [
-        143,
-        841,
-        996
+        334,
+        436
       ],
       "pages_searched": [
         69,
@@ -1234,25 +1234,29 @@
         71,
         72,
         73,
-        94,
-        95,
-        96,
-        97,
-        98,
-        141,
         142,
         143,
         144,
         145,
-        276,
-        277,
-        278,
-        279,
-        280
+        146,
+        150,
+        151,
+        152,
+        153,
+        154,
+        173,
+        174,
+        175,
+        176,
+        177
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "5"
+        "10",
+        "10",
+        "25",
+        "30",
+        "20"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
@@ -1261,16 +1265,16 @@
     "bucket": "summary_of_interest",
     "overrides": [],
     "notes": [
-      "Two of the six entries have page=null and their evidence quotes are flagged quote_verified=false. Entry 1 (Kansas 'precedent setting') and entry 4 ('1,000 species') both lack page cites and their claimed quotes were not located in the cited page ranges provided. The remaining four entries verify cleanly on their cited pages (71, 96, 143, 278). Because two entries fail the citation requirement, the"
+      "Multiple entries fail support checks. Entry 3 (Arizona 'acre-years'/Commitments rewrite) has page=null and the quote is not found in cited pages \u2014 the extractor itself flagged quote_verified=false. Entry 4 (Florida Audubon Society / Department of Commerce) has page=null and the quote is not found in the provided evidence pages \u2014 again flagged quote_verified=false by extractor. Entry 2 claim assert"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
     "evidence_meta": {
       "cited_pages": [
         71,
-        96,
-        143,
-        278
+        144,
+        152,
+        175
       ],
       "pages_included": [
         69,
@@ -1278,34 +1282,38 @@
         71,
         72,
         73,
-        94,
-        95,
-        96,
-        97,
-        98,
-        141,
         142,
         143,
         144,
         145,
-        276,
-        277,
-        278,
-        279,
-        280
+        146,
+        150,
+        151,
+        152,
+        153,
+        154,
+        173,
+        174,
+        175,
+        176,
+        177
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 36997
+      "n_chars": 28972
     },
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-opus-4-7",
-      "input_tokens": 20232,
-      "output_tokens": 401,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 6,
+      "output_tokens": 706,
+      "cache_creation_input_tokens": 12506,
+      "cache_read_input_tokens": 5110,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.647
     },
     "empty_but_valid": false,
     "extraction_missing": false
@@ -1320,22 +1328,21 @@
       "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "yes",
-      "Q7": "n/a",
+      "Q7": "no",
       "Q8": "yes",
       "Q9": "yes",
       "Q10": "yes"
     },
-    "verdict": "PASS",
+    "verdict": "PASS_WITH_NOTE",
     "verdict_before_override": null,
     "failure_tag": null,
-    "note": "All five alternatives are supported by verbatim quotes from the cited pages. The no-action alternative (continuing under existing authority) is present as alternative 5. Labels match the document's own language throughout.",
+    "note": "The 'State Primacy with Federal Backstop' alternative is flagged in the extraction with quote_verified=false and a note that it was not found verbatim. However, the substance of this alternative is supported by page 145 (Montana Fish and Game letter: 'we can see no reason for the federal government's taking over management of resident wildlife under any circumstances') and page 174-175 (Oregon Sta",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [
       96,
       143,
       174,
-      175,
       198
     ],
     "quote_check": {
@@ -1364,7 +1371,6 @@
         174,
         175,
         176,
-        177,
         196,
         197,
         198,
@@ -1380,7 +1386,7 @@
     "bucket": "alternatives+themes",
     "overrides": [],
     "notes": [
-      "All five alternatives are supported by verbatim quotes from the cited pages. The no-action alternative (continuing under existing authority) is present as alternative 5. Labels match the document's own language throughout."
+      "The 'State Primacy with Federal Backstop' alternative is flagged in the extraction with quote_verified=false and a note that it was not found verbatim. However, the substance of this alternative is supported by page 145 (Montana Fish and Game letter: 'we can see no reason for the federal government's taking over management of resident wildlife under any circumstances') and page 174-175 (Oregon Sta"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
@@ -1389,7 +1395,6 @@
         96,
         143,
         174,
-        175,
         198
       ],
       "pages_included": [
@@ -1408,7 +1413,6 @@
         174,
         175,
         176,
-        177,
         196,
         197,
         198,
@@ -1418,21 +1422,25 @@
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 29741
+      "n_chars": 28323
     },
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 10140,
-      "output_tokens": 238,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 3,
+      "output_tokens": 544,
+      "cache_creation_input_tokens": 7439,
+      "cache_read_input_tokens": 2997,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.728
     },
     "empty_but_valid": false,
     "extraction_missing": false
   },
   "themes": {
-    "evidence_quote": "FINAL ENVIRONMENTAL STATEMENT ON THE PROPOSED ENDANGERED SPECIES CONSERVATION ACT OF 1973",
+    "evidence_quote": "To provide for the conservation, protection, and propagation of species and subspecies of fish and wildlife, domestic and foreign, that are threatened with extinction",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
@@ -1448,35 +1456,42 @@
     "verdict": "PASS",
     "verdict_before_override": null,
     "failure_tag": null,
-    "note": "Pages 7\u20138 describe the proposed Endangered Species Conservation Act of 1973, covering protection of species threatened with extinction (Habitat Conservation and Biodiversity), human/commercial interactions with wildlife including import controls (Human-Wildlife Interactions), the legislative/regulatory framework and Secretary's authority (Environmental Regulation and Policy), and inter-agency coor",
+    "note": "The document is an EIS on the proposed Endangered Species Conservation Act of 1973. 'Wildlife and Natural Areas' / 'Habitat Conservation and Biodiversity' and 'Human-Wildlife Interactions' are supported by the core subject matter on pages 2 and 7 (conservation of species threatened with extinction, ecosystem roles, land acquisition for habitat). 'Governance and Institutional Control' / 'Environmen",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [
+      2,
       7,
-      8
+      67
     ],
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 7,
+      "matched_page": 2,
       "normalized_match_span": [
-        7,
-        0,
-        89
+        2,
+        188,
+        350
       ],
       "pages_searched": [
+        1,
+        2,
+        3,
+        4,
         5,
         6,
         7,
         8,
         9,
-        10
+        65,
+        66,
+        67,
+        68,
+        69
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "1973"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
@@ -1484,35 +1499,48 @@
     "bucket": "alternatives+themes",
     "overrides": [],
     "notes": [
-      "Pages 7\u20138 describe the proposed Endangered Species Conservation Act of 1973, covering protection of species threatened with extinction (Habitat Conservation and Biodiversity), human/commercial interactions with wildlife including import controls (Human-Wildlife Interactions), the legislative/regulatory framework and Secretary's authority (Environmental Regulation and Policy), and inter-agency coor"
+      "The document is an EIS on the proposed Endangered Species Conservation Act of 1973. 'Wildlife and Natural Areas' / 'Habitat Conservation and Biodiversity' and 'Human-Wildlife Interactions' are supported by the core subject matter on pages 2 and 7 (conservation of species threatened with extinction, ecosystem roles, land acquisition for habitat). 'Governance and Institutional Control' / 'Environmen"
     ],
     "schema_violations": [],
     "off_vocabulary_failure_tag": null,
     "evidence_meta": {
       "cited_pages": [
+        2,
         7,
-        8
+        67
       ],
       "pages_included": [
+        1,
+        2,
+        3,
+        4,
         5,
         6,
         7,
         8,
         9,
-        10
+        65,
+        66,
+        67,
+        68,
+        69
       ],
       "pages_omitted": [],
-      "window_mode": "contiguous",
+      "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 9230
+      "n_chars": 21302
     },
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 4654,
-      "output_tokens": 287,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "input_tokens": 3,
+      "output_tokens": 354,
+      "cache_creation_input_tokens": 4933,
+      "cache_read_input_tokens": 2795,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.823
     },
     "empty_but_valid": false,
     "extraction_missing": false
@@ -1533,76 +1561,19 @@
       "Q10": "n/a",
       "Q11": "n/a"
     },
-    "verdict": "HUMAN_REVIEW",
-    "verdict_before_override": "PASS",
-    "failure_tag": null,
-    "note": "scope=national with empty geocoded list is a PASS per the Fuel Economy case rule, even though no pages were cited. The extraction asserts no specific site claims that would require citation support.; critic_evidence_unverifiable",
-    "judge_model": "sonnet",
-    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
-    "source_pages": [],
-    "quote_check": {
-      "verified": "no",
-      "reason": "no_evidence_quote_returned"
-    },
-    "field": "location",
-    "bucket": "location",
-    "overrides": [
-      "critic_evidence_unverifiable"
-    ],
-    "notes": [
-      "scope=national with empty geocoded list is a PASS per the Fuel Economy case rule, even though no pages were cited. The extraction asserts no specific site claims that would require citation support.",
-      "critic_evidence_unverifiable"
-    ],
-    "schema_violations": [],
-    "off_vocabulary_failure_tag": null,
-    "evidence_meta": {
-      "cited_pages": [],
-      "pages_included": [],
-      "pages_omitted": [],
-      "window_mode": "none",
-      "truncated": false,
-      "n_chars": 0
-    },
-    "capacity_findings": [],
-    "usage": {
-      "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 3174,
-      "output_tokens": 227,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
-    },
-    "empty_but_valid": false,
-    "extraction_missing": false
-  },
-  "key_people": {
-    "evidence_quote": null,
-    "rubric_answers": {
-      "Q1": "no",
-      "Q2": "n/a",
-      "Q3": "n/a",
-      "Q4": "n/a",
-      "Q5": "no",
-      "Q6a": "n/a",
-      "Q6b": "n/a",
-      "Q7": "n/a",
-      "Q8": "n/a",
-      "Q9": "n/a",
-      "Q10": "n/a",
-      "Q11": "n/a"
-    },
     "verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "failure_tag": "T01_missing_citation",
-    "note": "No pages were cited and no evidence was provided. All buckets are empty and no citation supports even the emptiness claim. A fresh extraction with proper page citations is warranted.; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "note": "No pages were cited. The extracted value asserts scope=national with empty geocoded and places lists \u2014 which would be a PASS under the Fuel Economy rule \u2014 but that rule requires the national scope claim itself to be supported by cited pages. With no evidence at all, the scope classification cannot be verified. A fresh extraction with proper page citations is needed to determine whether this is gen; evidence_quote_null_consistent_with_RE_EXTRACT",
     "judge_model": "sonnet",
     "judge_model_id": "us.anthropic.claude-sonnet-4-6",
     "source_pages": [],
     "quote_check": null,
-    "field": "key_people",
-    "bucket": "key_people",
+    "field": "location",
+    "bucket": "location",
     "overrides": [],
     "notes": [
-      "No pages were cited and no evidence was provided. All buckets are empty and no citation supports even the emptiness claim. A fresh extraction with proper page citations is warranted.",
+      "No pages were cited. The extracted value asserts scope=national with empty geocoded and places lists \u2014 which would be a PASS under the Fuel Economy rule \u2014 but that rule requires the national scope claim itself to be supported by cited pages. With no evidence at all, the scope classification cannot be verified. A fresh extraction with proper page citations is needed to determine whether this is gen",
       "evidence_quote_null_consistent_with_RE_EXTRACT"
     ],
     "schema_violations": [],
@@ -1618,10 +1589,96 @@
     "capacity_findings": [],
     "usage": {
       "model": "us.anthropic.claude-sonnet-4-6",
-      "input_tokens": 3307,
-      "output_tokens": 230,
+      "input_tokens": 3,
+      "output_tokens": 284,
       "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0
+      "cache_read_input_tokens": 3848,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.858
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "key_people": {
+    "evidence_quote": "Prepared by\nBureau of Sport Fisheries and Wildlife Department of the Interior",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes",
+      "Q11": "n/a"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": "Document is dated AUG 7 1973, predating the 1978 CEQ regulations codifying cooperating-agency requirements under 40 CFR \u00a71501.8. The extracted value correctly leaves cooperating_agencies empty. The preparer claim ('Prepared by Bureau of Sport Fisheries and Wildlife Department of the Interior') is verbatim on page 1. No commenters, consulted entities, or cooperating agencies are extracted, which is",
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        140,
+        217
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "key_people",
+    "bucket": "key_people",
+    "overrides": [],
+    "notes": [
+      "Document is dated AUG 7 1973, predating the 1978 CEQ regulations codifying cooperating-agency requirements under 40 CFR \u00a71501.8. The extracted value correctly leaves cooperating_agencies empty. The preparer claim ('Prepared by Bureau of Sport Fisheries and Wildlife Department of the Interior') is verbatim on page 1. No commenters, consulted entities, or cooperating agencies are extracted, which is"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1
+      ],
+      "pages_included": [
+        1,
+        2,
+        3
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5273
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 329,
+      "cache_creation_input_tokens": 1772,
+      "cache_read_input_tokens": 3411,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8355
     },
     "empty_but_valid": false,
     "extraction_missing": false

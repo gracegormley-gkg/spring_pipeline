@@ -1,0 +1,606 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS analyzes a single discrete urban renewal project\u2014the Penn-Susquehanna Urban Renewal Project\u2014covering a defined 103.9-acre parcel in Harrisburg, Pennsylvania, with specific boundary descriptions along the Susquehanna River.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Penn-Susquehanna Urban Renewal Project",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": "Dauphin County",
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The project lies within the corporate limits of the city of Harrisburg, Pennsylvania.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Dauphin County, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_county",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in county.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Neighborhood #1",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Neighborhood #1",
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This neighborhood extends through the project and is identified by its predominant land use characteristics -- professional/business.",
+            "source_pages": [
+              "20"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Neighborhood #2",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Neighborhood #2",
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Neighborhood #2 developed from an older, upper-middle and middle income residential area.",
+            "source_pages": [
+              "21"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Neighborhood #3",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Neighborhood #3",
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Neighborhood #3 is the \"heart\" neighborhood of the project. It contains the largest number of residential properties.",
+            "source_pages": [
+              "21"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Hamilton Neighborhood Development Program",
+        "admin_hierarchy": {
+          "poi": "Hamilton Neighborhood Development Program",
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Hamilton Neighborhood Development Program (NDP) (Project No. Pa. A-1) located 1 block due east of the subject project.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Cameron-South Harrisburg Urban Renewal Project",
+        "admin_hierarchy": {
+          "poi": "Cameron-South Harrisburg Urban Renewal Project",
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Cameron-South Harrisburg Urban Renewal Project (Pa. R-608(c)) which is now in the Survey and Planning stage of activity.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Walnut Street Project",
+        "admin_hierarchy": {
+          "poi": "Walnut Street Project",
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Walnut Street Project (Pa. R-302) nearing completion.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Reilly Street Project",
+        "admin_hierarchy": {
+          "poi": "Reilly Street Project",
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Reilly Street Project (Pa. R-100), completed 2-64.",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Ziegler Center",
+        "admin_hierarchy": {
+          "poi": "Ziegler Center",
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Ziegler Center (Pa. R-77), nearing completion.",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "South Industrial Area",
+        "admin_hierarchy": {
+          "poi": "South Industrial Area",
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The South Industrial Area (Pa. R-170), completed 6-64.",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Olmstead State Airport",
+        "admin_hierarchy": {
+          "poi": "Olmstead State Airport",
+          "neighborhood": null,
+          "city": "Middletown",
+          "county": null,
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Olmstead State Airport (also known as Harrisburg International Airport), located 15 miles southeast of the City at Middletown, Pennsylvania",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Harrisburg-York Airport",
+        "admin_hierarchy": {
+          "poi": "Harrisburg-York Airport",
+          "neighborhood": null,
+          "city": null,
+          "county": "York County",
+          "state": "Pennsylvania",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "the Harrisburg-York Airport located 4 miles due south of Harrisburg in York County, Pennsylvania.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 40.266311,
+        "lon": -76.886112,
+        "bbox": [
+          -76.92449,
+          40.237859,
+          -76.836858,
+          40.326291
+        ],
+        "source": "nominatim",
+        "confidence": 0.756,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": "Dauphin County",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Harrisburg, Dauphin County, Pennsylvania",
+        "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+        "bbox_synthetic": false,
+        "importance": 0.613,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_county",
+        "failed_containment_checks": [],
+        "site_name": "Penn-Susquehanna Urban Renewal Project",
+        "role": "primary"
+      },
+      {
+        "lat": 40.266311,
+        "lon": -76.886112,
+        "bbox": [
+          -76.92449,
+          40.237859,
+          -76.836858,
+          40.326291
+        ],
+        "source": "nominatim",
+        "confidence": 0.756,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": "Dauphin County",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Harrisburg, Pennsylvania",
+        "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+        "bbox_synthetic": false,
+        "importance": 0.613,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Neighborhood #1",
+        "role": "primary"
+      },
+      {
+        "lat": 40.266311,
+        "lon": -76.886112,
+        "bbox": [
+          -76.92449,
+          40.237859,
+          -76.836858,
+          40.326291
+        ],
+        "source": "nominatim",
+        "confidence": 0.756,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": "Dauphin County",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Harrisburg, Pennsylvania",
+        "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+        "bbox_synthetic": false,
+        "importance": 0.613,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Neighborhood #2",
+        "role": "primary"
+      },
+      {
+        "lat": 40.266311,
+        "lon": -76.886112,
+        "bbox": [
+          -76.92449,
+          40.237859,
+          -76.836858,
+          40.326291
+        ],
+        "source": "nominatim",
+        "confidence": 0.756,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Harrisburg",
+          "county": "Dauphin County",
+          "state": "Pennsylvania",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Harrisburg, Pennsylvania",
+        "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+        "bbox_synthetic": false,
+        "importance": 0.613,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Neighborhood #3",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Tri-County Regional Area",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [],
+    "human_review": false,
+    "notes": [
+      "8 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 13,
+        "nominatim": 13
+      },
+      "hits": {
+        "nominatim": 9
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.692
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": "Tri-County Regional Area",
+      "llm_corridor_endpoints": {
+        "from": null,
+        "to": null,
+        "via": null
+      },
+      "n_sites": 12,
+      "n_primary": 4
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS addresses a single discrete urban renewal project\u2014the 380-acre Randolph neighborhood in Richmond, Virginia\u2014with precisely defined boundaries on all four sides.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Randolph Urban Renewal Area",
+        "admin_hierarchy": {
+          "poi": "Randolph Urban Renewal Area",
+          "neighborhood": "Randolph",
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The Randolph Urban Renewal Area, Project Number Va. R-58, a Title I project, is located in Richmond, Virginia",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 37.543007,
+          "lon": -77.463959,
+          "bbox": [
+            -77.473959,
+            37.533007,
+            -77.453959,
+            37.553007
+          ],
+          "source": "nominatim",
+          "confidence": 0.598,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": "United States"
+          },
+          "level": "neighborhood",
+          "query": "Randolph, Richmond, Virginia",
+          "matched_name": "Randolph, Richmond, Virginia, 23220, United States",
+          "bbox_synthetic": false,
+          "importance": 0.296,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "neighborhood",
+          "acceptance_reason": "bbox_contained_in_city",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted neighborhood; bbox contained in city.",
+        "levels_tried": [
+          "poi",
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Oregon Hill",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Oregon Hill",
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "On the eastern edge of Randolph is the predominantly white and generally low income community of Oregon Hill.",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Hollywood Cemetery",
+        "admin_hierarchy": {
+          "poi": "Hollywood Cemetery",
+          "neighborhood": null,
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The eastern border is defined by Linden Street and Hollywood Cemetery",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Riverview Cemetery",
+        "admin_hierarchy": {
+          "poi": "Riverview Cemetery",
+          "neighborhood": null,
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Riverview Cemetery and the Maymount Community border Randolph on the south separated by Colorado Avenue.",
+            "source_pages": [
+              "14"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Maymont Community",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Maymont",
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Maymont Community to the west and south is a black community of approximately 2,000 members residing in single family detached homes",
+            "source_pages": [
+              "14"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Byrd Park",
+        "admin_hierarchy": {
+          "poi": "Byrd Park",
+          "neighborhood": null,
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Byrd Park and Davis Avenue adjacent to Byrd Park constitute the western border of Randolph. Byrd Park is Richmond's largest park",
+            "source_pages": [
+              "14"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 37.543007,
+        "lon": -77.463959,
+        "bbox": [
+          -77.473959,
+          37.533007,
+          -77.453959,
+          37.553007
+        ],
+        "source": "nominatim",
+        "confidence": 0.598,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Richmond",
+          "county": null,
+          "state": "Virginia",
+          "country": "United States"
+        },
+        "level": "neighborhood",
+        "query": "Randolph, Richmond, Virginia",
+        "matched_name": "Randolph, Richmond, Virginia, 23220, United States",
+        "bbox_synthetic": false,
+        "importance": 0.296,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "neighborhood",
+        "acceptance_reason": "bbox_contained_in_city",
+        "failed_containment_checks": [],
+        "site_name": "Randolph Urban Renewal Area",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Randolph Urban Renewal Area",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [],
+    "human_review": false,
+    "notes": [
+      "5 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 4,
+        "nominatim": 4
+      },
+      "hits": {
+        "nominatim": 3
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.75
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": null,
+      "llm_corridor_endpoints": {
+        "from": null,
+        "to": null,
+        "via": null
+      },
+      "n_sites": 6,
+      "n_primary": 1
+    }
+  }
+}

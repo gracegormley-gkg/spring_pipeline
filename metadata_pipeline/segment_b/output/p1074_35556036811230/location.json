@@ -1,0 +1,317 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "corridor",
+    "justification": "The EIS analyzes a 6.4-mile Light Rail Rapid Transit line running along Main Street in the Buffalo-Amherst Corridor between two defined endpoints: the South Campus of SUNY Buffalo and Memorial Auditorium.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Main Street, Buffalo",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": "Erie County",
+          "state": "New York",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "a 6.4-mile Light Rail Rapid Transit (LRRT) System along Main Street in the Buffalo-Amherst Corridor, New York",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "South Campus of the State University of New York at Buffalo",
+        "admin_hierarchy": {
+          "poi": "State University of New York at Buffalo",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": "Erie County",
+          "state": "New York",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "the South Campus of the State University of New York at Buffalo and Tupper Street",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Buffalo's Memorial Auditorium",
+        "admin_hierarchy": {
+          "poi": "Memorial Auditorium",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": null,
+          "state": "New York",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "at-grade for 1.2 miles from Tupper Street to Buffalo's Memorial Auditorium",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "South Yard site",
+        "admin_hierarchy": {
+          "poi": "South Service Yard",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": null,
+          "state": "New York",
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "If the South Yard site is selected for the service and storage facility, 2.1 acres of vacant public land and 7.7 acres of private land would be taken",
+            "source_pages": [
+              "6"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Ellicott Yard site",
+        "admin_hierarchy": {
+          "poi": "Ellicott Service Yard",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": null,
+          "state": "New York",
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "If the Ellicott Yard site is chosen, 3.4 acres of vacant public land and 13.7 acres of private land would be taken",
+            "source_pages": [
+              "6"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Terminal Yard site",
+        "admin_hierarchy": {
+          "poi": "Delaware, Lackawanna & Western Railroad depot property",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": null,
+          "state": "New York",
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "If the Terminal Yard site is selected and a new spur constructed to maintain rail service to businesses across South Park Avenue from the yard, 8.3 acres of public land (encompassing the Delaware, Lackawanna & Western Railroad depot property) and 2.6 acres of private land would be taken",
+            "source_pages": [
+              "6"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Greater Buffalo International Airport",
+        "admin_hierarchy": {
+          "poi": "Greater Buffalo International Airport",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": null,
+          "state": "New York",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "NFTA Spoil Disposal at Greater Buffalo International Airport",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Buffalo Harbor",
+        "admin_hierarchy": {
+          "poi": "Buffalo Harbor",
+          "neighborhood": null,
+          "city": "Buffalo",
+          "county": null,
+          "state": "New York",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "NFTA Spoil Disposal Site at Buffalo Harbor",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Town of Amherst",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Erie County",
+          "state": "New York",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Supervisor, Town of Amherst",
+            "source_pages": [
+              "9"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 34.239168,
+        "lon": -118.459308,
+        "bbox": [
+          -118.461015,
+          34.239139,
+          -118.457602,
+          34.239183
+        ],
+        "source": "nominatim",
+        "confidence": 0.477,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Los Angeles",
+          "county": "Los Angeles County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Tupper Street",
+        "matched_name": "Tupper Street, North Hills East Neighborhood Council District, Los Angeles, Los Angeles County, California, 91343, United States",
+        "bbox_synthetic": false,
+        "importance": 0.053,
+        "confident": false,
+        "stack": "reduced",
+        "point_role": "endpoint_a",
+        "container_checked": true,
+        "container": "New York",
+        "container_ok": false,
+        "corridor": true,
+        "site_name": "Tupper Street"
+      }
+    ],
+    "textual_location": "Buffalo-Amherst Corridor",
+    "corridor": true,
+    "corridor_endpoints": {
+      "endpoint_a": "Tupper Street",
+      "endpoint_b": "Buffalo's Memorial Auditorium. In",
+      "via": null,
+      "pattern": "from_to",
+      "quote": "from Tupper Street to Buffalo's Memorial Auditorium. In",
+      "source": "regex",
+      "score": 3.0
+    },
+    "tags": [
+      "T09_multi_site_partial_geocode"
+    ],
+    "human_review": false,
+    "notes": [
+      "6 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "endpoint_a 'Tupper Street' failed the New York container check (intersects=False, centroid_inside=False). Only one corridor endpoint resolved.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 3,
+        "nominatim": 3
+      },
+      "hits": {
+        "nominatim": 2
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.667
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": "Buffalo-Amherst Corridor",
+      "llm_corridor_endpoints": {
+        "from": "Buffalo's Memorial Auditorium",
+        "to": "South Campus of the State University of New York at Buffalo",
+        "via": "Main Street"
+      },
+      "n_sites": 9,
+      "n_primary": 3
+    }
+  }
+}

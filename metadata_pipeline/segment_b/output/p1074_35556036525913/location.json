@@ -1,0 +1,418 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS concerns a discrete herbicide-spraying project targeting 65 square acres and 65 linear miles of ditches in Pulaski County, Indiana \u2014 a specific, bounded location rather than a rule, program, or named region.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Pulaski County, Indiana",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Pulaski County",
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "In Pulaski County, Indiana, there are 65 square acres of wild growing marijuana.",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 41.050852,
+          "lon": -86.603277,
+          "bbox": [
+            -86.603499,
+            41.050685,
+            -86.603057,
+            41.051021
+          ],
+          "source": "nominatim",
+          "confidence": 0.514,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Winamac",
+            "county": "Pulaski County",
+            "state": "Indiana",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Pulaski County, Indiana, Pulaski County, Indiana",
+          "matched_name": "Pulaski County Courthouse, 112, East Main Street, Winamac, Pulaski County, Indiana, 46996, United States",
+          "bbox_synthetic": false,
+          "importance": 0.127,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "bbox_contained_in_county",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted poi; bbox contained in county.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Richgrove Township",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Pulaski County",
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The ditches run through Richgrove Township. Richgrove Township is a farmland community.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 41.031393,
+          "lon": -86.699069,
+          "bbox": [
+            -86.930954,
+            40.909332,
+            -86.46653,
+            41.172783
+          ],
+          "source": "nominatim",
+          "confidence": 0.717,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Pulaski County",
+            "state": "Indiana",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Pulaski County, Indiana",
+          "matched_name": "Pulaski County, Indiana, United States",
+          "bbox_synthetic": false,
+          "importance": 0.534,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Indiana Route 39",
+        "admin_hierarchy": {
+          "poi": "Indiana Route 39",
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The ditches to be sprayed traverse Indiana Route 39.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 39.053781,
+          "lon": -84.922485,
+          "bbox": [
+            -84.932485,
+            39.043781,
+            -84.912485,
+            39.063781
+          ],
+          "source": "census",
+          "confidence": 0.55,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "AURORA",
+            "county": null,
+            "state": "IN",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Indiana Route 39, Indiana",
+          "matched_name": "39 INDIANA AVE, AURORA, IN, 47001",
+          "bbox_synthetic": true,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted poi; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "state"
+        ]
+      },
+      {
+        "name": "Jasper Pulaski Game Preserve",
+        "admin_hierarchy": {
+          "poi": "Jasper Pulaski Came Preserve",
+          "neighborhood": null,
+          "city": null,
+          "county": "Pulaski County",
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Jasper Pulaski Came Preserve which is seven miles northwest of the spray area",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Winamac Fish and Game Preserve",
+        "admin_hierarchy": {
+          "poi": "Winamac Fish and Game Preserve",
+          "neighborhood": null,
+          "city": "Winamac",
+          "county": "Pulaski County",
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Winamac Fish and Game Preserve, eight miles east of the spray area",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Metropolitan Sanitary District grounds southwest of Chicago",
+        "admin_hierarchy": {
+          "poi": "Metropolitan Sanitary District",
+          "neighborhood": null,
+          "city": "Chicago",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "our company has used a new technique to treat 600 acres of scattered marijuana growth on Metropolitan Sanitary District grounds southwest of Chicago.",
+            "source_pages": [
+              "21"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Newton County",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Newton County",
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "some areas of application are in or near State wildlife refuges, particularly in Newton County",
+            "source_pages": [
+              "25"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 41.050852,
+        "lon": -86.603277,
+        "bbox": [
+          -86.603499,
+          41.050685,
+          -86.603057,
+          41.051021
+        ],
+        "source": "nominatim",
+        "confidence": 0.514,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Winamac",
+          "county": "Pulaski County",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Pulaski County, Indiana, Pulaski County, Indiana",
+        "matched_name": "Pulaski County Courthouse, 112, East Main Street, Winamac, Pulaski County, Indiana, 46996, United States",
+        "bbox_synthetic": false,
+        "importance": 0.127,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "bbox_contained_in_county",
+        "failed_containment_checks": [],
+        "site_name": "Pulaski County, Indiana",
+        "role": "primary"
+      },
+      {
+        "lat": 41.031393,
+        "lon": -86.699069,
+        "bbox": [
+          -86.930954,
+          40.909332,
+          -86.46653,
+          41.172783
+        ],
+        "source": "nominatim",
+        "confidence": 0.717,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Pulaski County",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Pulaski County, Indiana",
+        "matched_name": "Pulaski County, Indiana, United States",
+        "bbox_synthetic": false,
+        "importance": 0.534,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Richgrove Township",
+        "role": "primary"
+      },
+      {
+        "lat": 39.053781,
+        "lon": -84.922485,
+        "bbox": [
+          -84.932485,
+          39.043781,
+          -84.912485,
+          39.063781
+        ],
+        "source": "census",
+        "confidence": 0.55,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "AURORA",
+          "county": null,
+          "state": "IN",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Indiana Route 39, Indiana",
+        "matched_name": "39 INDIANA AVE, AURORA, IN, 47001",
+        "bbox_synthetic": true,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Indiana Route 39",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Pulaski County, Indiana; Richgrove Township; Indiana Route 39",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [],
+    "human_review": false,
+    "notes": [
+      "4 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 8,
+        "nominatim": 8
+      },
+      "hits": {
+        "nominatim": 6,
+        "census": 1
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.125,
+        "nominatim": 0.75
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": null,
+      "llm_corridor_endpoints": {
+        "from": null,
+        "to": null,
+        "via": "Indiana Route 39 / U.S. Route 35"
+      },
+      "n_sites": 7,
+      "n_primary": 3
+    }
+  }
+}

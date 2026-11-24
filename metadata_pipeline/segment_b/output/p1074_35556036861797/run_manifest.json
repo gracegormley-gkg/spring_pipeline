@@ -1,0 +1,2638 @@
+{
+  "alternatives": {
+    "extracted_value": [
+      {
+        "name": "No Action",
+        "description": "The agency would not promulgate a fuel economy standard for nonpassenger automobiles, potentially relying on manufacturers' voluntary fuel economy improvement plans instead.",
+        "evidence": [
+          {
+            "quote": "Take no action",
+            "source_pages": [
+              "14"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Extend Scope to NPAs Above 6,000 Pounds GVWR",
+        "description": "The standard would be expanded to cover nonpassenger automobiles with a gross vehicle weight rating exceeding 6,000 pounds, beyond the minimum statutory requirement.",
+        "evidence": [
+          {
+            "quote": "Extend the scope of the standard to NPA's above 6,000 pounds GVWR",
+            "source_pages": [
+              "59"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Standard Effective Beyond MY 1979",
+        "description": "The fuel economy standard would be issued for model years beyond 1979, rather than limiting it to a single model year.",
+        "evidence": [
+          {
+            "quote": "Make the standard effective for years beyond MY 1979",
+            "source_pages": [
+              "59"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Higher or Lower Standard",
+        "description": "The numeric fuel economy standard level would be set either higher or lower than the proposed AFES, with a higher standard potentially increasing fuel savings but risking market shifts, and a lower standard failing to meet the statutory maximum feasible requirement.",
+        "evidence": [
+          {
+            "quote": "Set a higher or lower standard",
+            "source_pages": [
+              "59"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "The basic alternatives considered are: a. Take no action, b. Extend the scope of the standard to NPA's above 6,000 pounds GVWR, c. Make the standard effective for years beyond MY 1979, and d. Set a higher or lower standard.",
+    "source_pages": [
+      14,
+      59
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 59,
+      "normalized_match_span": [
+        59,
+        26,
+        239
+      ],
+      "pages_searched": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "6000",
+        "1979"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 4,
+      "n_located": 4,
+      "n_exact_page": 4,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All four alternatives are verbatim from page 59. The No Action alternative is present. Labels match the document's own language exactly. The descriptions accurately characterize what the cited pages say about each alternative.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        14,
+        59
+      ],
+      "pages_included": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        57,
+        58,
+        59,
+        60,
+        61
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 14743
+    }
+  },
+  "eis_type": {
+    "extracted_value": "Final",
+    "evidence_quote": "FINAL ENVIRONMENTAL IMPACT STATEMENT\nPURSUANT TO SECTION 102(2)(C), PUBLIC LAW 91~190 83 STAT. 853 42 U.S.C. 4332 (2)(C)",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        76,
+        188
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "102",
+        "2",
+        "91",
+        "190",
+        "83",
+        "853",
+        "42",
+        "4332",
+        "2"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5186
+    }
+  },
+  "key_people": {
+    "extracted_value": {
+      "agency_preparers": [
+        {
+          "name": "John W. Snow",
+          "role": "Administrator, National Highway Traffic Safety Administration",
+          "organization": "National Highway Traffic Safety Administration",
+          "bucket": "agency_preparers",
+          "evidence": [
+            {
+              "quote": "John W. Snow, Administrator, National Highway Traffic Safety Administration",
+              "source_pages": [
+                "1"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "cooperating_agencies": [],
+      "consulted_entities": [],
+      "public_commenters": [],
+      "comment_response_present": false
+    },
+    "evidence_quote": "John W. Snow, Administrator, National Highway Traffic Safety Administration",
+    "source_pages": [
+      1
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes",
+      "Q11": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "key_people",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        279,
+        351
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 1,
+      "n_located": 1,
+      "n_exact_page": 1,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Document is dated 3/3/77, predating the modern 40 CFR \u00a71501.8 cooperating-agency schema (1978). However, cooperating_agencies is empty, which is the correct answer for this document. Q10 fires but the field-specific rule 4 only triggers HUMAN_REVIEW if cooperating_agencies is non-empty; since it is empty, no policy override applies. The extracted value correctly identifies John W. Snow as Administ",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1
+      ],
+      "pages_included": [
+        1,
+        2,
+        3
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 2645
+    }
+  },
+  "lead_agency": {
+    "extracted_value": [
+      "National Highway Traffic Safety Administration"
+    ],
+    "evidence_quote": "NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        29,
+        75
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5186
+    }
+  },
+  "location": {
+    "extracted_value": {
+      "places": [],
+      "is_multi_site": false,
+      "geocoded": [],
+      "scope": "national",
+      "textual_location": "national",
+      "corridor": false
+    },
+    "evidence_quote": null,
+    "source_pages": [],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "no",
+      "Q2": "n/a",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "n/a",
+      "Q11": "n/a"
+    },
+    "composite": 0.15,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "reduced_geocoder_stack",
+    "failure_tag": "T01_missing_citation",
+    "bucket": "location",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "reduced_geocoder_stack",
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "no",
+    "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "No pages were cited. The extracted value asserts scope=national with no geocoded sites, which under the rubric would be a PASS if supported \u2014 but there is no cited evidence to verify that this document is in fact a national rulemaking with no project site. Without any cited pages, the claim is unverifiable and must be re-extracted with proper page citations.; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": null,
+      "replaced": false,
+      "error": null,
+      "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+    },
+    "evidence_meta": {
+      "cited_pages": [],
+      "pages_included": [],
+      "pages_omitted": [],
+      "window_mode": "none",
+      "truncated": false,
+      "n_chars": 0
+    }
+  },
+  "summary.affected_community": {
+    "extracted_value": "The standard directly affects domestic vehicle manufacturers \u2014 General Motors, Ford, Chrysler, American Motors Corporation (AMC), and International Harvester \u2014 who must redesign their 1979 vehicles to meet the requirement. It also affects foreign-affiliated producers whose vehicles are sold under domestic brand names (called 'captive imports'), such as the Chevrolet LUV (made by Isuzu) and the Ford Courier (made by Toyo-Kogyo), with about 50,000 of each expected to be imported. Consumers who buy these vehicles face an estimated $24 per-vehicle price increase, and the broader national public benefits from projected gasoline savings of 69.1 to 102.7 million gallons per year. The United Auto Workers also commented, worried that including captive imports in domestic fleet averages could stimulate foreign production at the expense of domestic jobs.",
+    "evidence_quote": "approximately 50,000 1979 LUV's and 50,000 1979 Couriers will be imported into this country",
+    "source_pages": [
+      9,
+      36,
+      128,
+      130,
+      145,
+      160
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 0.5
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 128,
+      "normalized_match_span": [
+        128,
+        1167,
+        1258
+      ],
+      "pages_searched": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        34,
+        35,
+        36,
+        37,
+        38,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        143,
+        144,
+        145,
+        146,
+        147,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "50000",
+        "1979",
+        "50000",
+        "1979"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verify against cited pages: domestic manufacturers (GM, Ford, Chrysler, AMC, International Harvester) on pp. 36 and 145; captive imports (Chevrolet LUV/Isuzu, Ford Courier/Toyo-Kogyo) and ~50,000 each on pp. 128 and 36; $24 per-vehicle price increase on p. 160; 69.1 to 102.7 million gallons gasoline savings on p. 9; UAW comment about stimulating foreign production at expense of domestic",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        9,
+        36,
+        128,
+        130,
+        145,
+        160
+      ],
+      "pages_included": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        34,
+        35,
+        36,
+        37,
+        38,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        143,
+        144,
+        145,
+        146,
+        147,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 37317
+    }
+  },
+  "summary.alternatives_overview": {
+    "extracted_value": "National Highway Traffic Safety Administration (NHTSA) considered four main alternatives. First, taking no action was rejected because Section 502(b) of Title V of the Motor Vehicle Information and Cost Savings Act requires the agency to set a standard, and without one, nonpassenger automobiles are projected to grow from 8.7% to 20% of total highway vehicle fuel use by 1985. Second, extending the standard to heavier vehicles (6,000 to 10,000 pounds) was rejected for model year 1979 because the Environmental Protection Agency (EPA) could not supply the necessary baseline fuel-economy data in time. Third, setting standards for model years beyond 1979 was deferred, with the agency citing concern that regulating only lighter vehicles could push buyers toward heavier, unregulated vehicles and reduce overall fleet fuel economy. Fourth, setting the standard higher or lower was rejected \u2014 a higher level risked those same market shifts, and a lower level would fail the statutory 'maximum feasible average fuel economy' requirement. The agency also split four-wheel-drive jeep-type vehicles with wheelbases under 110 inches into a separate class, and reduced the originally proposed 18.7 mpg figure to 17.2 mpg to reflect an 8 percent effect from revised EPA test procedures.",
+    "evidence_quote": "Section 502(b) of Title V of the Motor Vehicle Information\nand Cost Savings Act, 15 U.S.C. 2002(b), requires the\nSecretary of Transportation to prescribe, by rule,\naverage fuel economy standards for nonpassenger automobiles",
+    "source_pages": [
+      14,
+      15,
+      16,
+      60,
+      117,
+      135
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.75,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 14,
+      "normalized_match_span": [
+        14,
+        932,
+        1148
+      ],
+      "pages_searched": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        58,
+        59,
+        60,
+        61,
+        62,
+        115,
+        116,
+        117,
+        118,
+        119,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "502",
+        "15",
+        "2002"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 8,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All four alternatives (take no action, extend to heavier vehicles, extend to MY 1980+, set higher/lower levels) are present at pages 14-18 and 59. Dismissal rationales given. The 8.7%/20%, 6,000-10,000 pounds, 18.7 mpg to 17.2 mpg, 8 percent, and 110-inch wheelbase figures all verify. NHTSA and EPA acronyms are used but the document itself uses them without expansion in the same context, and these",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        14,
+        15,
+        16,
+        60,
+        117,
+        135
+      ],
+      "pages_included": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        58,
+        59,
+        60,
+        61,
+        62,
+        115,
+        116,
+        117,
+        118,
+        119,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 30653
+    }
+  },
+  "summary.environmental_impact": {
+    "extracted_value": "Across both vehicle classes combined, the standard is projected to save between 69.1 million and 102.7 million gallons of gasoline per year, and between 691 million and 1,027 million gallons over the fleet's lifetime \u2014 equivalent to between 18.13 million and 26.9 million barrels of oil in net energy terms after accounting for the added energy to produce lighter materials. Achieving these savings would require using about 10 pounds more aluminum and 10 pounds more plastic per vehicle in place of steel, adding roughly 5.26 million pounds each of aluminum and plastics per model year and reducing steel and cast iron use by about 42 million pounds (0.018 percent of U.S. consumption). Larger catalytic converters needed to meet 1979 emissions rules would increase platinum and palladium use by about 2,200 troy ounces (a 2.7 percent increase over Environmental Protection Agency (EPA)'s projected baseline of 180,000 troy ounces for vehicles of 6,000 pounds gross vehicle weight rating (GVWR) and less). Switching to lighter materials causes small decreases in water quality, small increases in industrial water demand and stationary-source air pollution, and a minor solid-waste problem because plastics do not decompose readily in landfills. Noise impacts are expected to be imperceptible at the community level, and little change in overall air quality is anticipated.",
+    "evidence_quote": "The combined fleet savings for both classes would be between 69.1 million gallons and 102.7 million gallons per year and 691 million gallons and 1027 million gallons for the lifetime of the fleet.",
+    "source_pages": [
+      36,
+      41,
+      46,
+      49,
+      55,
+      73,
+      74
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "n/a"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_numeric",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.75,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 49,
+      "normalized_match_span": [
+        49,
+        0,
+        195
+      ],
+      "pages_searched": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "69.1million",
+        "102.7million",
+        "691million",
+        "1027million"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 9,
+      "n_exact_page": 9,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All figures verify against cited pages: 69.1-102.7 million gallons/year and 691-1027 million gallons lifetime (p.49); 18.13-26.9 million barrels of oil net energy savings (pp.53-54); 10 pounds aluminum and 10 pounds plastic per vehicle, 5.26 million pounds each, 42 million pounds steel/cast iron, 0.018 percent (pp.36-37, 43-44, 73); 2,200 troy ounces, 2.7 percent, 180,000 troy ounces for 6,000 pou",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        36,
+        41,
+        46,
+        49,
+        55,
+        73,
+        74
+      ],
+      "pages_included": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 35245
+    }
+  },
+  "summary.overview": {
+    "extracted_value": "The National Highway Traffic Safety Administration (NHTSA) is setting a mandatory minimum fuel economy standard of 17.2 miles per gallon for model year 1979 light trucks, vans, and utility vehicles (called 'nonpassenger automobiles') weighing 6,000 pounds or less, with a separate lower standard of 15.8 mpg for four-wheel-drive jeep-type vehicles. The rule directly affects five manufacturers \u2014 General Motors, Ford, Chrysler, American Motors Corporation, and International Harvester \u2014 along with consumers facing an estimated $24 per-vehicle price increase, and is projected to save roughly 102.5 million gallons of gasoline per year across the 1979 fleet. NHTSA considered four alternatives \u2014 taking no action, extending coverage to heavier vehicles, setting multi-year standards, and setting a higher or lower mpg level \u2014 and rejected each, while also splitting jeep-type vehicles into a separate class and reducing the originally proposed 18.7 mpg figure by 8 percent to account for revised Environmental Protection Agency (EPA) test procedures. Environmental effects include major gasoline savings offset by increased use of aluminum and plastics (adding about 5.26 million pounds each), a 2.7 to 9 percent increase in platinum and palladium use for catalytic converters, and minor increases in solid waste, industrial water demand, and stationary-source air pollution. All five manufacturers submitted comments arguing the proposed standard was too high because of fuel-economy penalties from tighter emissions rules and new testing procedures; NHTSA rejected the emissions-penalty claims as unsupported but accepted the testing-procedure effect.",
+    "evidence_quote": "The agency estimates that 102,500,000 gallons of gasoline will be saved annually by the 1979 nonpassenger automobile fleet, over 1976 levels.",
+    "source_pages": [
+      2,
+      3,
+      59,
+      73,
+      74,
+      113,
+      117,
+      135,
+      145,
+      152,
+      160
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.928571,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 113,
+      "normalized_match_span": [
+        113,
+        926,
+        1065
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        57,
+        58,
+        59,
+        60,
+        61,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        133,
+        134,
+        135,
+        136,
+        137,
+        143,
+        144,
+        145,
+        146,
+        147,
+        150,
+        151,
+        152,
+        153,
+        154,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "102500000",
+        "1979",
+        "1976"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All key claims verify against the cited pages. The 17.2 mpg standard and 15.8 mpg jeep-type standard are confirmed on page 2 and 113. The 102.5 million gallons figure matches page 113 ('102,500,000 gallons'). The $24 per-vehicle price increase is confirmed on page 160 ('the NHTSA estimate of $24.00 per vehicle retail price increase'). The 5.26 million pounds each of aluminum and plastics is confir",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        2,
+        3,
+        59,
+        73,
+        74,
+        113,
+        117,
+        135,
+        145,
+        152,
+        160
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        57,
+        58,
+        59,
+        60,
+        61,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        133,
+        134,
+        135,
+        136,
+        137,
+        143,
+        144,
+        145,
+        146,
+        147,
+        150,
+        151,
+        152,
+        153,
+        154,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 60072
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The National Highway Traffic Safety Administration (NHTSA) is setting a mandatory minimum average fuel economy standard for nonpassenger automobiles (vans, pickup trucks, and general utility vehicles such as jeeps and other off-road vehicles) weighing 6,000 pounds or less, manufactured in model year 1979. The final rule sets 17.2 mpg for most of these vehicles and a separate lower standard of 15.8 mpg for four-wheel-drive jeep-type vehicles, and is projected to save about 102.5 million gallons of gasoline per year compared to 1976 levels. The standard is required by section 502(b) of the Motor Vehicle Information and Cost Savings Act, which directs the Secretary of Transportation to set it at the level of 'maximum feasible fuel economy'; manufacturers who fall short face a civil penalty of $5 for each one-tenth of a mile-per-gallon shortfall multiplied by the number of vehicles they produce.",
+    "evidence_quote": "The standard for four-wheel drive nonpassenger automobiles which are jeep-type vehicles is 15.8 mpg. The standard for all other nonpassenger automobiles is 17.2 mpg.",
+    "source_pages": [
+      3,
+      23,
+      113,
+      157
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 113,
+      "normalized_match_span": [
+        113,
+        627,
+        790
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24,
+        25,
+        111,
+        112,
+        113,
+        114,
+        115,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "15.8",
+        "17.2"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 5,
+      "n_located": 5,
+      "n_exact_page": 5,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verified: NHTSA setting standard for nonpassenger automobiles \u22646,000 lbs GVWR for MY 1979 (pp.3, 113); 17.2 mpg and 15.8 mpg standards (pp.113, 115); 102.5 million gallons savings vs 1976 levels (p.113); section 502(b) of Motor Vehicle Information and Cost Savings Act (p.114); maximum feasible fuel economy (p.157); $5 per tenth mpg civil penalty (p.23). Acronym NHTSA is expanded on firs",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        23,
+        113,
+        157
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        21,
+        22,
+        23,
+        24,
+        25,
+        111,
+        112,
+        113,
+        114,
+        115,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 23402
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "All five major domestic manufacturers \u2014 General Motors, Ford, Chrysler, AMC, and International Harvester \u2014 submitted comments arguing the originally proposed 18.7 mpg standard was too high. They cited fuel economy penalties ranging from 3 to 15 percent from tighter EPA emissions rules and revised testing procedures, with International Harvester estimating a 10 to 15 percent penalty from the emissions standard alone. NHTSA rejected the emissions-penalty claims as unsupported by the manufacturers' own data but accepted an 8 percent effect from revised testing procedures, based most convincingly on Ford's data from 96 vehicles in 550 separate tests. AMC also argued its Jeep CJ should be treated separately or excluded entirely as an off-road vehicle. The United Auto Workers opposed including captive imports in domestic fleets. The Federal Energy Administration flagged market-shift and cumulative plastics-disposal concerns, the U.S. Forest Service worried trucks would be redesigned in ways that limit specialized work applications, and the Society of the Plastics Industry disputed NHTSA's energy and incineration figures for plastics. No comments were received from consumer groups.",
+    "evidence_quote": "International Harvester believes the penalty due to the emission standard will be 10 - 15 percent.",
+    "source_pages": [
+      28,
+      93,
+      107,
+      110,
+      115,
+      145,
+      146,
+      152,
+      153
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.818182,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 146,
+      "normalized_match_span": [
+        146,
+        134,
+        228
+      ],
+      "pages_searched": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        91,
+        92,
+        93,
+        94,
+        95,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "10",
+        "15"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 11,
+      "n_located": 9,
+      "n_exact_page": 9,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Several claims are not supported by the cited pages. (1) The value states manufacturers 'cited fuel economy penalties ranging from 3 to 15 percent from tighter EPA emissions rules and revised testing procedures' \u2014 but the document separates these: emission-standard penalties were 3% (Ford), 5% (GM), 7% (Chrysler), >10% (AMC combined), 10-15% (IH); testing-procedure effects were 6% (Chrysler), 6.2%; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        28,
+        93,
+        107,
+        110,
+        115,
+        145,
+        146,
+        152,
+        153
+      ],
+      "pages_included": [
+        26,
+        27,
+        28,
+        29,
+        30,
+        91,
+        92,
+        93,
+        94,
+        95,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 45402
+    }
+  },
+  "summary_of_interest": {
+    "extracted_value": [
+      {
+        "claim": "The Federal Energy Administration warned that even though plastics disposal is minor for this single rule, the cumulative effect of the entire multi-year fuel economy program would generate a large accumulation of non-degradable plastic waste \u2014 an inter-agency flag that the EIS's narrow single-year scope was hiding a long-run solid-waste problem.",
+        "salience_criterion": "cross_jurisdictional",
+        "page": 93,
+        "evidence_quote": "FEA pointed out that although the disposal of plastics is quite minor for this particular standard, the effects of the total fuel economy program over many years will add up to a large accumulation.",
+        "why_notable": "One federal agency is explicitly telling another that its EIS scope is too narrow to capture the real cumulative impact, a cross-agency disagreement about analytical boundaries.",
+        "evidence": [
+          {
+            "quote": "FEA pointed out that although the disposal of plastics is quite minor for this particular standard, the effects of the total fuel economy program over many years will add up to a large accumulation.",
+            "source_pages": [
+              "93"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "NHTSA identified a 'market shift' risk in which the fuel economy rule could make light trucks more attractive and push consumers out of passenger cars into less-regulated trucks with higher emissions \u2014 potentially producing a net air-quality loss \u2014 but admitted no methodology existed to quantify it.",
+        "salience_criterion": "unusual_impact",
+        "page": 101,
+        "evidence_quote": "the increased fuel economy of NPA's may make them more attractive to consumers and thereby encourage a shift from passenger automobiles to NPA's",
+        "why_notable": "The agency acknowledges a potentially perverse environmental outcome of its own rule \u2014 induced demand for a more-polluting vehicle class \u2014 without the analytical tools to measure it.",
+        "evidence": [
+          {
+            "quote": "the increased fuel economy of NPA's may make them more attractive to consumers and thereby encourage a shift from passenger automobiles to NPA's",
+            "source_pages": [
+              "101"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "NHTSA rejected every manufacturer's claim that tighter 1979 NOx emissions standards would impose a 3\u201315% fuel economy penalty, finding the industry's own test data did not support the asserted penalty.",
+        "salience_criterion": "contested",
+        "page": 152,
+        "evidence_quote": "NHTSA considers the manufacturers' claims of a fuel economy penalty resulting from the need to reduce NOx emissions in MY 1979 to be unsupported by their submissions.",
+        "why_notable": "The agency flatly rejects a unified industry technical claim, a substantive factual dispute central to how strict the final standard would be.",
+        "evidence": [
+          {
+            "quote": "NHTSA considers the manufacturers' claims of a fuel economy penalty resulting from the need to reduce NOx emissions in MY 1979 to be unsupported by their submissions.",
+            "source_pages": [
+              "152"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The U.S. Forest Service, an unusual commenter on a fuel-economy rule, warned that fuel economy targets would force manufacturers to design trucks that could no longer perform specialized work applications its personnel relied on.",
+        "salience_criterion": "unusual_impact",
+        "page": 110,
+        "evidence_quote": "The Forest Service expressed concern that fuel economy goals will force manufacturers to design tracks in a limited manner which inhibits their usefulness in a variety of applications.",
+        "why_notable": "A land-management agency is raising a functional-utility objection to a vehicle-regulation EIS, an atypical affected party for a NHTSA rulemaking.",
+        "evidence": [
+          {
+            "quote": "The Forest Service expressed concern that fuel economy goals will force manufacturers to design tracks in a limited manner which inhibits their usefulness in a variety of applications.",
+            "source_pages": [
+              "110"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The UAW opposed treating foreign-made 'captive imports' like the Chevrolet LUV (Isuzu) and Ford Courier (Toyo-Kogyo) as part of domestic manufacturers' fleets, arguing it would stimulate foreign production at the expense of U.S. jobs \u2014 an employment-and-trade concern injected into a fuel economy EIS.",
+        "salience_criterion": "unusual_impact",
+        "page": 130,
+        "evidence_quote": "AMC objected because it believes the net effect of the inclusion of the captive imports would be to discriminate against non-importers and stimulate foreign production at the expense of domestic production.",
+        "why_notable": "A labor union and a domestic manufacturer are using the EIS process to contest an international-trade structural choice, not a traditional environmental impact.",
+        "evidence": [
+          {
+            "quote": "AMC objected because it believes the net effect of the inclusion of the captive imports would be to discriminate against non-importers and stimulate foreign production at the expense of domestic production.",
+            "source_pages": [
+              "130"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "Public comment directly moved the final standard: NHTSA lowered the proposed 18.7 mpg figure to 17.2 mpg after accepting Ford's test data from 96 vehicles across 550 tests showing an 8% effect from EPA's revised fuel-economy test procedures.",
+        "salience_criterion": "community_pushback",
+        "page": 153,
+        "evidence_quote": "The agency believes that the data submitted by Ford are the most meaningful because of the large number of vehicles tested (96 vehicles) in 550 separate tests",
+        "why_notable": "The page documents a specific, traceable change \u2014 a 1.5 mpg reduction in the binding standard \u2014 caused by one commenter's evidentiary submission.",
+        "evidence": [
+          {
+            "quote": "The agency believes that the data submitted by Ford are the most meaningful because of the large number of vehicles tested (96 vehicles) in 550 separate tests",
+            "source_pages": [
+              "153"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "FEA pointed out that although the disposal of plastics is quite minor for this particular standard, the effects of the total fuel economy program over many years will add up to a large accumulation.",
+    "source_pages": [
+      93,
+      101,
+      110,
+      130,
+      152,
+      153
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7a": "no",
+      "Q7b": "no",
+      "Q7c": "n/a",
+      "Q7d": "yes"
+    },
+    "composite": 0.65,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": "T17_manufactured_salience",
+    "bucket": "summary_of_interest",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "critic_verdict",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 93,
+      "normalized_match_span": [
+        93,
+        682,
+        878
+      ],
+      "pages_searched": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        99,
+        100,
+        101,
+        102,
+        103,
+        108,
+        109,
+        110,
+        111,
+        112,
+        128,
+        129,
+        130,
+        131,
+        132,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 0
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple entries have problems. Entry 6 (claim about NHTSA lowering 18.7 mpg to 17.2 mpg): the figure 17.2 mpg does not appear on page 153 or surrounding cited pages \u2014 this is a fabricated numeric claim (T02_numeric_hallucination). Entry 5 (UAW opposing captive imports with employment/trade concern): the evidence_quote actually attributes the 'stimulate foreign production at the expense of domesti; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        93,
+        101,
+        110,
+        130,
+        152,
+        153
+      ],
+      "pages_included": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        99,
+        100,
+        101,
+        102,
+        103,
+        108,
+        109,
+        110,
+        111,
+        112,
+        128,
+        129,
+        130,
+        131,
+        132,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 33512
+    }
+  },
+  "themes": {
+    "extracted_value": {
+      "themes": [
+        "Transportation Infrastructure",
+        "Energy Systems",
+        "Industrial Production and Materials"
+      ],
+      "subthemes": [
+        "Mobility Networks and Connectivity",
+        "Energy Distribution and Consumption",
+        "Resource Extraction and Material Flows",
+        "Industrial Manufacturing and Pollution"
+      ]
+    },
+    "evidence_quote": "Average Fuel Economy Standard for Nonpassenger Automobiles, Model Year 1979",
+    "source_pages": [
+      3,
+      113
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "no"
+    },
+    "composite": 0.3,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "critic_verdict",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": null,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
+      "normalized_match_span": [
+        3,
+        171,
+        245
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1979"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The document is an EIS for the Average Fuel Economy Standard for Nonpassenger Automobiles (MY 1979) \u2014 it concerns fuel economy regulation for light trucks and vans. The themes 'Transportation Infrastructure' (subtheme 'Mobility Networks and Connectivity') and 'Industrial Production and Materials' (subthemes 'Resource Extraction and Material Flows' and 'Industrial Manufacturing and Pollution') are ; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        113
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        111,
+        112,
+        113,
+        114,
+        115
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 10708
+    }
+  },
+  "title": {
+    "extracted_value": "Average fuel economy standard for nonpassenger automobiles, model year 1979 : environmental impact statement.",
+    "evidence_quote": "Average Fuel Economy Standard for Nonpassenger Automobiles, Model Year 1979",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
+      "normalized_match_span": [
+        3,
+        171,
+        245
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1979"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Title confirmed on page 3 under 'Title of Action' and on page 1 cover. The extracted value adds 'environmental impact statement' as a subtitle descriptor, consistent with the document's cover page designation as a 'FINAL ENVIRONMENTAL IMPACT STATEMENT'. The slight formatting differences (capitalization, punctuation) are within acceptable OCR-normalization tolerance.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5186
+    }
+  },
+  "year": {
+    "extracted_value": 1977,
+    "evidence_quote": "John W. Snow, Administrator, National Highway Traffic Safety Administration\nDate: 3/3/77",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 0.5,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        279,
+        363
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "3",
+        "3",
+        "77"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The signature date '3/3/77' on page 1 clearly establishes 1977. The source_type 'signature' matches the administrator's signed date on page 1. No OCR ambiguity \u2014 '77' is unambiguous in context. No higher-priority conflicting date found.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5186
+    }
+  },
+  "_meta": {
+    "doc_id": "p1074_35556036861797",
+    "artifact_stage": "v1",
+    "generated_at": "2026-11-18T17:12:59+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
+    "plan_ref": "MCAL_PLAN 3.12",
+    "schema_keys": [
+      "extracted_value",
+      "evidence_quote",
+      "source_pages",
+      "verdict",
+      "rubric_answers",
+      "composite",
+      "applied_tau",
+      "gated_to_human",
+      "gate_reason",
+      "failure_tag",
+      "bucket",
+      "artifact_stage",
+      "judge_model"
+    ],
+    "n_fields": 15,
+    "reserved_keys": [
+      "_meta",
+      "_rollup",
+      "_null_tag_monitor"
+    ],
+    "reviewer_note": "Every field is present, gated or not, with its raw extraction (MCAL_PLAN 7 Q8). Grade `extracted_value` against `evidence_quote` and `source_pages`; `gate_reason` says why the field was routed to a human. `extracted_value: []` on summary_of_interest is a legitimate 'this document is routine'; `null` plus a gate_reason is a generation failure."
+  },
+  "_rollup": {
+    "doc_id": "p1074_35556036861797",
+    "artifact_stage": "v1",
+    "geocoder_stack": "reduced",
+    "n_fields": 15,
+    "n_gated": 11,
+    "n_passed": 4,
+    "gate_rate": 0.7333,
+    "gate_reasons": {
+      "none": 4,
+      "bucket_saturated": 6,
+      "critic_verdict": 1,
+      "bucket_degenerate_severe": 3,
+      "reduced_geocoder_stack": 1
+    },
+    "verdicts": {
+      "PASS": 4,
+      "HUMAN_REVIEW": 11
+    },
+    "per_bucket": {
+      "M1": {
+        "n_fields": 4,
+        "n_gated": 0,
+        "n_passed": 4,
+        "gate_reasons": {},
+        "tau_deployed": 0.5,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": false,
+        "N_wrong_docs": 3
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_gated": 5,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 4,
+          "critic_verdict": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 5
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 3
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 0
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_gated": 2,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 2
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 1
+      },
+      "location": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "reduced_geocoder_stack": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      }
+    },
+    "null_tag": {
+      "M1": {
+        "n_fields": 4,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_human_review": 1,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 4
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 2
+      },
+      "location": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      }
+    },
+    "summary_coverage": {
+      "n_chunks": 4,
+      "n_chunks_summarized": 4,
+      "n_chunks_available": 4,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 67,
+      "n_located": 59,
+      "n_exact_page": 59,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
+    },
+    "summary_of_interest": {
+      "present": true,
+      "generation_failure": false,
+      "non_empty": true,
+      "n_entries": 6,
+      "salience_criterion_counts": {
+        "contested": 1,
+        "unusual_impact": 3,
+        "large_magnitude": 0,
+        "novel_alternative": 0,
+        "community_pushback": 1,
+        "precedent": 0,
+        "cross_jurisdictional": 1
+      },
+      "off_vocabulary_criteria": [],
+      "n_t17_manufactured_salience": 1,
+      "n_t18_duplicates_summary": 0,
+      "overlap_with_standard_summary": {
+        "jaccard": 0.2093,
+        "n_soi_tokens": 197,
+        "n_summary_tokens": 375,
+        "per_entry_jaccard": [
+          0.0526,
+          0.0558,
+          0.0541,
+          0.0458,
+          0.0643,
+          0.0696
+        ],
+        "max_entry_jaccard": 0.0696,
+        "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
+      },
+      "nonempty_rate_ceiling": 0.6,
+      "soi_useful": null
+    },
+    "critic": {
+      "n_fields": 15,
+      "verdicts": {
+        "PASS": 11,
+        "RE_EXTRACT": 4
+      },
+      "overrides": {},
+      "n_quote_checked": 14,
+      "n_quote_verified": 14,
+      "evidence_quote_verifiable_rate": 1.0,
+      "n_off_vocabulary_tags": 0,
+      "n_null_tag_human_review": 0,
+      "n_schema_violations": 0,
+      "n_evidence_truncated": 0
+    },
+    "re_extract": {
+      "summary.public_response": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary_of_interest": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "themes": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "location": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": null,
+        "replaced": false,
+        "error": null,
+        "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+      }
+    }
+  },
+  "_null_tag_monitor": {
+    "threshold": 0.15,
+    "taxonomy_refresh_recommended": true,
+    "buckets_needing_refresh": [
+      "M1",
+      "key_people",
+      "summary_narrative",
+      "summary_numeric"
+    ],
+    "n_docs_rolling": 19,
+    "per_bucket": {
+      "M1": {
+        "n_fields": 76,
+        "n_human_review": 6,
+        "n_null_tag": 3,
+        "n_off_vocabulary": 3,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0,
+        "null_tag_rate": 0.5,
+        "exceeds_threshold": true
+      },
+      "summary_narrative": {
+        "n_fields": 95,
+        "n_human_review": 68,
+        "n_null_tag": 25,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 23,
+        "null_tag_rate": 0.3676,
+        "exceeds_threshold": true
+      },
+      "summary_numeric": {
+        "n_fields": 19,
+        "n_human_review": 14,
+        "n_null_tag": 5,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 5,
+        "null_tag_rate": 0.3571,
+        "exceeds_threshold": true
+      },
+      "summary_of_interest": {
+        "n_fields": 19,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 18,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "alternatives+themes": {
+        "n_fields": 38,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 38,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "location": {
+        "n_fields": 19,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 19,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "key_people": {
+        "n_fields": 19,
+        "n_human_review": 14,
+        "n_null_tag": 7,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 4,
+        "null_tag_rate": 0.5,
+        "exceeds_threshold": true
+      }
+    },
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
+    "halt_condition": false
+  }
+}

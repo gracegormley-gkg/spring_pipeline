@@ -1,0 +1,2747 @@
+{
+  "alternatives": {
+    "extracted_value": [
+      {
+        "name": "No Action",
+        "description": "Taking no action on the Randolph project, leaving scheduled funds to be used elsewhere with no relocation, rehabilitation, or redevelopment occurring.",
+        "evidence": [
+          {
+            "quote": "\"No Action\" could be taken",
+            "source_pages": [
+              "56"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Reduced Project Scope",
+        "description": "Limiting the project by eliminating the rehabilitation program and area, making the entire project a clearance-only redevelopment zone.",
+        "evidence": [
+          {
+            "quote": "The Type and Size of the Project could be Changed",
+            "source_pages": [
+              "56"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Project Relocation",
+        "description": "Reassigning the urban renewal project to a different area within the city of Richmond rather than the Randolph neighborhood.",
+        "evidence": [
+          {
+            "quote": "The Location of the Project could be moved",
+            "source_pages": [
+              "57"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "\"No Action\" could be taken, 2. The type and size of the project could be reduced, or 3. The location of the project could be moved.",
+    "source_pages": [
+      56,
+      57
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "n/a",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 56,
+      "normalized_match_span": [
+        56,
+        192,
+        316
+      ],
+      "pages_searched": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "2",
+        "3"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 3,
+      "n_located": 3,
+      "n_exact_page": 3,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        56,
+        57
+      ],
+      "pages_included": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 10675
+    }
+  },
+  "eis_type": {
+    "extracted_value": "Final",
+    "evidence_quote": "FINAL ENVIRONMENTAL IMPACT STATEMENT",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": null,
+      "matched_page": 2,
+      "normalized_match_span": [
+        2,
+        49,
+        85
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=n/a"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 4655
+    }
+  },
+  "key_people": {
+    "extracted_value": {
+      "agency_preparers": [
+        {
+          "name": "Richmond Area Office",
+          "role": "Preparer",
+          "organization": "U. S. Department of Housing and Urban Development",
+          "bucket": "agency_preparers",
+          "evidence": [
+            {
+              "quote": "Richmond Area Office",
+              "source_pages": [
+                "2"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Philadelphia Regional Office",
+          "role": "Preparer",
+          "organization": "U. S. Department of Housing and Urban Development",
+          "bucket": "agency_preparers",
+          "evidence": [
+            {
+              "quote": "Philadelphia Regional Office",
+              "source_pages": [
+                "2"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "cooperating_agencies": [],
+      "consulted_entities": [],
+      "public_commenters": [],
+      "comment_response_present": false
+    },
+    "evidence_quote": "Prepared by:\nRichmond Area Office\nPhiladelphia Regional Office\nU. S. Department of Housing and Urban Development",
+    "source_pages": [
+      2
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes",
+      "Q11": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "key_people",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 2,
+      "normalized_match_span": [
+        2,
+        185,
+        294
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 2,
+      "n_located": 2,
+      "n_exact_page": 2,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Document is dated May 1973, predating the modern 40 CFR \u00a71501.8 cooperating-agency schema (1978). The cooperating_agencies bucket is empty, which is correct. The two preparers \u2014 Richmond Area Office and Philadelphia Regional Office, both under U.S. Department of Housing and Urban Development \u2014 are directly supported by the 'Prepared by:' block on page 2. No cooperating agencies, consulted entities",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        2
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 4002
+    }
+  },
+  "lead_agency": {
+    "extracted_value": [
+      "Department of Housing and Urban Development"
+    ],
+    "evidence_quote": "PREPARED BY\nDEPARTMENT OF HOUSING AND URBAN DEVELOPMENT",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        61,
+        116
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 4655
+    }
+  },
+  "location": {
+    "extracted_value": {
+      "places": [
+        {
+          "name": "Randolph Urban Renewal Area",
+          "admin_hierarchy": {
+            "poi": "Randolph Urban Renewal Area",
+            "neighborhood": "Randolph",
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "The Randolph Urban Renewal Area, Project Number Va. R-58, a Title I project, is located in Richmond, Virginia",
+              "source_pages": [
+                "13"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Oregon Hill",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": "Oregon Hill",
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "On the eastern edge of Randolph is the predominantly white and generally low income community of Oregon Hill.",
+              "source_pages": [
+                "13"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Hollywood Cemetery",
+          "admin_hierarchy": {
+            "poi": "Hollywood Cemetery",
+            "neighborhood": null,
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The eastern border is defined by Linden Street and Hollywood Cemetery",
+              "source_pages": [
+                "13"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Riverview Cemetery",
+          "admin_hierarchy": {
+            "poi": "Riverview Cemetery",
+            "neighborhood": null,
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "Riverview Cemetery and the Maymount Community border Randolph on the south separated by Colorado Avenue.",
+              "source_pages": [
+                "14"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Maymont Community",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": "Maymont",
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The Maymont Community to the west and south is a black community of approximately 2,000 members residing in single family detached homes",
+              "source_pages": [
+                "14"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Byrd Park",
+          "admin_hierarchy": {
+            "poi": "Byrd Park",
+            "neighborhood": null,
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "Byrd Park and Davis Avenue adjacent to Byrd Park constitute the western border of Randolph. Byrd Park is Richmond's largest park",
+              "source_pages": [
+                "14"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "is_multi_site": false,
+      "geocoded": [
+        {
+          "lat": 37.543007,
+          "lon": -77.463959,
+          "bbox": [
+            -77.473959,
+            37.533007,
+            -77.453959,
+            37.553007
+          ],
+          "source": "nominatim",
+          "confidence": 0.598,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Richmond",
+            "county": null,
+            "state": "Virginia",
+            "country": "United States"
+          },
+          "level": "neighborhood",
+          "query": "Randolph, Richmond, Virginia",
+          "matched_name": "Randolph, Richmond, Virginia, 23220, United States",
+          "bbox_synthetic": false,
+          "importance": 0.296,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "neighborhood",
+          "acceptance_reason": "bbox_contained_in_city",
+          "failed_containment_checks": [],
+          "site_name": "Randolph Urban Renewal Area",
+          "role": "primary"
+        }
+      ],
+      "scope": "site",
+      "textual_location": "Randolph Urban Renewal Area",
+      "corridor": false
+    },
+    "evidence_quote": "The Randolph Urban Renewal Area, Project Number Va. R-58, a Title I project, is located in Richmond, Virginia",
+    "source_pages": [
+      13,
+      14
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes",
+      "Q11": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "reduced_geocoder_stack",
+    "failure_tag": null,
+    "bucket": "location",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "reduced_geocoder_stack",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 13,
+      "normalized_match_span": [
+        13,
+        62,
+        166
+      ],
+      "pages_searched": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "58"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All six places are directly supported by verbatim quotes from pages 13\u201314. The primary site (Randolph Urban Renewal Area) geocoded to the Randolph neighborhood in Richmond, Virginia at lat 37.543007 / lon -77.463959, which is appropriate specificity for a neighborhood-scale urban renewal project. The five reference sites (Oregon Hill, Hollywood Cemetery, Riverview Cemetery, Maymont Community, Byrd",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        13,
+        14
+      ],
+      "pages_included": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 9218
+    }
+  },
+  "summary.affected_community": {
+    "extracted_value": "Randolph is a predominantly Black, low-income residential community of roughly 9,000 to 12,000 people, mostly in census tracts 413 and 414 in Richmond. In census tract 413, mean family income in 1970 was $5,939 against a citywide average of $10,620, and 27.8 percent of families lived below the poverty line. About 63 percent of residents are renters and 37 percent are homeowners, yet 58 percent have lived at the same address for at least five years. The project will displace at least 1,814 households, 49 businesses, and 13 non-profit organizations \u2014 including 141 elderly families and 981 elderly individuals \u2014 and clear buildings housing more than 4,000 residents. The neighborhood contains four elementary schools serving 1,567 children, one pharmacy, and no library or health clinic.",
+    "evidence_quote": "Of the 9,000 persons living in the Randolph Community 98 percent are black.",
+    "source_pages": [
+      44,
+      45,
+      48,
+      49,
+      51,
+      53,
+      105
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.916667,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 48,
+      "normalized_match_span": [
+        48,
+        1685,
+        1759
+      ],
+      "pages_searched": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "9000",
+        "98"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verify: 9,000-12,000 population (pp. 44, 48), census tracts 413 and 414 (p. 49), mean family income $5,939 vs $10,620 citywide (pp. 48-49), 27.8% below poverty in tract 413 (p. 49), 63% renters/37% homeowners and 58% at same address 5+ years (p. 49), 1,814 households/49 businesses/13 non-profits (pp. 50, 53), 141 elderly families/981 elderly individuals (p. 51), more than 4,000 resident",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        44,
+        45,
+        48,
+        49,
+        51,
+        53,
+        105
+      ],
+      "pages_included": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 39342
+    }
+  },
+  "summary.alternatives_overview": {
+    "extracted_value": "The document evaluates three alternatives to the proposed plan: taking no action, changing the project's type and size, or moving the project to another site. Doing nothing would allow blight to spread across all 380 acres and collapse the trust built through two years of community planning. Shrinking the project by dropping all rehabilitation and limiting work to the full-clearance zone would cut the effort by about two-thirds but leave 'borderline' areas as new sources of blight. Moving the project elsewhere in Richmond would leave Randolph to deteriorate and damage citizen-participation efforts city-wide. Within the chosen approach, the plan splits Randolph into Conservation Areas, where buildings would be rehabilitated and residents encouraged to stay, and Redevelopment Areas, where structures would be demolished and replaced, with new public housing scattered in small clusters rather than concentrated in one or two large complexes.",
+    "evidence_quote": "No Action\" could be taken, 2. The type and size of the project could be reduced, or 3. The location of the project could be moved.",
+    "source_pages": [
+      4,
+      56,
+      57,
+      59,
+      99
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.888889,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 56,
+      "normalized_match_span": [
+        56,
+        192,
+        316
+      ],
+      "pages_searched": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "2",
+        "3"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All three alternatives (no action, change in type/size, relocation) are present on pages 4 and 56-57. The two-thirds reduction, borderline blight, 380 acres, Conservation/Redevelopment Areas, and small clusters of public housing all verify against the cited pages (56, 57, 99). No preferred alternative is formally designated as 'preferred' in the extracted value.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        4,
+        56,
+        57,
+        59,
+        99
+      ],
+      "pages_included": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        97,
+        98,
+        99,
+        100,
+        101
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 29896
+    }
+  },
+  "summary.environmental_impact": {
+    "extracted_value": "The largest ongoing adverse impact comes from the adjacent Downtown Expressway, a six-lane controlled-access highway projected to carry 56,000 vehicles per day by 1985 \u2014 compared to about 7,351 vehicles per day on the busiest current internal street \u2014 and to add roughly 5,177 kg of carbon monoxide and 767 kg of hydrocarbons per day to local air, a burden the document calls 'almost impossible to correct or even mitigate.' Parts of Randolph would fall into a Housing and Urban Development (HUD) 'Normally Unacceptable' noise zone (above 65 decibels for eight hours a day), requiring 15- to 20-foot earth berms, air-conditioning and fixed glazing on exposed homes, and bedrooms oriented away from the highway. Construction will also temporarily increase dust, noise, erosion, and truck traffic. On the beneficial side, the project will separate the existing combined sewer system \u2014 a single pipe that carries both sewage and stormwater \u2014 into separate stormwater and sanitary systems, which the Virginia State Water Control Board concluded will not create additional water pollution problems, and clearing decaying wooden buildings is expected to reduce fire hazards and the rat population. A Virginia Historic Landmarks Commission survey found most structures in the demolition zone have little architectural value, but flagged the 200\u2013400 blocks of Randolph Street and parts of Harrison Street \u2014 including a Queen Anne-style Richmond Community Action Program (RCAP) Center \u2014 as potentially worth preserving.",
+    "evidence_quote": "The 1985 average traffic volume for the arterial is projected at 56,000 vehicles",
+    "source_pages": [
+      20,
+      32,
+      34,
+      36,
+      37,
+      42,
+      73,
+      85,
+      108,
+      119
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_numeric",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.928571,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 34,
+      "normalized_match_span": [
+        34,
+        736,
+        816
+      ],
+      "pages_searched": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        71,
+        72,
+        73,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1985",
+        "56000"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verified against cited pages: 56,000 vehicles/day projection (p.34), 7,351 vehicles 1973 updated figure (p.73), 5,176.6 kg/day CO and 766.6 kg/day hydrocarbons (p.42), 'almost impossible to correct or even mitigate' (p.42), HUD 'Normally Unacceptable' noise zone above 65 dBA for 8 hours (p.36), 15-20 foot earth berms and remedial measures (p.37), State Water Control Board conclusion on ",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        20,
+        32,
+        34,
+        36,
+        37,
+        42,
+        73,
+        85,
+        108,
+        119
+      ],
+      "pages_included": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        71,
+        72,
+        73,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        119,
+        120,
+        121
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 63556
+    }
+  },
+  "summary.overview": {
+    "extracted_value": "The U.S. Department of Housing and Urban Development is funding the Richmond Redevelopment and Housing Authority to tear down and rebuild or repair a roughly 380-acre, predominantly Black neighborhood called Randolph in Richmond, Virginia's West End, displacing approximately 1,814 households and 49 businesses over about eight years. The affected community is a low-income Black neighborhood of roughly 9,000 to 12,000 residents, with family incomes well below the Richmond average and deep residential roots. The document weighs three alternatives \u2014 taking no action, shrinking the project to the full-clearance zone only, and moving it to a different site \u2014 and concludes the balance favors the proposed action. The largest ongoing environmental harm comes from the adjacent six-lane Downtown Expressway, which is projected to carry 56,000 vehicles per day by 1985 and will raise neighborhood noise into what HUD calls a 'Normally Unacceptable' zone, partially offset by earth berms, acoustical retrofits, separated storm and sanitary sewers, and replacement of substandard housing. Residents elected their own planning body (the Randolph Planning Study Board), voted at a November 1972 public meeting to accept the plan, and received support from most reviewing agencies, though initial community opposition to the related expressway was intense.",
+    "evidence_quote": "over an estimated eight year period a total of 1,814 families and individuals will have to be relocated",
+    "source_pages": [
+      17,
+      36,
+      48,
+      49,
+      58,
+      59,
+      73
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.8,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 50,
+      "normalized_match_span": [
+        50,
+        2079,
+        2182
+      ],
+      "pages_searched": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        34,
+        35,
+        36,
+        37,
+        38,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1814"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 10,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All key claims verify against cited pages: 1,814 families/individuals relocated over eight years (p.50); 56,000 vehicles per day by 1985 on the Downtown Expressway (p.34, p.73); 'Normally Unacceptable' noise zone (p.36); three alternatives \u2014 no action, reduce to clearance zone only, relocate project (p.56-57); balance favors proposed action (p.59); Randolph Planning Study Board (p.17); November 19; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        17,
+        36,
+        48,
+        49,
+        58,
+        59,
+        73
+      ],
+      "pages_included": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        34,
+        35,
+        36,
+        37,
+        38,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 50155
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The U.S. Department of Housing and Urban Development (HUD) is funding the Richmond Redevelopment and Housing Authority to tear down and rebuild or repair roughly 380 acres of predominantly Black residential neighborhood called Randolph in Richmond, Virginia. The project would clear 1,117 blighted buildings (1,613 dwelling units) and rehabilitate 1,053 more (1,674 dwelling units), while keeping the neighborhood's overall residential density approximately the same. Streets, sewers, water, gas, and power systems would also be rebuilt. Total project spending is estimated at about $26.3 million (with later documents listing a gross project cost of roughly $34.6 million and a federal capital grant of approximately $22.8 million) over an estimated six-to-eight-year construction period.",
+    "evidence_quote": "The Randolph area encompasses 380 acres of land in a highly urbanized area of Richmond, Virginia",
+    "source_pages": [
+      3,
+      60,
+      61,
+      105,
+      121,
+      122
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.888889,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
+      "normalized_match_span": [
+        3,
+        231,
+        326
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        103,
+        104,
+        105,
+        106,
+        107,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "380"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The value states 'a federal capital grant of approximately $22.8 million' which matches line A-26 ($22,829,427 TOTAL FEDERAL CAPITAL GRANT). However, the value also describes the neighborhood as 'predominantly Black' \u2014 this characterization does not appear anywhere in the cited pages (pages reference 'minority group discrimination' on p.59 but do not characterize Randolph as predominantly Black). ; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        60,
+        61,
+        105,
+        121,
+        122
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        103,
+        104,
+        105,
+        106,
+        107,
+        119,
+        120,
+        121,
+        122,
+        123
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 34219
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "Community participation was extensive and initially contentious. Residents refused an early public meeting in 1968 because they associated the surveys with an expressway they 'violently opposed,' and after a 1969 meeting at Sixth Baptist Church drew strong opposition they organized themselves into VOICES (Vehement Outcry of Interested Citizens for an Equitable Society) and then elected 30 district representatives to form the Randolph Planning Study Board (RPSB), which co-led planning for more than three years. At a November 19, 1972 public meeting more than 300 people attended and the citizens of Randolph voted to accept the plan; the City Planning Commission recommended approval, though one member abstained citing concern about the Downtown Expressway's impact. Nine agencies filed comments on the draft Environmental Impact Statement (EIS): the U.S. Environmental Protection Agency (EPA) assigned a 'LO-2' rating (no objection but need for more information) because expressway air-quality modeling was incomplete; the Federal Highway Administration objected to including expressway impacts in the Randolph statement at all, which Housing and Urban Development (HUD) rejected by citing National Environmental Policy Act (NEPA)'s requirement to assess all unavoidable adverse effects; and the RPSB formally found the draft 'favorable, with no positive alternative, to the area residents plan.' HUD's final recommendation is to approve the project with conditions requiring noise barriers, acoustical retrofits, and ongoing air-quality monitoring.",
+    "evidence_quote": "Residents of the area were violently opposed to the planned expressway and were relating the surveys by the Redevelopment and Housing Authority with the proposed expressway",
+    "source_pages": [
+      17,
+      62,
+      63,
+      70,
+      91,
+      94,
+      101,
+      105
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.923077,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 101,
+      "normalized_match_span": [
+        101,
+        1727,
+        1899
+      ],
+      "pages_searched": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        71,
+        72,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 12,
+      "n_exact_page": 12,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Claims verify against cited pages: VOICES acronym expansion (p.101), RPSB formation of 30 reps (pp.101-102), Nov 19 1972 meeting with 300+ attendees and vote to accept (pp.17, 105), Planning Commission recommendation with one abstention citing expressway concern (p.105), 9 agency comments (p.62), EPA LO-2 rating and air quality concerns (p.63), FHWA objection and HUD's NEPA-based rejection (pp.70,",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        17,
+        62,
+        63,
+        70,
+        91,
+        94,
+        101,
+        105
+      ],
+      "pages_included": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        71,
+        72,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 59000
+    }
+  },
+  "summary_of_interest": {
+    "extracted_value": [
+      {
+        "claim": "The Federal Highway Administration (FHWA) and HUD openly disagreed over whether the Downtown Expressway's impacts belonged in this EIS at all \u2014 FHWA argued they should be excluded as a separate action, and HUD overruled that objection by invoking NEPA's requirement to assess all unavoidable adverse effects.",
+        "salience_criterion": "contested",
+        "page": 70,
+        "evidence_quote": "This summary should be limited to the probable adverse environmental effects as a result of the proposed action (i.e. Randolph Plan) not alleged effects that will be caused by some other action (i.e. Downtown Expressway)",
+        "why_notable": "The cited page shows a direct inter-agency dispute about the scope of the EIS, with FHWA trying to carve the expressway out and HUD refusing \u2014 a substantive, documented disagreement between two federal agencies over NEPA scope.",
+        "evidence": [
+          {
+            "quote": "This summary should be limited to the probable adverse environmental effects as a result of the proposed action (i.e. Randolph Plan) not alleged effects that will be caused by some other action (i.e. Downtown Expressway)",
+            "source_pages": [
+              "70"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "EPA assigned the draft a 'LO-2' rating because the air-quality modeling for the adjacent expressway was incomplete \u2014 the document itself concedes the pollution burden is 'almost impossible to correct or even mitigate.'",
+        "salience_criterion": "contested",
+        "page": 63,
+        "evidence_quote": "the air quality affects have not been adequately addressed in the draft statement",
+        "why_notable": "The cited page records EPA formally flagging the air-quality analysis as inadequate on a project HUD is nonetheless recommending for approval, a substantive technical disagreement between federal agencies.",
+        "evidence": [
+          {
+            "quote": "the air quality affects have not been adequately addressed in the draft statement",
+            "source_pages": [
+              "63"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The project will forcibly relocate approximately 1,814 households \u2014 including 141 elderly families and 981 elderly individuals \u2014 plus 49 businesses and 13 non-profit organizations from a 98-percent-Black neighborhood, a displacement scale unusual for a single urban renewal EIS.",
+        "salience_criterion": "large_magnitude",
+        "page": 51,
+        "evidence_quote": "There are 141 elderly families, 70 owners and 71 tenants, who will require relocation and 981 elderly individuals, including 167 owners and 814 tenants, who will require relocation.",
+        "why_notable": "The cited page quantifies an exceptionally large elderly-displacement footprint concentrated in a single low-income Black neighborhood, far beyond typical household-count impacts in most EISs.",
+        "evidence": [
+          {
+            "quote": "There are 141 elderly families, 70 owners and 71 tenants, who will require relocation and 981 elderly individuals, including 167 owners and 814 tenants, who will require relocation.",
+            "source_pages": [
+              "51"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "Residents initially refused to meet with planners because they associated the surveys with an expressway they 'violently opposed,' then self-organized into VOICES and the elected 30-member Randolph Planning Study Board that co-authored the plan over three years \u2014 community pressure that visibly restructured the planning process.",
+        "salience_criterion": "community_pushback",
+        "page": 101,
+        "evidence_quote": "Residents of the area were violently opposed to the planned expressway and were relating the surveys by the Redevelopment and Housing Authority with the proposed expressway",
+        "why_notable": "The cited page shows community opposition directly forced the agency to shift from top-down surveying to a co-planning arrangement with an elected neighborhood body, a concrete alteration of the process documented on the page.",
+        "evidence": [
+          {
+            "quote": "Residents of the area were violently opposed to the planned expressway and were relating the surveys by the Redevelopment and Housing Authority with the proposed expressway",
+            "source_pages": [
+              "101"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The plan takes approximately 2 acres of unused Riverview Cemetery land to build a new Colorado-Avenue-to-Harrison-Street road link, an unusual use of cemetery land as a route around the neighborhood rather than through it.",
+        "salience_criterion": "unusual_impact",
+        "page": 105,
+        "evidence_quote": "An unused portion of the cemetery would be needed for a new link between Colorado Avenue and Harrison Street",
+        "why_notable": "The cited page describes an atypical resource conversion \u2014 repurposing cemetery acreage for a street and later for community housing \u2014 that is not a routine urban-renewal land-source.",
+        "evidence": [
+          {
+            "quote": "An unused portion of the cemetery would be needed for a new link between Colorado Avenue and Harrison Street",
+            "source_pages": [
+              "105"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "Rather than concentrating displaced residents in one or two large housing complexes, the plan commits to scattering public housing in small clusters throughout the neighborhood \u2014 an alternative beyond the standard clearance/rehabilitation menu.",
+        "salience_criterion": "novel_alternative",
+        "page": 99,
+        "evidence_quote": "To provide public housing opportunities throughout the community in small clusters, scattered sites or leased housing, rather than one or two large housing complexes in the area.",
+        "why_notable": "The cited page shows the agency formally adopting a scattered-site public housing design as a structural feature of the preferred alternative, a departure from the large-project public-housing pattern typical of 1970s urban renewal EISs.",
+        "evidence": [
+          {
+            "quote": "To provide public housing opportunities throughout the community in small clusters, scattered sites or leased housing, rather than one or two large housing complexes in the area.",
+            "source_pages": [
+              "99"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "This summary should be limited to the probable adverse environmental effects as a result of the proposed action (i.e. Randolph Plan) not alleged effects that will be caused by some other action (i.e. Downtown Expressway)",
+    "source_pages": [
+      51,
+      63,
+      70,
+      99,
+      101,
+      105
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7a": "yes",
+      "Q7b": "no",
+      "Q7c": "n/a",
+      "Q7d": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "summary_of_interest",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 70,
+      "normalized_match_span": [
+        70,
+        1358,
+        1572
+      ],
+      "pages_searched": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        71,
+        72,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 0
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All six entries are supported by their cited pages. The FHWA/HUD scope dispute (p. 70, elaborated p. 72), EPA LO-2 rating with air-quality inadequacy (p. 63), elderly displacement figures (p. 51), community pushback forcing a co-planning body (p. 101), cemetery land conversion (p. 105), and scattered-site public housing commitment (p. 99) are all verifiable on the cited pages. Salience criteria ar; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        51,
+        63,
+        70,
+        99,
+        101,
+        105
+      ],
+      "pages_included": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        61,
+        62,
+        63,
+        64,
+        65,
+        68,
+        69,
+        70,
+        71,
+        72,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 51263
+    }
+  },
+  "themes": {
+    "extracted_value": {
+      "themes": [
+        "Urban Development",
+        "Place Based Development Conflicts",
+        "Governance and Institutional Control"
+      ],
+      "subthemes": [
+        "Urban Expansion and Land Use Change",
+        "Housing, Planning, and Built Environment",
+        "Community Resistance and Activism",
+        "Land Rights and Displacement",
+        "Environmental Regulation and Policy"
+      ]
+    },
+    "evidence_quote": "The Randolph area encompasses 380 acres of land in a highly urbanized area of Richmond, Virginia",
+    "source_pages": [
+      3,
+      105
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": null,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
+      "normalized_match_span": [
+        3,
+        231,
+        326
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "380"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All three themes (Urban Development, Place Based Development Conflicts, Governance and Institutional Control) and all five subthemes are drawn verbatim from the taxonomy. The document on pages 3 and 105 supports Urban Development through urban renewal and housing redevelopment content, Place Based Development Conflicts through displacement of residents and community resistance to demolition/reloca",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        105
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 16934
+    }
+  },
+  "title": {
+    "extracted_value": "Randolph urban renewal area : environmental impact statement.",
+    "evidence_quote": "RANDOLPH URBAN RENEWAL PROJECT RICHMOND, VIRGINIA\nFINAL ENVIRONMENTAL IMPACT STATEMENT",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "n/a",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 2,
+      "normalized_match_span": [
+        2,
+        0,
+        85
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The extracted title 'Randolph urban renewal area : environmental impact statement.' matches the cover page content well. Page 1 uses 'RANDOLPH URBAN RENEWAL PROJECT FINAL ENVIRONMENTAL STATEMENT' and page 2 uses 'RANDOLPH URBAN RENEWAL PROJECT RICHMOND, VIRGINIA FINAL ENVIRONMENTAL IMPACT STATEMENT'. The extracted value uses 'area' where the document says 'project', and omits 'Richmond, Virginia',",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 4655
+    }
+  },
+  "year": {
+    "extracted_value": 1973,
+    "evidence_quote": "RANDOLPH URBAN RENEWAL PROJECT FINAL ENVIRONMENTAL STATEMENT\nPREPARED BY\nDEPARTMENT OF HOUSING AND URBAN DEVELOPMENT\nMAY, 1973",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        0,
+        125
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1973"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Year 1973 is clearly supported by multiple sources on the cited pages: cover page states 'MAY, 1973', page 2 transmittal letter states 'May 8, 1973', and page 5 summary sheet confirms 'FINAL STATEMENT TO CEQ May 1973'. No higher-priority date conflicts exist. No OCR misread risk \u2014 digits are unambiguous.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 4655
+    }
+  },
+  "_meta": {
+    "doc_id": "p1074_35556036105336",
+    "artifact_stage": "v1",
+    "generated_at": "2026-11-18T16:13:04+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
+    "plan_ref": "MCAL_PLAN 3.12",
+    "schema_keys": [
+      "extracted_value",
+      "evidence_quote",
+      "source_pages",
+      "verdict",
+      "rubric_answers",
+      "composite",
+      "applied_tau",
+      "gated_to_human",
+      "gate_reason",
+      "failure_tag",
+      "bucket",
+      "artifact_stage",
+      "judge_model"
+    ],
+    "n_fields": 15,
+    "reserved_keys": [
+      "_meta",
+      "_rollup",
+      "_null_tag_monitor"
+    ],
+    "reviewer_note": "Every field is present, gated or not, with its raw extraction (MCAL_PLAN 7 Q8). Grade `extracted_value` against `evidence_quote` and `source_pages`; `gate_reason` says why the field was routed to a human. `extracted_value: []` on summary_of_interest is a legitimate 'this document is routine'; `null` plus a gate_reason is a generation failure."
+  },
+  "_rollup": {
+    "doc_id": "p1074_35556036105336",
+    "artifact_stage": "v1",
+    "geocoder_stack": "reduced",
+    "n_fields": 15,
+    "n_gated": 11,
+    "n_passed": 4,
+    "gate_rate": 0.7333,
+    "gate_reasons": {
+      "none": 4,
+      "bucket_saturated": 6,
+      "critic_verdict": 1,
+      "bucket_degenerate_severe": 3,
+      "reduced_geocoder_stack": 1
+    },
+    "verdicts": {
+      "PASS": 4,
+      "HUMAN_REVIEW": 11
+    },
+    "per_bucket": {
+      "M1": {
+        "n_fields": 4,
+        "n_gated": 0,
+        "n_passed": 4,
+        "gate_reasons": {},
+        "tau_deployed": 0.5,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": false,
+        "N_wrong_docs": 3
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_gated": 5,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 4,
+          "critic_verdict": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 5
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 3
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 0
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_gated": 2,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 2
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 1
+      },
+      "location": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "reduced_geocoder_stack": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      }
+    },
+    "null_tag": {
+      "M1": {
+        "n_fields": 4,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_human_review": 1,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 4
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 2
+      },
+      "location": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      }
+    },
+    "summary_coverage": {
+      "n_chunks": 3,
+      "n_chunks_summarized": 3,
+      "n_chunks_available": 3,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 84,
+      "n_located": 77,
+      "n_exact_page": 77,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
+    },
+    "summary_of_interest": {
+      "present": true,
+      "generation_failure": false,
+      "non_empty": true,
+      "n_entries": 6,
+      "salience_criterion_counts": {
+        "contested": 2,
+        "unusual_impact": 1,
+        "large_magnitude": 1,
+        "novel_alternative": 1,
+        "community_pushback": 1,
+        "precedent": 0,
+        "cross_jurisdictional": 0
+      },
+      "off_vocabulary_criteria": [],
+      "n_t17_manufactured_salience": 0,
+      "n_t18_duplicates_summary": 0,
+      "overlap_with_standard_summary": {
+        "jaccard": 0.2016,
+        "n_soi_tokens": 195,
+        "n_summary_tokens": 419,
+        "per_entry_jaccard": [
+          0.0386,
+          0.0581,
+          0.0575,
+          0.0594,
+          0.0387,
+          0.0386
+        ],
+        "max_entry_jaccard": 0.0594,
+        "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
+      },
+      "nonempty_rate_ceiling": 0.6,
+      "soi_useful": null
+    },
+    "critic": {
+      "n_fields": 15,
+      "verdicts": {
+        "PASS": 14,
+        "RE_EXTRACT": 1
+      },
+      "overrides": {},
+      "n_quote_checked": 15,
+      "n_quote_verified": 15,
+      "evidence_quote_verifiable_rate": 1.0,
+      "n_off_vocabulary_tags": 0,
+      "n_null_tag_human_review": 0,
+      "n_schema_violations": 0,
+      "n_evidence_truncated": 0
+    },
+    "re_extract": {
+      "summary.overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.project_description": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary_of_interest": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      }
+    }
+  },
+  "_null_tag_monitor": {
+    "threshold": 0.15,
+    "taxonomy_refresh_recommended": true,
+    "buckets_needing_refresh": [
+      "M1",
+      "key_people",
+      "summary_narrative",
+      "summary_numeric"
+    ],
+    "n_docs_rolling": 14,
+    "per_bucket": {
+      "M1": {
+        "n_fields": 56,
+        "n_human_review": 6,
+        "n_null_tag": 3,
+        "n_off_vocabulary": 3,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0,
+        "null_tag_rate": 0.5,
+        "exceeds_threshold": true
+      },
+      "summary_narrative": {
+        "n_fields": 70,
+        "n_human_review": 61,
+        "n_null_tag": 24,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 3,
+        "n_excluded_pre_judgement": 6,
+        "null_tag_rate": 0.3934,
+        "exceeds_threshold": true
+      },
+      "summary_numeric": {
+        "n_fields": 14,
+        "n_human_review": 12,
+        "n_null_tag": 5,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 2,
+        "null_tag_rate": 0.4167,
+        "exceeds_threshold": true
+      },
+      "summary_of_interest": {
+        "n_fields": 14,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 14,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "alternatives+themes": {
+        "n_fields": 28,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 28,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "location": {
+        "n_fields": 14,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 14,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "key_people": {
+        "n_fields": 14,
+        "n_human_review": 11,
+        "n_null_tag": 7,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 2,
+        "null_tag_rate": 0.6364,
+        "exceeds_threshold": true
+      }
+    },
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
+    "halt_condition": false
+  }
+}

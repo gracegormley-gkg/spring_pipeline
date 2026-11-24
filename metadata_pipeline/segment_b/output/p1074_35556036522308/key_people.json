@@ -1,0 +1,111 @@
+{
+  "_inputs": "cc6f0b4a98f6ab67",
+  "value": {
+    "agency_preparers": [
+      {
+        "name": "Director, Emission Standards and Engineering Division",
+        "role": "Director, Emission Standards and Engineering Division",
+        "organization": "Environmental Protection Agency",
+        "bucket": "agency_preparers",
+        "evidence": [
+          {
+            "quote": "Prepared by\nDirector, Emission Standards and Engineering Division\nEnvironmental Protection Agency \nResearch Triangle Park, N. C. 27711",
+            "source_pages": [
+              "4"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "cooperating_agencies": [],
+    "consulted_entities": [],
+    "public_commenters": [],
+    "era_gate": {
+      "year": 1976,
+      "year_critic_verdict": null,
+      "field_human_review": true,
+      "cooperating_human_review": true,
+      "skip_cooperating_extraction": false,
+      "allow_cooperating_fallback": false,
+      "tags": [],
+      "reason": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "dependent_fields_config": {
+        "year": [
+          "key_people"
+        ]
+      }
+    },
+    "human_review": true,
+    "human_review_fields": {
+      "agency_preparers": false,
+      "cooperating_agencies": true,
+      "consulted_entities": false,
+      "public_commenters": false
+    },
+    "tags": [],
+    "notes": [
+      "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "No heading matched the cooperating-agency whitelist and the era gate suppressed the designation-check fallback; empty list + HUMAN_REVIEW.",
+      "No comments-received / response-to-comments / hearing-transcript heading found; empty list per MCAL_PLAN 3.10 step 5."
+    ],
+    "sources": {
+      "agency_preparers": {
+        "source": "first_30_pages_fallback",
+        "sections": [],
+        "extractor_ok": true,
+        "n": 1
+      },
+      "cooperating_agencies": {
+        "source": "fallback_suppressed_by_era_gate",
+        "sections": [],
+        "human_review": true,
+        "fallback_answer": null,
+        "fallback_reasoning": null,
+        "note": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+        "n": 0
+      },
+      "consulted_entities": {
+        "source": "not_found",
+        "n": 0,
+        "extractor_ok": null,
+        "note": "No consultation chapter or heading found."
+      },
+      "public_commenters": {
+        "source": "no_comment_chapter",
+        "sections": [],
+        "human_review": false,
+        "n": 0,
+        "extractor_ok": null,
+        "note": "No comments-received / response-to-comments / hearing-transcript heading found; empty list per MCAL_PLAN 3.10 step 5."
+      }
+    },
+    "counts": {
+      "agency_preparers": 1,
+      "cooperating_agencies": 0,
+      "consulted_entities": 0,
+      "public_commenters": 0
+    },
+    "role_check_items": [
+      {
+        "item_id": "agency_preparers[0]",
+        "bucket": "agency_preparers",
+        "entity": "Director, Emission Standards and Engineering Division",
+        "claimed_role": "agency_preparer",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Prepared by\nDirector, Emission Standards and Engineering Division\nEnvironmental Protection Agency \nResearch Triangle Park, N. C. 27711",
+        "source_pages": [
+          "4"
+        ],
+        "quote_verified": true,
+        "cited_passage": "Final Standard Support and Environmental Impact Statement\nVinvl Chloride Emissions from Ethylene Dichloride-\nVinyl Chloride and Polyvinyl Chloride Plants\nType of Action: Administrative\nPrepared by\nDirector, Emission Standards and Engineering Division\nEnvironmental Protection Agency \nResearch Triangle Park, N. C. 27711\n9/22/76\n(Date)\nApproved by\nAssistant Administrator for Air\nand Waste Management\nEnvironmental\n Protection Agency\n401 M Street, S. W. Washington, D. C.\nFinal Statement Submitted to Council on Environmental Quality\non\nOctober 1976 (Date)\nAdditional copies may be obtained at:\nPublic Information Center (PM-215) Environmental Protection Agency Washington, D. C. 20460"
+      }
+    ]
+  }
+}

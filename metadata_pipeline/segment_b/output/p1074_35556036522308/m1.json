@@ -46,7 +46,7 @@
         }
       ],
       "evidence_quote": "EPA-450/2-75-009b September 1976 RECEIVED NOVOL 1976 - 1575 15 STANDARD SUPPORT AND ENVIRONMENTAL IMPACT STATEMENT VOLUME",
-      "note": "agrees_with_m1:1976; Cover page clearly states September 1976, consistent with all other evidence."
+      "note": "agrees_with_m1:1976; Cover page clearly shows September 1976, corroborated by a second cover-page mention and a signature date of 9/22/76."
     },
     "m1_value": 1976,
     "source_type": "cover"
@@ -56,7 +56,11 @@
     "confidence": "medium",
     "sources": [
       "Sonnet (first 2 pages)"
-    ]
+    ],
+    "evidence": "VOLUME 2: PROMULGATED EMISSION STANDARD",
+    "regex_hits": [],
+    "regex_label": null,
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [

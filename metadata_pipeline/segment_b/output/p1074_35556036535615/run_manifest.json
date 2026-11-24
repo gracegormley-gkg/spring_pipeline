@@ -6,15 +6,15 @@
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "no",
-      "Q2": "n/a",
+      "Q2": "no",
       "Q3": "n/a",
       "Q4": "n/a",
-      "Q5": "n/a",
+      "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "n/a",
       "Q7": "yes",
       "Q8": "n/a",
-      "Q9": "n/a",
+      "Q9": "no",
       "Q10": "n/a"
     },
     "composite": 0.15,
@@ -42,6 +42,8 @@
     },
     "quote_verdict": "no",
     "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -52,10 +54,22 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted value is an empty list with no cited pages and no explicit 'alternatives_chapter_not_found' status. This is a silent empty list, which is never acceptable per the field-specific rules.; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "note": "The extracted value is a bare empty list with no cited pages and no explicit `alternatives_chapter_not_found` status. Per field-specific rule 1, a silent empty list is never acceptable and warrants RE_EXTRACT with T10_alternatives_chapter_missed.; evidence_quote_null_consistent_with_RE_EXTRACT; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [],
       "pages_included": [],
@@ -66,14 +80,14 @@
     }
   },
   "eis_type": {
-    "extracted_value": "Draft",
-    "evidence_quote": "Final Environmental Impact Statement\nKendall Square Urban Renewal Project Mass R-107 Cambridge, Massachusetts",
+    "extracted_value": "Final",
+    "evidence_quote": "Final Environmental Impact Statement\nKendall Square Urban Renewal Project Cambridge, Mass.",
     "source_pages": [
       1,
       2,
       3
     ],
-    "verdict": "HUMAN_REVIEW",
+    "verdict": "PASS",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
@@ -87,23 +101,21 @@
       "Q9": "n/a",
       "Q10": "yes"
     },
-    "composite": 0.65,
+    "composite": 1.0,
     "applied_tau": 0.5,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
+    "gated_to_human": false,
+    "gate_reason": null,
     "failure_tag": null,
     "bucket": "M1",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "PASS",
     "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict"
-    ],
+    "gate_reasons": [],
     "signals": {
       "s_quote": 1.0,
-      "s_critic": 0.3,
-      "s_source": 0.5,
+      "s_critic": 1.0,
+      "s_source": 1.0,
       "s_citation": null,
       "s_shard": null,
       "s_acronym": null
@@ -111,13 +123,13 @@
     "quote_verdict": null,
     "quote_check": {
       "verified": "yes",
-      "score": 91.67,
+      "score": 100.0,
       "coverage": 1.0,
       "matched_page": 1,
       "normalized_match_span": [
         1,
-        391,
-        499
+        159,
+        247
       ],
       "pages_searched": [
         1,
@@ -126,13 +138,13 @@
         4,
         5
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "107"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
-      "reason": "partial_ratio=91.7 coverage=1.00"
+      "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -142,8 +154,8 @@
       "N_wrong_docs": 3
     },
     "critic_overrides": [],
-    "off_vocabulary_failure_tag": "T03_outside_text_fabrication",
-    "note": "critic_failure_tag_off_vocabulary:T03_outside_text_fabrication; The document is clearly a Final EIS, not a Draft. Page 2 shows 'Final Environmental Impact Statement' as a cover-page designation, and page 1 explicitly states 'Final Environmental Impact Statement' in the subject line. The extracted value of 'Draft' is contradicted by the evidence.",
+    "off_vocabulary_failure_tag": null,
+    "note": null,
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -168,65 +180,672 @@
   },
   "key_people": {
     "extracted_value": {
-      "agency_preparers": [
+      "agency_preparers": [],
+      "cooperating_agencies": [],
+      "consulted_entities": [
         {
-          "name": "Boston Area Office",
-          "role": "Preparer",
-          "organization": "U.S. Department of Housing And Urban Development",
-          "bucket": "agency_preparers",
+          "name": "U.S. Corps of Engineers",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
           "evidence": [
             {
-              "quote": "Prepared by:\nBoston Area Office\nU.S. Department of Housing And Urban Development\n15 New Chardon Street\nBoston, Massachusetts 02114",
+              "quote": "U.S. Corps of Engineers (July 25, 1977)",
+              "source_pages": [
+                "44"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "NEW ENGLAND DIVISION, CORPS OF ENGINEERS",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "NEW ENGLAND DIVISION, CORPS OF ENGINEERS",
+              "source_pages": [
+                "11"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Advisory Council on Historic Preservation",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Advisory Council on Historic Preservation (July 11, 1977)",
+              "source_pages": [
+                "44"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Department of the Interior",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Department of the Interior (July 27, 1977)",
+              "source_pages": [
+                "44"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Nuclear Regulatory Commission",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Nuclear Regulatory Commission (July 7, 1977)",
+              "source_pages": [
+                "45"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Department of Agriculture",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Department of Agriculture (July 27, 19?7)",
+              "source_pages": [
+                "45"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Soil Conservation Service",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "the Department's Soil conservation Service",
+              "source_pages": [
+                "45"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. General Services Administration",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. General Services Administration (August 2, 1977)",
+              "source_pages": [
+                "46"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Environmental Protection Agency",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Environmental Protection Agency (August 9, 1977)",
+              "source_pages": [
+                "46"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Energy Research and Development Administration",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Energy Research and Development Administration (August 12, 1977)",
+              "source_pages": [
+                "46"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Transportation Systems Center",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "TRANSPORTATION SYSTEMS CENTER KENDALL SQUARE CAMBRIDGE, MASSACHUSETTS 02142",
+              "source_pages": [
+                "23"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Massachusetts Historical Commission",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "The Massachusetts Historical Commission has reviewed the Draft EIS",
+              "source_pages": [
+                "24"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Executive Office of Environmental Affairs",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Executive Office of Environmental Affairs",
+              "source_pages": [
+                "8"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Department of Environmental Quality Engineering",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Department of Environmental Quality Engineering",
+              "source_pages": [
+                "30"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Division of Air and Hazardous Materials",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "The Division of Air and Hazardous Materials has received and reviewed copies of both the draft EIS",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Metropolitan Area Planning Council",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "the Metropolitan Area Planning Council has reviewed the above referenced draft environmental impact statement",
+              "source_pages": [
+                "34"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Boston Redevelopment Authority",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "the Boston Redevelopment Authority has reviewed the Draft Environmental Impact Statement",
+              "source_pages": [
+                "36"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Cambridge Redevelopment Authority",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Cambridge Redevelopment Authority",
               "source_pages": [
                 "2"
               ],
               "quote_verified": true
             }
           ]
+        },
+        {
+          "name": "Massachusetts State Historic Preservation Officer",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "evidence of contact with Massachusetts State Historic Preservation Officer",
+              "source_pages": [
+                "44"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Cambridge City Clerk's Office",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Cambridge City Clerk's Office, Cambridge City Hall",
+              "source_pages": [
+                "40"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Cambridge Public Library",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "the main Cambridge Public Library, 449 Broadway, Cambridge",
+              "source_pages": [
+                "39"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "HUD Regional Office Library",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "HUD Regional Office Library in the J.F. Kennedy Building, Boston, Massachusetts",
+              "source_pages": [
+                "40"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Massachusetts Office of Environmental Affairs",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "the Massachusetts Office of Environmental Affairs, 100 Cambridge Street, Boston, Massachusetts",
+              "source_pages": [
+                "42"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Council on Environmental Quality",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Council on Environmental Quality (5 copies)",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Office of the Coordinator of Environmental Quality Activities",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Office of the Coordinator of Environmental Quality Activities",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Mr. R. M. Davis Administrator Soil Conservation Service Washington, D.C. 20013",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Mr. R. M. Davis Administrator Soil Conservation Service Washington, D.C. 20013",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Dr. Evelyn Murphy, Secretary Executive Office of Environmental Affairs",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Dr. Evelyn Murphy, Secretary Executive Office of Environmental Affairs",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Harold Thompson",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Harold Thompson, HUD-Acting Regional Administrator",
+              "source_pages": [
+                "34"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Robert Paquin",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Robert Paquin, HUD- Boston Area Office",
+              "source_pages": [
+                "34"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Maurine Hynes",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Maurine Hynes, State Clearinghouse- OSP",
+              "source_pages": [
+                "34"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Richard Easler",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Richard Easler, MAPC Representative, Cambridge",
+              "source_pages": [
+                "34"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Robert Rowland",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Robert Rowland, Executive Director Cambridge Redevelopment Authority",
+              "source_pages": [
+                "37"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Secretary William G. Flynn",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Secretary William G. Flynn, EOCD",
+              "source_pages": [
+                "38"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Attorney General",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "cc: Attorney General",
+              "source_pages": [
+                "25"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Jero Nesson",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Jero Nesson, Urban Renewal Coordinator-DCA",
+              "source_pages": [
+                "25"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Frank T. Keefe",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Frank T. Keefe, Office of State Planning",
+              "source_pages": [
+                "25"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Robert F. Rowland",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Robert F. Rowland, Executive Director, CRA",
+              "source_pages": [
+                "25"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Anthony Cortese",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "cc: Anthony Cortese",
+              "source_pages": [
+                "33"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Ken Hagg",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Ken Hagg",
+              "source_pages": [
+                "33"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Cambridge Historical Commission",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "the Cambridge Historical Commission be consulted to review and suggest appropriate historic treatments",
+              "source_pages": [
+                "24"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Massachusetts Department of Community Affairs",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "submitted by the Massachusetts Department of Community Affairs",
+              "source_pages": [
+                "41"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of Cambridge",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "the City of Cambridge has adopted a Zoning Ordinance Amendment",
+              "source_pages": [
+                "44"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "National Park Service",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "Chief, Office of Archeology and Historic Preservation, National Park Service, Washington, D. C. 20240",
+              "source_pages": [
+                "15"
+              ],
+              "quote_verified": true
+            }
+          ]
         }
       ],
-      "cooperating_agencies": [],
-      "consulted_entities": [],
       "public_commenters": [],
       "comment_response_present": true
     },
-    "evidence_quote": "Prepared by:\nBoston Area Office\nU.S. Department of Housing And Urban Development\n15 New Chardon Street\nBoston, Massachusetts 02114",
+    "evidence_quote": "U.S. Corps of Engineers (July 25, 1977)",
     "source_pages": [
-      2
+      2,
+      8,
+      11,
+      15,
+      17,
+      23,
+      24,
+      25,
+      30,
+      31,
+      33,
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      45,
+      46
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
-      "Q3": "n/a",
-      "Q4": "n/a",
+      "Q3": "yes",
+      "Q4": "yes",
       "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "yes",
       "Q7": "n/a",
-      "Q8": "n/a",
+      "Q8": "no",
       "Q9": "n/a",
       "Q10": "no",
       "Q11": "n/a"
     },
-    "composite": 0.5,
+    "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "dependent_field_cascade",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
     "bucket": "key_people",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "HUMAN_REVIEW",
-    "verdict_before_override": "PASS",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
     "gate_reasons": [
-      "dependent_field_cascade",
-      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 1.0,
-      "s_critic": 0.0,
+      "s_critic": 1.0,
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
@@ -237,26 +856,76 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 2,
+      "matched_page": 44,
       "normalized_match_span": [
-        2,
-        220,
-        347
+        44,
+        111,
+        146
       ],
       "pages_searched": [
         1,
         2,
         3,
-        4
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "15",
-        "02114"
+        "25",
+        "1977"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 43,
+      "n_located": 43,
+      "n_exact_page": 43,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": false,
@@ -265,35 +934,96 @@
       "tau_deployed_infinite": false,
       "N_wrong_docs": 6
     },
-    "critic_overrides": [
-      "dependent_field_cascade"
-    ],
+    "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted value correctly identifies the Boston Area Office of HUD as the preparer, supported verbatim by page 2. Cooperating agencies, consulted entities, and public commenters are all empty, which is appropriate given the cited pages do not formally designate any cooperating agencies. The comment_response_present flag is supported by page 3 ('This FEIS contains the comments and replies').; dependent_field_cascade; dependent_field_cascade:year=RE_EXTRACT",
+    "note": "cooperating_agencies is correctly empty. All consulted_entities are agencies, offices, or named officials with identified roles \u2014 no private individuals with stances. The document is dated 1977-1978, post-NEPA (1969) but pre-1978 CEQ regulations; since cooperating_agencies is empty, Q10 does not trigger. All cited quotes are verifiable as substrings in the cited pages with allowance for OCR normal",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        2
+        2,
+        8,
+        11,
+        15,
+        17,
+        23,
+        24,
+        25,
+        30,
+        31,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46
       ],
       "pages_included": [
         1,
         2,
         3,
-        4
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
       ],
       "pages_omitted": [],
-      "window_mode": "contiguous",
+      "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 2884
+      "n_chars": 71115
     }
   },
   "lead_agency": {
     "extracted_value": [
       "Department of Housing and Urban Development"
     ],
-    "evidence_quote": "Prepared by:\nBoston Area Office\nU.S. Department of Housing And Urban Development",
+    "evidence_quote": "U.S. Department of Housing And Urban Development",
     "source_pages": [
       1,
       2,
@@ -338,7 +1068,7 @@
       "matched_page": 2,
       "normalized_match_span": [
         2,
-        220,
+        251,
         298
       ],
       "pages_searched": [
@@ -353,6 +1083,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -363,7 +1095,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": null,
+    "note": "The extracted value 'Department of Housing and Urban Development' is directly supported by the cited pages. Page 1 heading reads 'DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT' and page 2 states 'U.S. Department of Housing And Urban Development' as the preparer. HUD is a federal agency, satisfying Q7. Only one agency is listed as lead, so Q8 is not applicable.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -458,7 +1190,7 @@
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
-      "Q3": "yes",
+      "Q3": "n/a",
       "Q4": "yes",
       "Q5": "no",
       "Q6a": "n/a",
@@ -481,6 +1213,7 @@
     "verdict_before_override": null,
     "gate_reasons": [
       "reduced_geocoder_stack",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -514,6 +1247,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 1,
+      "n_located": 1,
+      "n_exact_page": 1,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": false,
@@ -524,7 +1265,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The geocoded point (42.362611, -71.08761) falls within Cambridge, Massachusetts, consistent with the document's description. The matched name 'Kendall Square, MIT, Cambridge, Middlesex County, Massachusetts' is appropriate for the neighborhood-level scope of this urban renewal project site.",
+    "note": "The evidence quote is a verbatim match on page 7. The geocoded point (42.362611, -71.08761) falls within Cambridge, Middlesex County, Massachusetts, consistent with the document's admin hierarchy. The scope 'site' is appropriate for a single urban renewal project. No multi-site issues, no missing coordinates, and specificity is at the neighborhood level (Kendall Square) which is appropriate for a ",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -546,140 +1287,15 @@
     }
   },
   "summary.affected_community": {
-    "extracted_value": "The site sits in eastern Cambridge near downtown Boston, immediately adjacent to East Cambridge residential neighborhoods, the Kennedy School, MIT buildings, Draper Labs, the Badger Building, and the U.S. Department of Transportation building. The plan is aimed at Cambridge residents and workers, with explicit goals to provide blue-collar and non-professional white-collar jobs, stabilize the City's industrial base and tax base, help stabilize surrounding neighborhoods including East Cambridge, and ease vehicle movement through East Cambridge. Six existing businesses in the project area would be completely relocated, and nondiscrimination provisions bar exclusion by race, color, religious creed, national origin, sex, age, ancestry, or marital status in any land transaction, employment, or occupancy within the project area.",
+    "extracted_value": "The project affects the Kendall Square neighborhood in eastern Cambridge, Massachusetts, including the surrounding East Cambridge area that the plan explicitly aims to stabilize. Six businesses will be fully relocated. Nearby residents and pedestrians along Main Street, Broadway, and Western Avenue face noise levels already exceeding Housing and Urban Development (HUD) standards, and construction-phase impacts are flagged as a particular concern for the Kennedy School and adjacent residential areas. East Cambridge neighborhoods could experience added truck traffic on local streets. The plan is also designed to create jobs at a mix of skill levels \u2014 including blue-collar and non-professional white-collar work \u2014 for current and future Cambridge residents.",
     "evidence_quote": "steps should be taken to minimize general off-site construction impacts particularly to the Kennedy School and residential areas",
     "source_pages": [
       8,
-      28,
+      26,
       29,
+      47,
       56,
       57
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "no",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "n/a",
-      "Q9": "n/a"
-    },
-    "composite": 0.4,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T03_outside_text_fabrication",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 0.875,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 29,
-      "normalized_match_span": [
-        29,
-        2564,
-        2692
-      ],
-      "pages_searched": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59
-      ],
-      "numeric_ok": null,
-      "quote_numbers": [],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The nondiscrimination clause listing 'race, color, religious creed, national origin, sex, age, ancestry, or marital status' does not appear in the cited pages (8, 28, 29, 56, 57). Page 8 lists negative effects and page 56-57 lists urban renewal objectives, but no nondiscrimination provisions with that enumerated list of protected classes are found on the cited pages.",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        8,
-        28,
-        29,
-        56,
-        57
-      ],
-      "pages_included": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 24628
-    }
-  },
-  "summary.alternatives_overview": {
-    "extracted_value": "Because the site was already about 95 percent cleared when National Aeronautics and Space Administration (NASA) withdrew, Housing and Urban Development (HUD) did not evaluate alternative sites, only alternative uses of this site. Five alternatives were compared for Parcels 2, 3, and 4: the Preferred Plan, a mix of a fire station, industry, offices, retail, a hotel, and market-rate housing (with industry and parking on the 'quadrangle' portion and other uses on the 'triangle'); the Task Force Plan, primarily industrial with some office and retail; the City Manager's Plan, similar to the Preferred Plan but with no housing, less hotel and retail, more industrial and technical office space, and parking moved to the triangle; the Maximum Plan, the same uses as the Preferred Plan but built to the maximum floor area allowed by zoning, requiring omission of the Central Connector street; and a No Build alternative that would clear remaining structures and landscape the parcels with grass, trees, and shrubs, with no new streets or recreational development. The Massachusetts Historical Commission judged the three 'Build' alternatives more appropriate than a park use because they better reflect the area's industrial and commercial history.",
-    "evidence_quote": "The Maximum Plan has identical uses to the Preferred Plan, but the amount of space for each use is greater and represents the maximum permitted under city zoning regulations.",
-    "source_pages": [
-      8,
-      24,
-      97,
-      98
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -697,7 +1313,7 @@
     "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
@@ -705,6 +1321,7 @@
     "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -713,7 +1330,155 @@
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 29,
+      "normalized_match_span": [
+        29,
+        2564,
+        2692
+      ],
+      "pages_searched": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        45,
+        46,
+        47,
+        48,
+        49,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Kendall Square/East Cambridge location supported on p.7; six businesses relocated on p.8; HUD noise standards exceedance along Main St., Broadway, and Western St. supported on p.26; Kennedy School and residential areas construction concern on p.29; truck traffic through East Cambridge on p.27 and 47; jobs at variety of skill levels including blue-collar and non-professional white-collar for presen",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        8,
+        26,
+        29,
+        47,
+        56,
+        57
+      ],
+      "pages_included": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        45,
+        46,
+        47,
+        48,
+        49,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 38743
+    }
+  },
+  "summary.alternatives_overview": {
+    "extracted_value": "Because the site is already 95 percent cleared, no alternative locations were studied. Housing and Urban Development (HUD) and the Cambridge Redevelopment Authority instead evaluated four build scenarios and a No-Build option. The Preferred Plan allows a mix of a fire station, industry, offices, retail, a hotel, and market-rate housing. The Task Force Plan would devote nearly the entire site to industrial uses with some offices and retail. The City Manager's Plan resembles the Preferred Plan but drops residential uses and shifts more space to industrial and technical offices. The Maximum Plan uses the same mix as the Preferred Plan but at the largest square footages permitted under city zoning. The No-Build Alternative would clear the remaining structures on Parcels 2, 3, and 4 and landscape them with grass, trees, and shrubs, without new development.",
+    "evidence_quote": "The Preferred Plan proposed a variety of uses for the site including a fire station, industrial uses, general and technical offices, retail stores, a hotel, and market rate residential uses.",
+    "source_pages": [
+      8,
+      97,
+      98
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
     },
     "quote_verdict": "yes",
     "quote_check": {
@@ -723,8 +1488,8 @@
       "matched_page": 97,
       "normalized_match_span": [
         97,
-        1531,
-        1703
+        46,
+        230
       ],
       "pages_searched": [
         6,
@@ -732,11 +1497,6 @@
         8,
         9,
         10,
-        22,
-        23,
-        24,
-        25,
-        26,
         95,
         96,
         97,
@@ -749,6 +1509,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -759,14 +1527,13 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All five alternatives (Preferred, Task Force, City Manager's, Maximum, No Build) are present on pp. 97-98. The 95 percent cleared / no alternative sites framing is supported on p. 8. The Massachusetts Historical Commission's judgment on the three 'Build' alternatives vs. park use is supported on p. 24. Acronyms NASA and HUD are expanded on first use.",
+    "note": "All alternatives (Preferred Plan, Task Force Plan, City Manager's Plan, Maximum Plan, No-Build) are present in the cited pages with matching descriptions. The 95 percent cleared statement is supported on page 8. HUD and Cambridge Redevelopment Authority both appear on pages 7-8. HUD is expanded in the value. The value does not claim a 'preferred alternative' designation beyond naming the document'",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
         8,
-        24,
         97,
         98
       ],
@@ -776,11 +1543,6 @@
         8,
         9,
         10,
-        22,
-        23,
-        24,
-        25,
-        26,
         95,
         96,
         97,
@@ -791,78 +1553,75 @@
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 13817
+      "n_chars": 7075
     }
   },
   "summary.environmental_impact": {
-    "extracted_value": "Housing and Urban Development (HUD) concludes the project's benefits \u2014 eliminating blight, strengthening the tax base, improving aesthetics and utilities, and stabilizing surrounding neighborhoods \u2014 outweigh its likely adverse impacts, and that pre-existing environmental problems would have worsened without renewal. Adverse effects include relocation of six businesses, increased vehicular traffic and traffic-related noise, and construction-phase disruption of traffic and utilities; state reviewers noted that portions of Parcels 3 and 4 facing busy streets are expected to receive noise levels rated 'Unacceptable' under HUD standards, that traffic outside the project area would increase about 17% on Broadway and 29% on Third Street, and that roughly 30 to 40 tons of solid waste per day (about 10 truckloads) would be generated. Air quality was analyzed at three scales \u2014 a 'microscale' study of specific intersections, a 'macroscale' emissions inventory within a transportation impact area bounded by Memorial Drive, Massachusetts Avenue, Portland Street, Cambridge Street, McGrath and Monsignor O'Brien Highways and Cambridge Parkway, and a regional vehicle-miles-traveled (VMT) comparison, with HUD clarifying that the project itself would produce zero or a slight reduction in regional VMT; state reviewers questioned whether motor-vehicle emission assumptions (a 10 percent CO/HC reduction credit for Inspection & Maintenance and use of Environmental Protection Agency (EPA)'s Supplement 5 emission factors) understate air-quality impacts. Sewage flow under the Preferred Plan is estimated to include 0.7 million gallons per day of industrial wastewater (about 75 percent of total flow), and about 18,500 daily vehicle trips are projected. Approval is conditioned on noise attenuation for any residential or hotel buildings (per HUD Circular 1390.2), construction-noise controls in developer contracts, and energy-conservation measures in building design.",
-    "evidence_quote": "0.7 mgd for the Preferred Plan which represents 75 percent of the flow",
+    "extracted_value": "The EPA found the project environmentally acceptable with no objections, provided recommended mitigating measures are built into design and construction specifications. Noise is the most prominent concern: parcels 3 and 4 are expected to receive \"Unacceptable\" noise exposure on street-facing frontages, and a 10 percent increase in truck traffic may worsen existing noise levels that already exceed HUD standards. Traffic would rise outside the project area on Broadway (+17 percent) and Third Street (+29 percent), raising congestion and air-pollution concerns. The project would generate 30 to 40 tons of solid waste per day, requiring about 10 hauling trucks per day, and industrial wastewater flow is estimated at 0.7 million gallons per day under the Preferred Plan. At least 100,000 square feet of public open space is required by the new Mixed Use Development district. HUD concluded the project's benefits outweigh its probable adverse impacts and that existing environmental deficiencies would have worsened without redevelopment.",
+    "evidence_quote": "The DEIR is equivalent to the Draft Environmental Impact Statement",
     "source_pages": [
-      7,
-      8,
+      20,
       26,
       27,
       29,
-      32,
-      48,
+      44,
       50,
-      51,
-      52,
       101
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
-      "Q4": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
       "Q5": "no",
-      "Q6a": "yes",
+      "Q6a": "n/a",
       "Q6b": "yes",
       "Q7": "yes",
-      "Q8": "yes",
+      "Q8": "no",
       "Q9": "yes",
       "Q10": "n/a"
     },
-    "composite": 0.75,
+    "composite": 0.4,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
-    "failure_tag": null,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
     "bucket": "summary_numeric",
     "artifact_stage": "v1",
     "judge_model": "opus",
-    "critic_verdict": "PASS",
+    "critic_verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 0.5,
-      "s_critic": 1.0,
+      "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 0.952381,
+      "s_citation": 0.888889,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
     "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 50,
+      "matched_page": 42,
       "normalized_match_span": [
-        50,
-        378,
-        448
+        42,
+        515,
+        581
       ],
       "pages_searched": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
+        18,
+        19,
+        20,
+        21,
+        22,
         24,
         25,
         26,
@@ -871,30 +1630,33 @@
         29,
         30,
         31,
-        32,
-        33,
-        34,
+        42,
+        43,
+        44,
+        45,
         46,
-        47,
         48,
         49,
         50,
         51,
         52,
-        53,
-        54,
         99,
         100,
         101
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "0.7",
-        "75"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -905,31 +1667,38 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": null,
+    "note": "The value states EPA 'found the project environmentally acceptable with no objections'\u2014but EPA's rating was 'LO-1' (Lack of Objections), and EPA's letter actually states impacts 'will not be significant if the recommended mitigating measures are implemented,' not that the project is 'environmentally acceptable.' More critically, the value states industrial wastewater is '0.7 million gallons per da; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
-        7,
-        8,
+        20,
         26,
         27,
         29,
-        32,
-        48,
+        44,
         50,
-        51,
-        52,
         101
       ],
       "pages_included": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
+        18,
+        19,
+        20,
+        21,
+        22,
         24,
         25,
         26,
@@ -938,18 +1707,16 @@
         29,
         30,
         31,
-        32,
-        33,
-        34,
+        42,
+        43,
+        44,
+        45,
         46,
-        47,
         48,
         49,
         50,
         51,
         52,
-        53,
-        54,
         99,
         100,
         101
@@ -957,35 +1724,31 @@
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 45759
+      "n_chars": 45981
     }
   },
   "summary.overview": {
-    "extracted_value": "This document is a Final Environmental Impact Statement for the Kendall Square Urban Renewal Project, which would complete redevelopment of about 44 acres of largely cleared land in eastern Cambridge, Massachusetts after National Aeronautics and Space Administration (NASA) withdrew from an urban renewal project originally approved in 1965. The plan, governed by a new Cambridge Center Mixed Use Development (MXD) zoning district, caps building floor area at 2,773,000 square feet across light industry, offices, retail, a hotel, market-rate housing, a fire station, a parking garage, and at least 100,000 square feet of public open space. Housing and Urban Development (HUD) evaluated five alternatives \u2014 a Preferred Plan, a mostly industrial Task Force Plan, a City Manager's Plan without housing, a Maximum Plan built to the zoning ceiling, and a No Build alternative that would simply landscape the site \u2014 and recommends the Preferred Plan. Expected effects include eliminating blight, stabilizing the tax base and surrounding neighborhoods, and creating jobs, but also relocation of six businesses, roughly 18,500 daily vehicle trips, traffic increases outside the project area (about +17% on Broadway and +29% on Third Street), 30\u201340 tons per day of solid waste, and 'Unacceptable' HUD-rated noise exposure on parts of Parcels 3 and 4 facing busy streets. Federal and regional reviewers generally supported the project \u2014 Environmental Protection Agency (EPA) rated the Draft Environmental Impact Statement (EIS) 'LO-1' (lack of objections, adequate) \u2014 while Massachusetts environmental agencies raised detailed concerns about air-quality assumptions, noise, regional traffic, open space, sewerage, solid waste, and construction-phase management.",
-    "evidence_quote": "The aggregate gross floor area (hereinafter referred to as \"GFA\" and defined in Appendix I of the Urban Renewal Plan attached hereto and made a part hereof as if fully set forth herein) of development in the MXD District shall not exceed 2,773,000 square feet.",
+    "extracted_value": "The U.S. Department of Housing and Urban Development and the Cambridge Redevelopment Authority are completing the redevelopment of roughly 44 acres of mostly cleared land in Kendall Square, Cambridge, Massachusetts, under a revised Urban Renewal Plan that creates a new Cambridge Center Mixed Use Development District capped at 2,773,000 square feet of building space. The plan directly affects Kendall Square and the surrounding East Cambridge neighborhood, including six businesses that will be fully relocated and nearby residents and pedestrians already exposed to noise above HUD standards. Because the site is already 95 percent cleared, no alternative locations were studied; the EIS instead compared four build scenarios \u2014 the Preferred, Task Force, City Manager's, and Maximum Plans \u2014 plus a No-Build option that would simply clear and landscape the remaining parcels. The main environmental concerns are noise exposure on street-facing frontages of Parcels 3 and 4, a roughly 10 percent increase in truck traffic, vehicle traffic increases on Broadway (+17%) and Third Street (+29%), 30 to 40 tons of solid waste per day, and construction-phase impacts, balanced against benefits such as eliminating blight and stabilizing surrounding neighborhoods. Eleven federal, state, and local agencies submitted comments; none opposed the project, EPA rated it 'LO-1' (no objections, adequate draft), and the most substantive technical comments on noise, traffic, and air-quality modeling came from Massachusetts environmental agencies.",
+    "evidence_quote": "The area is 95 percent cleared and due to the replanning necessitated by the withdrawal of NASA, no consideration was given to other sites.",
     "source_pages": [
+      3,
       7,
       8,
       20,
       26,
       27,
-      29,
-      52,
-      66,
-      71,
-      97,
-      98
+      29
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "no",
-      "Q3": "yes",
-      "Q4": "yes",
+      "Q3": "no",
+      "Q4": "no",
       "Q5": "no",
-      "Q6a": "n/a",
+      "Q6a": "no",
       "Q6b": "yes",
-      "Q7": "no",
+      "Q7": "yes",
       "Q8": "yes"
     },
     "composite": 0.4,
@@ -1000,28 +1763,33 @@
     "verdict_before_override": null,
     "gate_reasons": [
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 0.5,
       "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 0.95,
+      "s_citation": 0.785714,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
     "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 66,
+      "matched_page": 8,
       "normalized_match_span": [
-        66,
-        259,
-        514
+        8,
+        237,
+        374
       ],
       "pages_searched": [
+        1,
+        2,
+        3,
+        4,
         5,
         6,
         7,
@@ -1040,36 +1808,23 @@
         28,
         29,
         30,
-        31,
-        50,
-        51,
-        52,
-        53,
-        54,
-        64,
-        65,
-        66,
-        67,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73,
-        95,
-        96,
-        97,
-        98,
-        99,
-        100
+        31
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "2773000"
+        "95"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1080,36 +1835,56 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted value names the zoning district 'Cambridge Center Mixed Use Development (MXD)' but the cited pages refer only to 'MXD District' without the 'Cambridge Center' prefix. No cited page contains the phrase 'Cambridge Center Mixed Use Development.' This qualifier appears to be an unsupported addition. Additionally, page 100 ('RECOMMENDED HUD ACTION') has blank OCR text, so the claim that H",
+    "note": "Three unsupported claims found in the cited pages: (1) 'Cambridge Center Mixed Use Development District capped at 2,773,000 square feet' \u2014 this district name and square footage figure do not appear anywhere in pages 3, 7, 8, 20, 26, 27, or 29; (2) the four named build scenarios \u2014 'Preferred, Task Force, City Manager's, and Maximum Plans' \u2014 do not appear in the cited pages (page 8 mentions 'No Buil; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
+        3,
         7,
         8,
         20,
         26,
         27,
-        29,
-        52,
-        66,
-        71,
-        97,
-        98
+        29
       ],
       "pages_included": [
+        1,
+        2,
+        3,
+        4,
         5,
         6,
         7,
         8,
         9,
         10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
         18,
         19,
         20,
         21,
         22,
+        23,
         24,
         25,
         26,
@@ -1117,171 +1892,21 @@
         28,
         29,
         30,
-        31,
-        50,
-        51,
-        52,
-        53,
-        54,
-        64,
-        65,
-        66,
-        67,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73,
-        95,
-        96,
-        97,
-        98,
-        99,
-        100
+        31
       ],
       "pages_omitted": [],
-      "window_mode": "clustered",
+      "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 50117
+      "n_chars": 38087
     }
   },
   "summary.project_description": {
-    "extracted_value": "The Kendall Square Urban Renewal Project would complete redevelopment of an approximately 44-acre, mostly cleared site in eastern Cambridge, Massachusetts, bounded by Binney Street, Main Street, Third Street, and the Penn Central Railroad tracks, after National Aeronautics and Space Administration (NASA) withdrew from an urban renewal project originally approved in 1965. The City has adopted a new zoning district \u2014 the Cambridge Center Mixed Use Development (MXD) District \u2014 that governs the undeveloped portion of the site and caps total building floor area at 2,773,000 square feet, with a 250-foot height limit south of Broadway and 80 feet to the north. Planned uses include light industry, general and technical offices, retail and consumer-service stores, a fire station, a hotel, market-rate housing, and a parking garage, with at least 100,000 square feet of land reserved for public open space such as parks and plazas.",
-    "evidence_quote": "The aggregate gross floor area (hereinafter referred to as \"GFA\" and defined in Appendix I of the Urban Renewal Plan attached hereto and made a part hereof as if fully set forth herein) of development in the MXD District shall not exceed 2,773,000 square feet.",
+    "extracted_value": "HUD (the U.S. Department of Housing and Urban Development) and the Cambridge Redevelopment Authority are completing the redevelopment of roughly 44 acres of mostly cleared land in Kendall Square, in eastern Cambridge, Massachusetts (HUD Project No. Mass R-107). The site \u2014 bounded by Binney Street to the north, Main Street to the south, Third Street to the east, and the Penn Central Railroad Tracks to the west \u2014 was originally cleared for a NASA facility that never materialized. The planned uses include light industry, technical and general office space, retail stores, a fire station, residential units, a hotel, and a parking garage. Amendment No. 1 to the Urban Renewal Plan creates a new Cambridge Center Mixed Use Development zoning district with total building space capped at 2,773,000 square feet.",
+    "evidence_quote": "The area is bounded by Binney Street to the north: Main Street to the south; Third Street to the east; and the Penn Central Railroad Tracks to the west.",
     "source_pages": [
       7,
-      66,
-      70,
-      71
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes",
-      "Q9": "yes"
-    },
-    "composite": 0.75,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
-    "failure_tag": null,
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "PASS",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 1.0,
-      "s_source": null,
-      "s_citation": 0.875,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 66,
-      "normalized_match_span": [
-        66,
-        259,
-        514
-      ],
-      "pages_searched": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        64,
-        65,
-        66,
-        67,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "2773000"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "All key figures (44 acres, 2,773,000 sq ft, 250-ft and 80-ft height limits, 100,000 sq ft open space) verify against cited pages 7, 66, 70, 71. Boundaries and NASA context on p.7. MXD name is supported by 'MXD District' throughout though the 'Cambridge Center Mixed Use Development' expansion is inferred; however the acronym MXD is document-defined. Market-rate housing is a light gloss on 'Resident",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        7,
-        66,
-        70,
-        71
-      ],
-      "pages_included": [
-        5,
-        6,
-        7,
-        8,
-        9,
-        64,
-        65,
-        66,
-        67,
-        68,
-        69,
-        70,
-        71,
-        72,
-        73
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 14366
-    }
-  },
-  "summary.public_response": {
-    "extracted_value": "Most federal reviewers had no substantive objections; Environmental Protection Agency (EPA) rated the Draft Environmental Impact Statement (EIS) 'LO-1' \u2014 lack of objections, adequate \u2014 contingent on mitigation, and found air impacts adequately addressed. The Advisory Council on Historic Preservation and the Department of the Interior asked for stronger documentation on archaeological sites, National Register properties, and quantified open-space commitments; the Massachusetts Historical Commission concurred with the finding of no impact on Register properties, and the Cambridge Historical Commission (via MHC) commented on the use of materials in the design plans to reflect historic development. The Massachusetts Executive Office of Environmental Affairs, together with the Department of Environmental Quality Engineering and the Division of Air Hazardous Materials, raised the most detailed concerns \u2014 on noise standards, the project's relationship to the state air-quality plan, emission-inspection credits, emission factors, vehicle miles traveled (VMT) projections, regional traffic impacts, pedestrian and bicycle circulation, open space, sewerage, solid waste, energy and water conservation, and construction management \u2014 and asked that a Construction Phase Review Team be established. The Metropolitan Area Planning Council found the project consistent with regional goals, and the Boston Redevelopment Authority concluded the development should not significantly harm Boston streets but asked for a more detailed regional traffic analysis.",
-    "evidence_quote": "we have rated this project IO-1",
-    "source_pages": [
-      13,
-      14,
-      20,
-      24,
-      29,
-      34,
-      36,
-      51,
-      52,
-      101
+      58,
+      97
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -1290,14 +1915,13 @@
       "Q3": "yes",
       "Q4": "no",
       "Q5": "no",
-      "Q6a": "yes",
+      "Q6a": "n/a",
       "Q6b": "yes",
       "Q7": "yes",
-      "Q8": "n/a",
-      "Q9": "yes",
-      "Q10": "n/a"
+      "Q8": "no",
+      "Q9": "n/a"
     },
-    "composite": 0.65,
+    "composite": 0.4,
     "applied_tau": 1.0,
     "gated_to_human": true,
     "gate_reason": "critic_verdict",
@@ -1309,72 +1933,58 @@
     "verdict_before_override": null,
     "gate_reasons": [
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": 0.5,
       "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": 0.833333,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 0.75
     },
-    "quote_verdict": "yes",
+    "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 20,
+      "matched_page": 7,
       "normalized_match_span": [
-        20,
-        865,
-        896
+        7,
+        449,
+        597
       ],
       "pages_searched": [
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
-        49,
-        50,
-        51,
-        52,
-        53,
-        54,
-        99,
-        100,
-        101
+        5,
+        6,
+        7,
+        8,
+        9,
+        56,
+        57,
+        58,
+        59,
+        60,
+        95,
+        96,
+        97,
+        98,
+        99
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "1"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 5,
+      "n_exact_page": 5,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1385,94 +1995,254 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted value states EPA rated the DEIS 'LO-1' \u2014 lack of objections, adequate. However, the cited page 20 clearly shows the rating as 'IO-1' (not LO-1). While page 21's explanation shows 'LO -- Lack of Objections' as a rating category, the actual rating stamped on the letter is 'IO-1'. The extraction has substituted 'LO' for 'IO', which is a different rating code. Additionally, the value att",
+    "note": "The figure '2,773,000 square feet' for total building space cap under Amendment No. 1 / Cambridge Center Mixed Use Development district does not appear on the cited pages (7, 58, 97). Page 58 discusses the zoning change to the Cambridge Center MXD District but does not state a 2,773,000 sq ft cap. Additionally, the value says the planned uses include 'a hotel' \u2014 page 7's summary enumeration of pla; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
-        13,
-        14,
-        20,
-        24,
-        29,
-        34,
-        36,
-        51,
-        52,
-        101
+        7,
+        58,
+        97
       ],
       "pages_included": [
-        11,
-        12,
-        13,
+        5,
+        6,
+        7,
+        8,
+        9,
+        56,
+        57,
+        58,
+        59,
+        60,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 13102
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "The Draft Environmental Impact Statement was distributed for review on June 21, 1974, and eleven federal, state, and local agencies submitted written comments. No agency opposed the project \u2014 the Corps of Engineers, Nuclear Regulatory Commission, General Services Administration, and others reported no concerns within their jurisdictions, and the EPA found the draft adequate with no objections. The Metropolitan Area Planning Council found the project consistent with regional goals, and the Boston Redevelopment Authority found no significant adverse impact on Boston streets but requested a more detailed regional traffic analysis, which HUD declined to perform given the conservative 18,500 daily trip estimate already used. The most substantive comments \u2014 on noise standards, traffic analysis, and air-quality modeling (particularly how vehicle miles traveled were projected) \u2014 came from Massachusetts environmental agencies, and the Massachusetts Historical Commission concurred with the finding of no impact on historic properties but asked that the Cambridge Historical Commission review design materials to reflect the area's historic development.",
+    "evidence_quote": "The Draft Environmental Impact Statement was distributed for review and comment on June 21, 1974.",
+    "source_pages": [
+      1,
+      3,
+      16,
+      34,
+      44,
+      46,
+      52
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "n/a",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "n/a"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.7,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        500,
+        595
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
         14,
         15,
         16,
+        17,
         18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        28,
-        29,
-        30,
-        31,
         32,
         33,
         34,
         35,
         36,
-        37,
-        38,
-        49,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
         50,
         51,
         52,
         53,
-        54,
-        99,
-        100,
-        101
+        54
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "21",
+        "1974"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 10,
+      "n_located": 7,
+      "n_exact_page": 7,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The value states 'eleven federal, state, and local agencies submitted written comments' \u2014 the cited pages do not support the count of eleven. The value also claims HUD 'declined to perform' a more detailed regional traffic analysis 'given the conservative 18,500 daily trip estimate already used' \u2014 p. 52 shows HUD considered more detailed regional analysis unnecessary because sufficient information; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        3,
+        16,
+        34,
+        44,
+        46,
+        52
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        14,
+        15,
+        16,
+        17,
+        18,
+        32,
+        33,
+        34,
+        35,
+        36,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        50,
+        51,
+        52,
+        53,
+        54
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 53359
+      "n_chars": 39575
     }
   },
   "summary_of_interest": {
     "extracted_value": [
       {
-        "claim": "State air-quality regulators challenged Housing and Urban Development (HUD)'s motor-vehicle emissions math, arguing the Environmental Impact Statement (EIS) took a 10% CO/HC credit for a vehicle Inspection & Maintenance program and used Environmental Protection Agency (EPA)'s older 'Supplement 5' emission factors even though newer EPA data suggest CO emissions are substantially higher and worsen faster over time.",
-        "salience_criterion": "contested",
-        "page": 32,
-        "evidence_quote": "estimates based on available data now indicate that CO emissions, for example, are not only much higher than previously estimated, but also deteriorate more rapidly in subsequent years.",
-        "why_notable": "This is a substantive technical dispute between the Massachusetts Division of Air Hazardous Materials and Housing and Urban Development (HUD) over whether the air-quality analysis systematically understates pollution \u2014 not a routine comment.",
+        "claim": "The 44-acre site was originally cleared for a National Aeronautics and Space Administration (NASA) facility that was never built, leaving Cambridge with a large tract of pre-cleared urban land to repurpose \u2014 an atypical starting point that eliminated any siting alternatives analysis.",
+        "salience_criterion": "unusual_impact",
+        "page": 7,
+        "evidence_quote": "NASA withdrew from the project area, thus leaving the City of Cambridge with 44 acres of premdomintely cleared land.",
+        "why_notable": "The project's origin as a failed federal facility \u2014 and the fact that the site was already 95 percent cleared \u2014 meant Housing and Urban Development (HUD) never examined alternative locations, which is a departure from the typical National Environmental Policy Act (NEPA) alternatives analysis.",
         "evidence": [
           {
-            "quote": "estimates based on available data now indicate that CO emissions, for example, are not only much higher than previously estimated, but also deteriorate more rapidly in subsequent years.",
+            "quote": "NASA withdrew from the project area, thus leaving the City of Cambridge with 44 acres of premdomintely cleared land.",
             "source_pages": [
-              "32"
+              "7"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "Parts of Parcels 3 and 4 facing busy streets are projected to receive noise exposure that Housing and Urban Development (HUD)'s own standards rate 'Unacceptable,' yet the Preferred Plan still sites housing and a hotel on the site, with approval conditioned on setbacks and noise-attenuation design under HUD Circular 1390.2.",
-        "salience_criterion": "contested",
+        "claim": "Parcels 3 and 4 are projected to experience noise exposure formally rated \"Unacceptable\" under Housing and Urban Development (HUD)'s own standards on street-facing frontages, yet HUD still recommends approval conditioned only on building setbacks and noise-attenuating design.",
+        "salience_criterion": "large_magnitude",
         "page": 26,
-        "evidence_quote": "The Draft Report reveals that the development in Parcels 3 and 4 are expected to receive \"Unacceptable\" noise exposure in fringe facing busy streets.",
-        "why_notable": "Housing and Urban Development (HUD) is approving residential uses on land its own noise criteria flag as 'Unacceptable,' relying on mitigation rather than site selection \u2014 a notable tension for a housing-inclusive urban renewal plan.",
+        "evidence_quote": "the development in Parcels 3 and 4 are expected to receive \"Unacceptable\" noise exposure in fringe facing busy streets.",
+        "why_notable": "Housing and Urban Development (HUD)'s own regulatory threshold labels the noise environment unacceptable for residential use, but the agency proceeds with mitigation rather than redesign \u2014 an unusual tolerance for a self-defined failing condition.",
         "evidence": [
           {
-            "quote": "The Draft Report reveals that the development in Parcels 3 and 4 are expected to receive \"Unacceptable\" noise exposure in fringe facing busy streets.",
+            "quote": "the development in Parcels 3 and 4 are expected to receive \"Unacceptable\" noise exposure in fringe facing busy streets.",
             "source_pages": [
               "26"
             ],
@@ -1481,78 +2251,78 @@
         ]
       },
       {
-        "claim": "Traffic outside the project boundary is projected to rise about 29% on Third Street and 17% on Broadway, prompting the Boston Redevelopment Authority to ask for a more detailed regional traffic analysis on Boston streets across the Charles River.",
-        "salience_criterion": "cross_jurisdictional",
-        "page": 36,
-        "evidence_quote": "It is our feeling that a more detailed analysis of the regional impact of these traffic volume increases should be performed and presented in the Final EIS.",
-        "why_notable": "A Cambridge urban renewal project drew a formal request from Boston's redevelopment agency for further study of spillover traffic \u2014 an unusual cross-city review posture.",
+        "claim": "The Massachusetts Historical Commission took the unusual position that building on the site is historically more appropriate than a park, because the area's heritage is industrial and commercial rather than green space.",
+        "salience_criterion": "contested",
+        "page": 24,
+        "evidence_quote": "the three \"Build\" alternatives are more appropriate than a park use as they far more clearly reflect the historical development of the area as an importnat industrial, commercial and trading section of Cambridge.",
+        "why_notable": "A state historical commission endorsing dense development over open space on historic-preservation grounds inverts the more common pattern in which preservation authorities push back against intensive redevelopment.",
         "evidence": [
           {
-            "quote": "It is our feeling that a more detailed analysis of the regional impact of these traffic volume increases should be performed and presented in the Final EIS.",
+            "quote": "the three \"Build\" alternatives are more appropriate than a park use as they far more clearly reflect the historical development of the area as an importnat industrial, commercial and trading section of Cambridge.",
             "source_pages": [
-              "36"
+              "24"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "The project was replanned in place after National Aeronautics and Space Administration (NASA) abandoned the site, so Housing and Urban Development (HUD) examined no alternative locations at all and confined its alternatives analysis to different mixes of uses on the same 44 cleared acres.",
+        "claim": "The urban renewal plan explicitly requires that the mix of uses create blue-collar and non-professional white-collar jobs for current Cambridge residents, embedding a workforce-equity obligation into the zoning instrument itself.",
         "salience_criterion": "unusual_impact",
-        "page": 8,
-        "evidence_quote": "The area is 95 percent cleared and due to the replanning necessitated by the withdrawal of NASA, no consideration was given to other sites.",
-        "why_notable": "Skipping site alternatives is atypical for an Environmental Impact Statement (EIS) and is driven here by the specific history of a failed federal facility (the National Aeronautics and Space Administration (NASA) Electronics Research Center) leaving a pre-cleared site.",
+        "page": 56,
+        "evidence_quote": "The provision of land uses which maximize job opportunities at a variety of skill levels, including blue-collar and non-professional white-collar employment for present and future Cambridge residents",
+        "why_notable": "Tying zoning approval to a specific labor-market mix for existing residents is an atypical equity provision for an Environmental Impact Statement (EIS) of this era and project type.",
         "evidence": [
           {
-            "quote": "The area is 95 percent cleared and due to the replanning necessitated by the withdrawal of NASA, no consideration was given to other sites.",
+            "quote": "The provision of land uses which maximize job opportunities at a variety of skill levels, including blue-collar and non-professional white-collar employment for present and future Cambridge residents",
             "source_pages": [
-              "8"
+              "56"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "Massachusetts environmental agencies asked Housing and Urban Development (HUD) to require a standing 'Construction Phase Review Team' to manage disruption during buildout, going beyond ordinary construction-mitigation language.",
+        "claim": "The Boston Redevelopment Authority \u2014 a separate municipality's planning body \u2014 formally reviewed the Environmental Impact Statement (EIS) and requested a more detailed regional traffic analysis, which Housing and Urban Development (HUD) declined to perform, citing its existing 18,500-daily-trip estimate as sufficient.",
+        "salience_criterion": "cross_jurisdictional",
+        "page": 52,
+        "evidence_quote": "Regarding the point that a more detailed analysis of regional impact should be performed, we believe that sufficient information was provided with regard to the impact of the \"18,500 daily trips.\"",
+        "why_notable": "A neighboring city's redevelopment authority formally commenting on a Cambridge project \u2014 and being rebuffed on the scope of regional traffic analysis \u2014 reflects substantive cross-jurisdictional friction over who bears downstream traffic impacts.",
+        "evidence": [
+          {
+            "quote": "Regarding the point that a more detailed analysis of regional impact should be performed, we believe that sufficient information was provided with regard to the impact of the \"18,500 daily trips.\"",
+            "source_pages": [
+              "52"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The City of Cambridge was considering ordinances to ban trucks from East Cambridge residential streets during certain hours, in direct response to the project's projected 10 percent truck-traffic increase.",
         "salience_criterion": "community_pushback",
-        "page": 29,
-        "evidence_quote": "the final report can best deal with these problems by proposing and establishing a Construction Phase Review Team.",
-        "why_notable": "State reviewers pressed for an ongoing oversight body rather than one-time mitigation commitments, an institutional response to abutter concerns about the Kennedy School and East Cambridge residents.",
+        "page": 47,
+        "evidence_quote": "Cambridge is considering the adoption of ordinances which will prohibit trucks from using streets in East Cambridge residential areas during certain hours.",
+        "why_notable": "The municipality itself is contemplating new regulatory restrictions to blunt the project's traffic consequences, indicating that neighborhood concerns were strong enough to drive legislative action in parallel with the Environmental Impact Statement (EIS) process.",
         "evidence": [
           {
-            "quote": "the final report can best deal with these problems by proposing and establishing a Construction Phase Review Team.",
+            "quote": "Cambridge is considering the adoption of ordinances which will prohibit trucks from using streets in East Cambridge residential areas during certain hours.",
             "source_pages": [
-              "29"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "Industrial wastewater alone is projected at 0.7 million gallons per day \u2014 about 75% of the project's total sewage flow \u2014 a heavy industrial-effluent share for a mixed-use redevelopment that also includes housing and a hotel.",
-        "salience_criterion": "large_magnitude",
-        "page": 50,
-        "evidence_quote": "The industrial component which went into this was 0.7 mgd for the Preferred Plan which represents 75 percent of the flow.",
-        "why_notable": "The dominance of industrial wastewater in total sewage flow signals that the 'mixed use' label conceals a substantially industrial waste profile relative to typical downtown redevelopments.",
-        "evidence": [
-          {
-            "quote": "The industrial component which went into this was 0.7 mgd for the Preferred Plan which represents 75 percent of the flow.",
-            "source_pages": [
-              "50"
+              "47"
             ],
             "quote_verified": true
           }
         ]
       }
     ],
-    "evidence_quote": "estimates based on available data now indicate that CO emissions, for example, are not only much higher than previously estimated, but also deteriorate more rapidly in subsequent years.",
+    "evidence_quote": "NASA withdrew from the project area, thus leaving the City of Cambridge with 44 acres of premdomintely cleared land.",
     "source_pages": [
-      8,
+      7,
+      24,
       26,
-      29,
-      32,
-      36,
-      50
+      47,
+      52,
+      56
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -1595,44 +2365,55 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 32,
+      "matched_page": 7,
       "normalized_match_span": [
-        32,
-        2179,
-        2360
+        7,
+        886,
+        1000
       ],
       "pages_searched": [
+        5,
         6,
         7,
         8,
         9,
-        10,
+        22,
+        23,
         24,
         25,
         26,
         27,
         28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
+        45,
+        46,
+        47,
         48,
         49,
         50,
         51,
-        52
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
       ],
-      "numeric_ok": null,
-      "quote_numbers": [],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "44"
+      ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -1643,50 +2424,51 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All six entries are supported by cited pages with verified quotes. The salience criteria (contested, cross_jurisdictional, unusual_impact, community_pushback, large_magnitude) are drawn from the closed vocabulary and grounded in cited page content. The technical air-quality dispute, HUD noise-standard tension, cross-city BRA comment, absence of site alternatives due to NASA withdrawal, Constructio",
+    "note": "All six entries are anchored in verbatim substrings on the cited pages. Each salience_criterion is from the closed vocabulary and is supported by the page content: the NASA-origin/no-siting-alternatives framing (p.7, confirmed by p.8 'no consideration was given to other sites'); the HUD 'Unacceptable' noise designation (p.26); the Massachusetts Historical Commission's atypical pro-build position (",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        8,
+        7,
+        24,
         26,
-        29,
-        32,
-        36,
-        50
+        47,
+        52,
+        56
       ],
       "pages_included": [
+        5,
         6,
         7,
         8,
         9,
-        10,
+        22,
+        23,
         24,
         25,
         26,
         27,
         28,
-        29,
-        30,
-        31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38,
+        45,
+        46,
+        47,
         48,
         49,
         50,
         51,
-        52
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 42431
+      "n_chars": 39634
     }
   },
   "themes": {
@@ -1734,14 +2516,14 @@
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": null,
       "s_critic": 1.0,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": null,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "yes",
+    "quote_verdict": null,
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
@@ -1764,6 +2546,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -1774,7 +2558,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Page 7 describes an urban renewal project with planned uses including light industry, office space, retail, residential, and a parking garage (Urban Development / Urban Expansion and Land Use Change / Housing, Planning, and Built Environment), and mentions improvements to vehicular movement and the Penn Central Railroad Tracks boundary (Transportation Infrastructure / Mobility Networks and Connect",
+    "note": "Page 7 describes an urban renewal project with planned uses including light industry, office space, retail, residential, and parking garage (Urban Development / Housing, Planning, and Built Environment; Urban Expansion and Land Use Change). It also mentions improvements to vehicular movement, Penn Central Railroad Tracks as a boundary, and traffic impacts (Transportation Infrastructure / Mobility ",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -1806,12 +2590,12 @@
     "verdict": "PASS",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "n/a",
+      "Q2": "yes",
       "Q3": "n/a",
       "Q4": "n/a",
       "Q5": "no",
       "Q6a": "n/a",
-      "Q6b": "n/a",
+      "Q6b": "yes",
       "Q7": "yes",
       "Q8": "yes"
     },
@@ -1859,6 +2643,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1869,7 +2655,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted title closely matches the cover page text on pages 1\u20132: 'Kendall Square Urban Renewal Project' and 'Final Environmental Impact Statement'. The slight reformatting (colon, lowercase) is a minor stylistic variation consistent with catalogue metadata conventions and does not constitute a factual discrepancy.",
+    "note": "The extracted title 'Kendall Square urban renewal : environmental impact statement.' matches the cover page (page 2) content. The cataloguing convention of separating subtitle with ' : ' and lowercasing is standard library practice and does not constitute a mismatch.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -1893,43 +2679,41 @@
     }
   },
   "year": {
-    "extracted_value": 1977,
+    "extracted_value": 1978,
     "evidence_quote": "JAN 1 1 1978",
     "source_pages": [
       1,
       2,
       3
     ],
-    "verdict": "HUMAN_REVIEW",
+    "verdict": "PASS",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "no",
+      "Q2": "yes",
       "Q3": "n/a",
-      "Q4": "no",
+      "Q4": "yes",
       "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "n/a",
       "Q7": "yes",
-      "Q8": "no",
-      "Q9": "no",
-      "Q10": "n/a"
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
     },
-    "composite": 0.65,
+    "composite": 1.0,
     "applied_tau": 0.5,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T11_year_ocr_error",
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
     "bucket": "M1",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "PASS",
     "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict"
-    ],
+    "gate_reasons": [],
     "signals": {
       "s_quote": 1.0,
-      "s_critic": 0.3,
+      "s_critic": 1.0,
       "s_source": 1.0,
       "s_citation": null,
       "s_shard": null,
@@ -1962,6 +2746,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1972,7 +2758,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The transmittal letter on page 1 is dated JAN 11 1978, and the cover page (page 2) also bears a date stamp of JAN 12 1978. The higher-priority transmittal/signature date is 1978, not 1977. The '77' in the document identifier 'HUD-R01-EIS-77-01-F' appears to be a project/fiscal year code, not the publication year.",
+    "note": "The transmittal letter on page 1 is dated 'JAN 1 1 1978' and page 2 shows 'JAN 12 1378' (OCR damage for 1978). Both confirm 1978. The source_type 'transmittal' matches the transmittal letter context on page 1. No higher-priority signature date conflicts with this year.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -1998,7 +2784,13 @@
   "_meta": {
     "doc_id": "p1074_35556036535615",
     "artifact_stage": "v1",
-    "generated_at": "2026-08-10T18:50:58+00:00",
+    "generated_at": "2026-11-18T18:38:55+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
     "plan_ref": "MCAL_PLAN 3.12",
     "schema_keys": [
       "extracted_value",
@@ -2028,33 +2820,31 @@
     "artifact_stage": "v1",
     "geocoder_stack": "reduced",
     "n_fields": 15,
-    "n_gated": 13,
-    "n_passed": 2,
-    "gate_rate": 0.8667,
+    "n_gated": 11,
+    "n_passed": 4,
+    "gate_rate": 0.7333,
     "gate_reasons": {
-      "none": 2,
-      "critic_verdict": 5,
-      "composite_below_tau": 3,
+      "none": 4,
+      "critic_verdict": 4,
+      "bucket_saturated": 3,
       "bucket_degenerate_severe": 3,
-      "reduced_geocoder_stack": 1,
-      "dependent_field_cascade": 1
+      "reduced_geocoder_stack": 1
     },
     "verdicts": {
-      "PASS": 2,
-      "HUMAN_REVIEW": 13
+      "PASS": 4,
+      "HUMAN_REVIEW": 11
     },
     "per_bucket": {
       "M1": {
         "n_fields": 4,
-        "n_gated": 2,
-        "n_passed": 2,
-        "gate_reasons": {
-          "critic_verdict": 2
-        },
+        "n_gated": 0,
+        "n_passed": 4,
+        "gate_reasons": {},
         "tau_deployed": 0.5,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": false,
         "N_wrong_docs": 3
       },
       "summary_narrative": {
@@ -2063,12 +2853,13 @@
         "n_passed": 0,
         "gate_reasons": {
           "critic_verdict": 3,
-          "composite_below_tau": 2
+          "bucket_saturated": 2
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 5
       },
       "summary_numeric": {
@@ -2076,12 +2867,13 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "composite_below_tau": 1
+          "critic_verdict": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 3
       },
       "summary_of_interest": {
@@ -2095,6 +2887,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 0
       },
       "alternatives+themes": {
@@ -2108,6 +2901,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 1
       },
       "location": {
@@ -2121,6 +2915,7 @@
         "gate_all_to_human": true,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       },
       "key_people": {
@@ -2128,36 +2923,37 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "dependent_field_cascade": 1
+          "bucket_saturated": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       }
     },
     "null_tag": {
       "M1": {
         "n_fields": 4,
-        "n_human_review": 2,
-        "n_null_tag": 1,
-        "n_off_vocabulary": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0
       },
       "summary_narrative": {
         "n_fields": 5,
-        "n_human_review": 5,
-        "n_null_tag": 2,
+        "n_human_review": 3,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 2
       },
       "summary_numeric": {
         "n_fields": 1,
         "n_human_review": 1,
-        "n_null_tag": 1,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0
@@ -2188,12 +2984,28 @@
       },
       "key_people": {
         "n_fields": 1,
-        "n_human_review": 1,
-        "n_null_tag": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 1
       }
+    },
+    "summary_coverage": {
+      "n_chunks": 3,
+      "n_chunks_summarized": 3,
+      "n_chunks_available": 3,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 101,
+      "n_located": 93,
+      "n_exact_page": 93,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
     },
     "summary_of_interest": {
       "present": true,
@@ -2201,8 +3013,8 @@
       "non_empty": true,
       "n_entries": 6,
       "salience_criterion_counts": {
-        "contested": 2,
-        "unusual_impact": 1,
+        "contested": 1,
+        "unusual_impact": 2,
         "large_magnitude": 1,
         "novel_alternative": 0,
         "community_pushback": 1,
@@ -2213,18 +3025,18 @@
       "n_t17_manufactured_salience": 0,
       "n_t18_duplicates_summary": 0,
       "overlap_with_standard_summary": {
-        "jaccard": 0.234,
-        "n_soi_tokens": 207,
-        "n_summary_tokens": 389,
+        "jaccard": 0.1986,
+        "n_soi_tokens": 196,
+        "n_summary_tokens": 335,
         "per_entry_jaccard": [
-          0.0654,
-          0.09,
-          0.0622,
-          0.0467,
-          0.0517,
-          0.0471
+          0.0706,
+          0.059,
+          0.0449,
+          0.0546,
+          0.056,
+          0.0421
         ],
-        "max_entry_jaccard": 0.09,
+        "max_entry_jaccard": 0.0706,
         "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
       },
       "nonempty_rate_ceiling": 0.6,
@@ -2233,22 +3045,85 @@
     "critic": {
       "n_fields": 15,
       "verdicts": {
-        "PASS": 8,
-        "RE_EXTRACT": 6,
-        "HUMAN_REVIEW": 1
+        "PASS": 10,
+        "RE_EXTRACT": 5
       },
-      "overrides": {
-        "dependent_field_cascade": 1
-      },
+      "overrides": {},
       "n_quote_checked": 14,
       "n_quote_verified": 14,
       "evidence_quote_verifiable_rate": 1.0,
-      "n_off_vocabulary_tags": 1,
-      "n_null_tag_human_review": 1,
-      "n_schema_violations": 1,
+      "n_off_vocabulary_tags": 0,
+      "n_null_tag_human_review": 0,
+      "n_schema_violations": 0,
       "n_evidence_truncated": 0
     },
-    "re_extract": {}
+    "re_extract": {
+      "summary.overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.project_description": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.environmental_impact": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.public_response": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "alternatives": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      }
+    }
   },
   "_null_tag_monitor": {
     "threshold": 0.15,
@@ -2259,80 +3134,80 @@
       "summary_narrative",
       "summary_numeric"
     ],
-    "n_docs_rolling": 6,
+    "n_docs_rolling": 27,
     "per_bucket": {
       "M1": {
-        "n_fields": 24,
-        "n_human_review": 2,
-        "n_null_tag": 1,
-        "n_off_vocabulary": 1,
+        "n_fields": 108,
+        "n_human_review": 7,
+        "n_null_tag": 3,
+        "n_off_vocabulary": 3,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.5,
+        "null_tag_rate": 0.4286,
         "exceeds_threshold": true
       },
       "summary_narrative": {
-        "n_fields": 30,
-        "n_human_review": 28,
-        "n_null_tag": 16,
+        "n_fields": 135,
+        "n_human_review": 80,
+        "n_null_tag": 25,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 2,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.5714,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 51,
+        "null_tag_rate": 0.3125,
         "exceeds_threshold": true
       },
       "summary_numeric": {
-        "n_fields": 6,
-        "n_human_review": 6,
-        "n_null_tag": 3,
+        "n_fields": 27,
+        "n_human_review": 20,
+        "n_null_tag": 5,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.5,
+        "n_excluded_pre_judgement": 7,
+        "null_tag_rate": 0.25,
         "exceeds_threshold": true
       },
       "summary_of_interest": {
-        "n_fields": 6,
+        "n_fields": 27,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 6,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 26,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "alternatives+themes": {
-        "n_fields": 12,
+        "n_fields": 54,
         "n_human_review": 0,
         "n_null_tag": 0,
-        "n_off_vocabulary": 0,
+        "n_off_vocabulary": 1,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 12,
+        "n_excluded_pre_judgement": 54,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "location": {
-        "n_fields": 6,
+        "n_fields": 27,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 6,
+        "n_excluded_pre_judgement": 27,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "key_people": {
-        "n_fields": 6,
-        "n_human_review": 6,
-        "n_null_tag": 3,
+        "n_fields": 27,
+        "n_human_review": 15,
+        "n_null_tag": 7,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.5,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 11,
+        "null_tag_rate": 0.4667,
         "exceeds_threshold": true
       }
     },
-    "path": "/Users/gracegormley/Desktop/EIS Job/spring_pipeline/May25/mcal/artifacts/null_tag_monitor.json",
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
     "halt_condition": false
   }
 }

@@ -1,0 +1,414 @@
+{
+  "_inputs": "148bc993f23788a0",
+  "value": {
+    "agency_preparers": [
+      {
+        "name": "Donald D. Spenner",
+        "role": "Real Estate Agent",
+        "organization": "Wisconsin Department of Transportation, Division of Highways",
+        "bucket": "agency_preparers",
+        "evidence": [
+          {
+            "quote": "Donald D. Spenner\nReal Estate Agent",
+            "source_pages": [
+              "253"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Donald D. Spenner",
+        "role": "District Relocation Agent",
+        "organization": "Wisconsin Department of Transportation, Division of Highways",
+        "bucket": "agency_preparers",
+        "evidence": [
+          {
+            "quote": "Donald D. Spenner District Relocation Agent March 24, 1972",
+            "source_pages": [
+              "256"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "cooperating_agencies": [],
+    "consulted_entities": [
+      {
+        "name": "Department of Natural Resources, Air Pollution Control Department",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Department of Natural Resources, Air Pollution Control Department on October 3, 1973",
+            "source_pages": [
+              "250"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "DNR",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Staff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality",
+            "source_pages": [
+              "250"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Milwaukee County",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Staff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program",
+            "source_pages": [
+              "250"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "SEWRPC",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Staff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program",
+            "source_pages": [
+              "250"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "FHWA",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "DOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate",
+            "source_pages": [
+              "250"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "FHNA",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Staff from DNR, FHNA, DOT met to discuss developing the Air Quality Report for the final EIS",
+            "source_pages": [],
+            "quote_verified": false,
+            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
+          }
+        ]
+      }
+    ],
+    "public_commenters": [
+      {
+        "name": "P. S. Myers",
+        "bucket": "public_commenters",
+        "kind": "official",
+        "affiliation": "University of Wisconsin Madison, College of Engineering, Mechanical Engineering",
+        "stance": "conditional",
+        "capacity": {
+          "capacity": "non_private",
+          "basis": "entity_name_is_an_organization",
+          "non_private_cues": [
+            "org:name_shape"
+          ],
+          "private_cues": [],
+          "name_located_in_passage": true,
+          "requires_human_review": false
+        },
+        "human_review": false,
+        "heading": "Response to Comments:",
+        "heading_pages": "163-166",
+        "evidence": [
+          {
+            "quote": "I think such estimations would be worth while even though I recognize the uncertainties in the estimations.",
+            "source_pages": [
+              "164"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "era_gate": {
+      "year": 1976,
+      "year_critic_verdict": null,
+      "field_human_review": true,
+      "cooperating_human_review": true,
+      "skip_cooperating_extraction": false,
+      "allow_cooperating_fallback": false,
+      "tags": [],
+      "reason": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "dependent_fields_config": {
+        "year": [
+          "key_people"
+        ]
+      }
+    },
+    "human_review": true,
+    "human_review_fields": {
+      "agency_preparers": false,
+      "cooperating_agencies": true,
+      "consulted_entities": false,
+      "public_commenters": false
+    },
+    "tags": [],
+    "notes": [
+      "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "No heading matched the cooperating-agency whitelist and the era gate suppressed the designation-check fallback; empty list + HUMAN_REVIEW."
+    ],
+    "sources": {
+      "agency_preparers": {
+        "source": "consultation_chapter",
+        "sections": [],
+        "extractor_ok": true,
+        "n": 2
+      },
+      "cooperating_agencies": {
+        "source": "fallback_suppressed_by_era_gate",
+        "sections": [],
+        "human_review": true,
+        "fallback_answer": null,
+        "fallback_reasoning": null,
+        "note": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+        "n": 0
+      },
+      "consulted_entities": {
+        "source": "ceq_consultation_chapter",
+        "n": 6,
+        "extractor_ok": true,
+        "n_excluded_as_cooperating": 0
+      },
+      "public_commenters": {
+        "source": "comment_heading",
+        "sections": [
+          {
+            "heading": "Response to Comments:",
+            "matched_phrase": "response to comments",
+            "match_rule": "substring",
+            "match_score": 100.0,
+            "pages": "160-161",
+            "n_chars": 86
+          },
+          {
+            "heading": "Response to Comments:",
+            "matched_phrase": "response to comments",
+            "match_rule": "substring",
+            "match_score": 100.0,
+            "pages": "161-162",
+            "n_chars": 619
+          },
+          {
+            "heading": "Response to Comments:",
+            "matched_phrase": "response to comments",
+            "match_rule": "substring",
+            "match_score": 100.0,
+            "pages": "163-166",
+            "n_chars": 2705
+          }
+        ],
+        "human_review": false,
+        "n": 1,
+        "extractor_ok": true,
+        "n_private_or_ambiguous": 0
+      }
+    },
+    "counts": {
+      "agency_preparers": 2,
+      "cooperating_agencies": 0,
+      "consulted_entities": 6,
+      "public_commenters": 1
+    },
+    "role_check_items": [
+      {
+        "item_id": "consulted_entities[0]",
+        "bucket": "consulted_entities",
+        "entity": "Department of Natural Resources, Air Pollution Control Department",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Department of Natural Resources, Air Pollution Control Department on October 3, 1973",
+        "source_pages": [
+          "250"
+        ],
+        "quote_verified": true,
+        "cited_passage": "XII. COORDINATION MEETINGS\nOn June 19, 1973, the Draft Environmental Impact Statement for the Airport Spur was made available to the public and was circulated to the required federal and state agencies. Section X of this Final EIS contains the letter of review and comment received from the Department of Natural Resources, Air Pollution Control Department on October 3, 1973.\nOn July 1, 1975 Wisconsin Administrative Code IR 154 on Indirect Source Rules became effective. To adequately respond to the new rules as well as DNR comments and satisfactorily resolve the issues, the following meetings were held.\nAugust 21\n,\n1973\nPhone\nre\nequest\nby\nDilR\nfor\naddi\nitional\n,.\n-\ntraff\nic\ninform\nnati\nion (\nover\nand\nabove\nthat\ncontained in the draft statement.\nSeptember 6, 1973\n\nStaff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality\nNovember 12, 1973\n\nStaff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program in conjunction with\nSEWRPC's updated Land Use/Transportation Plan.\nanalyses in future environment statements.\nDiscussed DNR's concern whether General Mitchell Field should remain as the region's primary air transport facility because of its air quality impact on the area due to air traffic characteristics and critical location near the shore of Lake Michigan.\nair quality report and process it with DNR.\nDecember 18, 1973\n\nDOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate, although we now had to prepare a separate\nJanuary 15, 1974\n\nStaff from DNR, Milwaukee County, DOT,\nFINA and SEWRPC discussed each of the\ncomments as presented in DNR's October 3, 1973\nletter of review.\nJuly 11, 1974 DOT held an Environmental Public Hearing for the Airport Spur.\nSeptember 4, 1974\n\nStaff from DNR, FHNA, DOT met to discuss developing the Air Quality report for the final EIS to assure it would meet DNR requirements.\n259"
+      },
+      {
+        "item_id": "consulted_entities[1]",
+        "bucket": "consulted_entities",
+        "entity": "DNR",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Staff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality",
+        "source_pages": [
+          "250"
+        ],
+        "quote_verified": true,
+        "cited_passage": "XII. COORDINATION MEETINGS\nOn June 19, 1973, the Draft Environmental Impact Statement for the Airport Spur was made available to the public and was circulated to the required federal and state agencies. Section X of this Final EIS contains the letter of review and comment received from the Department of Natural Resources, Air Pollution Control Department on October 3, 1973.\nOn July 1, 1975 Wisconsin Administrative Code IR 154 on Indirect Source Rules became effective. To adequately respond to the new rules as well as DNR comments and satisfactorily resolve the issues, the following meetings were held.\nAugust 21\n,\n1973\nPhone\nre\nequest\nby\nDilR\nfor\naddi\nitional\n,.\n-\ntraff\nic\ninform\nnati\nion (\nover\nand\nabove\nthat\ncontained in the draft statement.\nSeptember 6, 1973\n\nStaff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality\nNovember 12, 1973\n\nStaff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program in conjunction with\nSEWRPC's updated Land Use/Transportation Plan.\nanalyses in future environment statements.\nDiscussed DNR's concern whether General Mitchell Field should remain as the region's primary air transport facility because of its air quality impact on the area due to air traffic characteristics and critical location near the shore of Lake Michigan.\nair quality report and process it with DNR.\nDecember 18, 1973\n\nDOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate, although we now had to prepare a separate\nJanuary 15, 1974\n\nStaff from DNR, Milwaukee County, DOT,\nFINA and SEWRPC discussed each of the\ncomments as presented in DNR's October 3, 1973\nletter of review.\nJuly 11, 1974 DOT held an Environmental Public Hearing for the Airport Spur.\nSeptember 4, 1974\n\nStaff from DNR, FHNA, DOT met to discuss developing the Air Quality report for the final EIS to assure it would meet DNR requirements.\n259"
+      },
+      {
+        "item_id": "consulted_entities[2]",
+        "bucket": "consulted_entities",
+        "entity": "Milwaukee County",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Staff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program",
+        "source_pages": [
+          "250"
+        ],
+        "quote_verified": true,
+        "cited_passage": "XII. COORDINATION MEETINGS\nOn June 19, 1973, the Draft Environmental Impact Statement for the Airport Spur was made available to the public and was circulated to the required federal and state agencies. Section X of this Final EIS contains the letter of review and comment received from the Department of Natural Resources, Air Pollution Control Department on October 3, 1973.\nOn July 1, 1975 Wisconsin Administrative Code IR 154 on Indirect Source Rules became effective. To adequately respond to the new rules as well as DNR comments and satisfactorily resolve the issues, the following meetings were held.\nAugust 21\n,\n1973\nPhone\nre\nequest\nby\nDilR\nfor\naddi\nitional\n,.\n-\ntraff\nic\ninform\nnati\nion (\nover\nand\nabove\nthat\ncontained in the draft statement.\nSeptember 6, 1973\n\nStaff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality\nNovember 12, 1973\n\nStaff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program in conjunction with\nSEWRPC's updated Land Use/Transportation Plan.\nanalyses in future environment statements.\nDiscussed DNR's concern whether General Mitchell Field should remain as the region's primary air transport facility because of its air quality impact on the area due to air traffic characteristics and critical location near the shore of Lake Michigan.\nair quality report and process it with DNR.\nDecember 18, 1973\n\nDOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate, although we now had to prepare a separate\nJanuary 15, 1974\n\nStaff from DNR, Milwaukee County, DOT,\nFINA and SEWRPC discussed each of the\ncomments as presented in DNR's October 3, 1973\nletter of review.\nJuly 11, 1974 DOT held an Environmental Public Hearing for the Airport Spur.\nSeptember 4, 1974\n\nStaff from DNR, FHNA, DOT met to discuss developing the Air Quality report for the final EIS to assure it would meet DNR requirements.\n259"
+      },
+      {
+        "item_id": "consulted_entities[3]",
+        "bucket": "consulted_entities",
+        "entity": "SEWRPC",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Staff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program",
+        "source_pages": [
+          "250"
+        ],
+        "quote_verified": true,
+        "cited_passage": "XII. COORDINATION MEETINGS\nOn June 19, 1973, the Draft Environmental Impact Statement for the Airport Spur was made available to the public and was circulated to the required federal and state agencies. Section X of this Final EIS contains the letter of review and comment received from the Department of Natural Resources, Air Pollution Control Department on October 3, 1973.\nOn July 1, 1975 Wisconsin Administrative Code IR 154 on Indirect Source Rules became effective. To adequately respond to the new rules as well as DNR comments and satisfactorily resolve the issues, the following meetings were held.\nAugust 21\n,\n1973\nPhone\nre\nequest\nby\nDilR\nfor\naddi\nitional\n,.\n-\ntraff\nic\ninform\nnati\nion (\nover\nand\nabove\nthat\ncontained in the draft statement.\nSeptember 6, 1973\n\nStaff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality\nNovember 12, 1973\n\nStaff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program in conjunction with\nSEWRPC's updated Land Use/Transportation Plan.\nanalyses in future environment statements.\nDiscussed DNR's concern whether General Mitchell Field should remain as the region's primary air transport facility because of its air quality impact on the area due to air traffic characteristics and critical location near the shore of Lake Michigan.\nair quality report and process it with DNR.\nDecember 18, 1973\n\nDOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate, although we now had to prepare a separate\nJanuary 15, 1974\n\nStaff from DNR, Milwaukee County, DOT,\nFINA and SEWRPC discussed each of the\ncomments as presented in DNR's October 3, 1973\nletter of review.\nJuly 11, 1974 DOT held an Environmental Public Hearing for the Airport Spur.\nSeptember 4, 1974\n\nStaff from DNR, FHNA, DOT met to discuss developing the Air Quality report for the final EIS to assure it would meet DNR requirements.\n259"
+      },
+      {
+        "item_id": "consulted_entities[4]",
+        "bucket": "consulted_entities",
+        "entity": "FHWA",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "DOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate",
+        "source_pages": [
+          "250"
+        ],
+        "quote_verified": true,
+        "cited_passage": "XII. COORDINATION MEETINGS\nOn June 19, 1973, the Draft Environmental Impact Statement for the Airport Spur was made available to the public and was circulated to the required federal and state agencies. Section X of this Final EIS contains the letter of review and comment received from the Department of Natural Resources, Air Pollution Control Department on October 3, 1973.\nOn July 1, 1975 Wisconsin Administrative Code IR 154 on Indirect Source Rules became effective. To adequately respond to the new rules as well as DNR comments and satisfactorily resolve the issues, the following meetings were held.\nAugust 21\n,\n1973\nPhone\nre\nequest\nby\nDilR\nfor\naddi\nitional\n,.\n-\ntraff\nic\ninform\nnati\nion (\nover\nand\nabove\nthat\ncontained in the draft statement.\nSeptember 6, 1973\n\nStaff from DNR & DOT discussed the \"state of the art\" on estimating vehicle emissions and new DNR requirements for air quality\nNovember 12, 1973\n\nStaff from DNR, DOT, Milwaukee County and SEWRPC discussed the preparation of a Comprehensive Regional Air Quality Maintenance Planning program in conjunction with\nSEWRPC's updated Land Use/Transportation Plan.\nanalyses in future environment statements.\nDiscussed DNR's concern whether General Mitchell Field should remain as the region's primary air transport facility because of its air quality impact on the area due to air traffic characteristics and critical location near the shore of Lake Michigan.\nair quality report and process it with DNR.\nDecember 18, 1973\n\nDOT received a written determination by FHWA that the air quality dissertation contained in the draft EIS was adequate, although we now had to prepare a separate\nJanuary 15, 1974\n\nStaff from DNR, Milwaukee County, DOT,\nFINA and SEWRPC discussed each of the\ncomments as presented in DNR's October 3, 1973\nletter of review.\nJuly 11, 1974 DOT held an Environmental Public Hearing for the Airport Spur.\nSeptember 4, 1974\n\nStaff from DNR, FHNA, DOT met to discuss developing the Air Quality report for the final EIS to assure it would meet DNR requirements.\n259"
+      },
+      {
+        "item_id": "consulted_entities[5]",
+        "bucket": "consulted_entities",
+        "entity": "FHNA",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Staff from DNR, FHNA, DOT met to discuss developing the Air Quality Report for the final EIS",
+        "source_pages": [],
+        "quote_verified": false,
+        "cited_passage": "Staff from DNR, FHNA, DOT met to discuss developing the Air Quality Report for the final EIS"
+      },
+      {
+        "item_id": "public_commenters[0]",
+        "bucket": "public_commenters",
+        "entity": "P. S. Myers",
+        "claimed_role": "public_commenter/conditional",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "b",
+        "evidence_quote": "I think such estimations would be worth while even though I recognize the uncertainties in the estimations.",
+        "source_pages": [
+          "164"
+        ],
+        "quote_verified": true,
+        "cited_passage": "STATEMENT D\nUNIVERSITY OF WISCONSIN MADISON\nCOLLEGE OF ENGINEERING\nMechanical Engineering 1513 University Avenue Madison, Wisconsin 53706 Telephone, 608 262 3543\nJuly 5, 1973\n1030-1-00\nCC: HHB\nHLF-EJB\nTJH\nICH\nDE 9\nHKB\nFile\nMr. H. L. Fiedler State Highway Engineer Division of Highways 4802 Sheyboygan Avenue Madison, Wisconsin 53702\nDear Mr. Fiedler:\nThis letter will comment on the Draft Environmental Statement Airport Spur, I-94 to General Mitchell Field in Milwaukee.\nFirst on page 90, the fourth and third lines from the bottom, state \"at least 90 percent from the uncontrolled 1971 levels\". The word uncontrolled should be stricken since controls were present in 1971 models.\nSecond, your computations show the contribution to the atmosphere of the various alternatives. However, they do not provide an estimate of the effect on an individual, i.e., the local effects of the different alternatives. Since people living next to the proposed route will be interested in the effect on them if the route is built and people adjacent to the streets that will be used if the route is not built will or should be interested in the effect on them. I think such estimations would be worth while even though I recognize the uncertainties in the estimations.\nThird, a recent Supreme Court decision suggests that any increase in pollutants (decrease in air quality) may be questionable even though air quality standards are not violated. Personally, I do not think this is a realistic position but you may want to consider this question. In this connection"
+      },
+      {
+        "item_id": "agency_preparers[0]",
+        "bucket": "agency_preparers",
+        "entity": "Donald D. Spenner",
+        "claimed_role": "agency_preparer",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Donald D. Spenner\nReal Estate Agent",
+        "source_pages": [
+          "253"
+        ],
+        "quote_verified": true,
+        "cited_passage": "WISCONSIN DEPARTMENT OF TRANSPORTATION DIVISION OF HIGHWAYS\nMEMO\nTO\nFILE\nDate:\nMarch 19, 1975\nFrom:\nD. Spenner\nSUBJECT: \nProject I.D. 1030-1-26 Project I 94-5(49)317\nAirport Spur\n(I-94 - S. 13th St.) Milwaukee County\nand\nProject I.D. 2015-1-21\nProject U 078-1(1)\nAirport Spur\n(S. 13th St.-S. Howell Ave.)\nMilwaukee County\nRe: Relocation Plan\nThe attached surveys indicate that there still should be sufficient housing available to adequately relocate those families and individuals affected by the subject projects.\nThese surveys would indicate that there will be no change in the relocation plan as approved.\nDonald D. Spenner\nReal Estate Agent\nDDS:sc\nAttachments"
+      },
+      {
+        "item_id": "agency_preparers[1]",
+        "bucket": "agency_preparers",
+        "entity": "Donald D. Spenner",
+        "claimed_role": "agency_preparer",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Donald D. Spenner District Relocation Agent March 24, 1972",
+        "source_pages": [
+          "256"
+        ],
+        "quote_verified": true,
+        "cited_passage": "REVISED\nRELOCATION PROGRAM PLAN\nAIRPORT SPUR\nProject ID 2015-1-21\nProject No. U 078-1(1)\n(I-94 Interchange - South Howell Avenue)\nand\nProject ID 1030-1-26\nProject No. I 94-5(49)317\n(N-S Freeway - Airport Spur Interchange)\nPrepared by:\nDonald D. Spenner District Relocation Agent March 24, 1972"
+      }
+    ]
+  }
+}

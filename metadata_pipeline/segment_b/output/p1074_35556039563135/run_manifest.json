@@ -1,0 +1,3316 @@
+{
+  "alternatives": {
+    "extracted_value": [
+      {
+        "name": "Other Modes",
+        "description": "Consideration of transportation modes other than highway improvement as a means of addressing the corridor's transportation needs.",
+        "evidence": [
+          {
+            "quote": "Other Modes",
+            "source_pages": [
+              "27"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Not to Improve This Highway Facility",
+        "description": "The no-build alternative, leaving Lincoln Highway in its existing condition without reconstruction or widening.",
+        "evidence": [
+          {
+            "quote": "Not to Improve This Highway Facility",
+            "source_pages": [
+              "15"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "To Improve This Highway Facility \u2013 Alignment A",
+        "description": "Reconstruction of Lincoln Highway along the existing centerline, requiring comparable but narrower takings on both sides of the roadway; this was the alignment presented at the public hearing and selected as the recommended alternative.",
+        "evidence": [
+          {
+            "quote": "To Improve This Highway Facility",
+            "source_pages": [
+              "15"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Alignment B (Dropped)",
+        "description": "An alignment that shifted the new centerline away from the built-up side of the existing roadway toward undeveloped areas, but was dropped as infeasible due to subsequent development along the route.",
+        "evidence": [
+          {
+            "quote": "Alignment B was laid out in an attempt to minimize the disruption to existing land use by shifting the centerline for the improvement away from the built-up side of the existing roadway in those areas where one side of the right-of-way was open and undeveloped.",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "A.\nOther Modes\nIV-2\n\u0432.\nNot to Improve This Highway Facility\nIV-5\nc.\nTo Improve This Highway Facility\nIV-6",
+    "source_pages": [
+      15,
+      18,
+      27
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 27,
+      "normalized_match_span": [
+        27,
+        284,
+        386
+      ],
+      "pages_searched": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "2",
+        "5",
+        "6"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 4,
+      "n_located": 4,
+      "n_exact_page": 4,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All four alternatives are confirmed in the cited pages. Page 27 (table of contents) lists 'Other Modes', 'Not to Improve This Highway Facility', and 'To Improve This Highway Facility' as subsections of the Alternatives chapter. Page 15 contains the textual headers for the no-build and build alternatives. Page 18 contains the verbatim quote about Alignment B being 'laid out in an attempt to minimiz",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        15,
+        18,
+        27
+      ],
+      "pages_included": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 23540
+    }
+  },
+  "eis_type": {
+    "extracted_value": "ROD",
+    "evidence_quote": null,
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "no",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "no"
+    },
+    "composite": 0.65,
+    "applied_tau": 0.5,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T12_eis_type_confused_with_rod",
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The cited pages contain no cover-page or section heading designating this document as a 'Record of Decision.' The pages show FHWA internal memoranda and a 'Final ND./Section 4(f) Statement' \u2014 not an ROD. The correct type appears to be 'Final' based on the heading 'Final ND./Section 4(f) Statement' on pages 3 and 5. No ROD heading or designation appears anywhere in the evidence.; evidence_quote_null_consistent_with_RE_EXTRACT; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 6773
+    }
+  },
+  "key_people": {
+    "extracted_value": {
+      "agency_preparers": [],
+      "cooperating_agencies": [],
+      "consulted_entities": [
+        {
+          "name": "City of Chicago Heights Park District",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "City of Chicago Heights Park District",
+              "source_pages": [
+                "78"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Department of Interior",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "early coordination correspondence received from the U.S. Department of Interior concerning the Park District",
+              "source_pages": [
+                "78"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Superintendent of Schools (Chicago Heights, District No. 170, Cook County)",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Superintendent of Schools (Chicago Heights, District No. 170, Cook County)",
+              "source_pages": [
+                "78"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "School District",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "the Park District would contact the School District",
+              "source_pages": [
+                "78"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of Chicago Heights",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme",
+              "source_pages": [
+                "78"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "FHWA",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "prior to submission to FHWA for signature of adoption",
+              "source_pages": [
+                "78"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "public_commenters": [
+        {
+          "name": "Forest Preserve District of Cook County",
+          "bucket": "public_commenters",
+          "kind": "organization",
+          "affiliation": null,
+          "stance": "conditional",
+          "capacity": {
+            "capacity": "non_private",
+            "basis": "entity_name_is_an_organization",
+            "non_private_cues": [
+              "org:district"
+            ],
+            "private_cues": [],
+            "name_located_in_passage": true,
+            "requires_human_review": false
+          },
+          "human_review": false,
+          "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+          "heading_pages": "158-161",
+          "evidence": [
+            {
+              "quote": "It is our opinion that the temporary use will not have any significant effect on the recreational opportunities of the community.",
+              "source_pages": [
+                "158"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "United States Department of Housing and Urban Development",
+          "bucket": "public_commenters",
+          "kind": "official",
+          "affiliation": null,
+          "stance": "support",
+          "capacity": {
+            "capacity": "non_private",
+            "basis": "entity_name_is_an_organization",
+            "non_private_cues": [
+              "org:department of"
+            ],
+            "private_cues": [],
+            "name_located_in_passage": true,
+            "requires_human_review": false
+          },
+          "human_review": false,
+          "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+          "heading_pages": "158-161",
+          "evidence": [
+            {
+              "quote": "We are aware of no significantly harmful effect that the temporary use of this 4(f) land west of Thorn Creek Bridge would have on this area.",
+              "source_pages": [
+                "159"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "United States Department of the Interior (BOR)",
+          "bucket": "public_commenters",
+          "kind": "official",
+          "affiliation": "Bureau of Outdoor Recreation",
+          "stance": "neutral",
+          "capacity": {
+            "capacity": "non_private",
+            "basis": "entity_name_is_an_organization",
+            "non_private_cues": [
+              "org:department of"
+            ],
+            "private_cues": [],
+            "name_located_in_passage": true,
+            "requires_human_review": false
+          },
+          "human_review": false,
+          "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+          "heading_pages": "158-161",
+          "evidence": [
+            {
+              "quote": "our opinion is provided on the basis of technical assistance and does not necessarily represent the position of the Department of the Interior.",
+              "source_pages": [
+                "160"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "comment_response_present": true
+    },
+    "evidence_quote": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+    "source_pages": [
+      78,
+      158,
+      159,
+      160
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "no",
+      "Q10": "no",
+      "Q11": "n/a"
+    },
+    "composite": 0.65,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T05_commenter_mislabeled_as_cooperator",
+    "bucket": "key_people",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 158,
+      "normalized_match_span": [
+        158,
+        0,
+        81
+      ],
+      "pages_searched": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 9,
+      "n_exact_page": 9,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Q9 fails: the three public_commenters entries (Forest Preserve District of Cook County, United States Department of Housing and Urban Development, United States Department of the Interior (BOR)) are drawn from the 'EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE' section (pages 158\u2013160), which is an early coordination correspondence chapter, not a public hearing c",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": null,
+      "replaced": false,
+      "error": null,
+      "note": "key_people comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        78,
+        158,
+        159,
+        160
+      ],
+      "pages_included": [
+        76,
+        77,
+        78,
+        79,
+        80,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 14347
+    }
+  },
+  "lead_agency": {
+    "extracted_value": [
+      "Federal Highway Administration"
+    ],
+    "evidence_quote": "DEPARTMENT OF TRANSPORTATION\nFEDERAL HIGHWAY ADMINISTRATION",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        34,
+        93
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The Federal Highway Administration is clearly identified as the lead agency on pages 1 and 3 of the cited pages, appearing as the issuing department on official memoranda. No other agency is designated as a joint lead; other entities (Department of the Interior, Forest Preserve District of Cook County) appear only in coordination/cooperation roles.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 6773
+    }
+  },
+  "location": {
+    "extracted_value": {
+      "places": [
+        {
+          "name": "Lincoln Highway (U.S. Route 30) from Cicero Avenue to Chicago Road",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Cook County",
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "The propose improvement extends along F.A.P. Route 23 (U.S. Route 30) Limboln Highway from approximately two hundred (200) feet east of the Cicero Avenue centerline (western terminus) to approximately four hundred (400) feet west of the Chicago Road centerline (eastern terminus).",
+              "source_pages": [
+                "12"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Woodrow Wilson Woods",
+          "admin_hierarchy": {
+            "poi": "Woodrow Wilson Woods of the Thorn Creek Division of the Cook County Forest Preserve District",
+            "neighborhood": null,
+            "city": null,
+            "county": "Cook County",
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "The proposed use of Section 4(f) lands involves only a temporary easement to reconstruct a headwall for a culvert that carries Thorn Creek under US-30, and a temporary easement to reconstruct the entrance to a parking area for the Section 4(f) lands.",
+              "source_pages": [
+                "6"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Village of Park Forest",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Park Forest",
+            "county": null,
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Village of Matteson",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Matteson",
+            "county": null,
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Village of Olympia Fields",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Olympia Fields",
+            "county": null,
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of Chicago Heights",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Chicago Heights",
+            "county": null,
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+              "source_pages": [
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Roosevelt School",
+          "admin_hierarchy": {
+            "poi": "Roosevelt School",
+            "neighborhood": null,
+            "city": "Chicago Heights",
+            "county": null,
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "Frontage land from Roosevelt School in the City of Chicago Heights will be required for right-of-way purposes to accomplish the highway widening and reconstruction.",
+              "source_pages": [
+                "14"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Illinois Central Gulf Railroad Commuter Station",
+          "admin_hierarchy": {
+            "poi": "Illinois Central Gulf Railroad Commuter Station",
+            "neighborhood": null,
+            "city": "Olympia Fields",
+            "county": null,
+            "state": "Illinois",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "An additional Federal action in the area of this proposed improvement is concerned with the Illinois Central Gulf Railroad Commuter Station, located in the northeast quadrant of the intersection between Lincoln Highway and Olympian Way in the Village of Olympia Fields, Illinois.",
+              "source_pages": [
+                "13"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "is_multi_site": true,
+      "geocoded": [
+        {
+          "lat": 41.52636,
+          "lon": -88.084021,
+          "bbox": [
+            -88.362197,
+            41.430404,
+            -87.990361,
+            41.594792
+          ],
+          "source": "nominatim",
+          "confidence": 0.742,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Joliet",
+            "county": "Will County",
+            "state": "Illinois",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Joliet, Illinois",
+          "matched_name": "Joliet, Will County, Illinois, United States",
+          "bbox_synthetic": false,
+          "importance": 0.583,
+          "confident": true,
+          "stack": "reduced",
+          "point_role": "endpoint_a",
+          "container_checked": true,
+          "container": "Illinois",
+          "container_ok": true,
+          "corridor": true,
+          "site_name": "Joliet, Illinois"
+        },
+        {
+          "lat": 39.78373,
+          "lon": -100.445882,
+          "bbox": [
+            -180.0,
+            -14.760836,
+            180.0,
+            71.588953
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "U.S.",
+          "matched_name": "United States",
+          "bbox_synthetic": false,
+          "importance": 1.0,
+          "confident": true,
+          "stack": "reduced",
+          "point_role": "midpoint",
+          "container_checked": true,
+          "container": "Illinois",
+          "container_ok": false,
+          "corridor": true,
+          "site_name": "U.S."
+        },
+        {
+          "lat": 41.467255,
+          "lon": -87.060449,
+          "bbox": [
+            -87.109371,
+            41.437786,
+            -86.997449,
+            41.512036
+          ],
+          "source": "nominatim",
+          "confidence": 0.718,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Valparaiso",
+            "county": "Porter County",
+            "state": "Indiana",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Valparaiso, Indiana",
+          "matched_name": "Valparaiso, Porter County, Indiana, United States",
+          "bbox_synthetic": false,
+          "importance": 0.537,
+          "confident": true,
+          "stack": "reduced",
+          "point_role": "endpoint_b",
+          "container_checked": true,
+          "container": "Illinois",
+          "container_ok": true,
+          "corridor": true,
+          "site_name": "Valparaiso, Indiana"
+        }
+      ],
+      "scope": "corridor",
+      "textual_location": "Lincoln Highway (U.S. Route 30) from Cicero Avenue to Chicago Road; Woodrow Wilson Woods; Roosevelt School",
+      "corridor": true
+    },
+    "evidence_quote": "The propose improvement extends along F.A.P. Route 23 (U.S. Route 30) Limboln Highway from approximately two hundred (200) feet east of the Cicero Avenue centerline (western terminus) to approximately four hundred (400) feet west of the Chicago Road centerline (eastern terminus).",
+    "source_pages": [
+      6,
+      12,
+      13,
+      14,
+      17
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "no",
+      "Q10": "yes",
+      "Q11": "no"
+    },
+    "composite": 0.65,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "reduced_geocoder_stack",
+    "failure_tag": "T07_geocode_wrong_specificity",
+    "bucket": "location",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "reduced_geocoder_stack",
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 12,
+      "normalized_match_span": [
+        12,
+        888,
+        1153
+      ],
+      "pages_searched": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "23",
+        "30",
+        "200",
+        "400"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 8,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The geocoded entries are critically wrong. The document describes a specific 4.6-mile highway corridor in Cook County, Illinois (Lincoln Highway/U.S. Route 30 from Cicero Avenue to Chicago Road). However, the geocoded list contains: (1) Joliet, Will County, Illinois \u2014 Joliet is in Will County, not Cook County, and is nowhere near the project corridor; (2) 'U.S.' resolved to the entire United State",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": null,
+      "replaced": false,
+      "error": null,
+      "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        6,
+        12,
+        13,
+        14,
+        17
+      ],
+      "pages_included": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 26467
+    }
+  },
+  "summary.affected_community": {
+    "extracted_value": "The project runs through the City of Chicago Heights (1970 population 40,900; median family income $11,153/year) and the Villages of Park Forest (population 30,638; median income $13,951/year), Matteson (median income $14,045/year), and Olympia Fields (median income $29,781/year), all in Cook County. Eight structures will be fully acquired: six commercial buildings (including five drive-in restaurants and one office) and two residential buildings (one single-family home and one 16-unit apartment building). Roosevelt Elementary School in Chicago Heights loses 4,385 square feet (0.10 acres) of frontage and playground space from a site already smaller than three acres \u2014 below the five-acre standard for an elementary school. Residents of Park Forest whose homes front Lincoln Highway will lose an eight-foot-tall screen planting buffer and face traffic noise above federal standards. The Cook County Forest Preserve District's Woodrow Wilson Woods, a 31-acre woodland immediately adjacent to the highway, is subject to a temporary 0.17-acre construction easement with no permanent land taken. Municipal drinking water for all four communities comes from local shallow wells in the Silurian Dolomite Aquifer.",
+    "evidence_quote": "In 1970 the median family income was $11,153 per year in Chicago Heights, $29,781 per year in Olympia Fields, $14,045 per year in Matteson, and $13,951 per year in Park Forest.",
+    "source_pages": [
+      1,
+      2,
+      13,
+      14,
+      57,
+      80,
+      105,
+      182,
+      215
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 57,
+      "normalized_match_span": [
+        57,
+        154,
+        322
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        55,
+        56,
+        57,
+        58,
+        59,
+        78,
+        79,
+        80,
+        81,
+        82,
+        103,
+        104,
+        105,
+        106,
+        107,
+        180,
+        181,
+        182,
+        183,
+        184,
+        213,
+        214,
+        215,
+        216,
+        217
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1970",
+        "11153",
+        "29781",
+        "14045",
+        "13951"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 10,
+      "n_located": 10,
+      "n_exact_page": 10,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verify against cited pages: populations (p.58), median incomes (p.57), 8 structures breakdown (pp.13-14, 80), Roosevelt School 4,385 sq ft / 0.10 acres / <3 acres / 5-acre standard (pp.14, 182, 215), Park Forest 8-foot screen planting (p.182), Woodrow Wilson Woods 31 acres / 0.17 acre temporary easement / no permanent taking (pp.1-2), Silurian Dolomite Aquifer municipal water for all fo",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        13,
+        14,
+        57,
+        80,
+        105,
+        182,
+        215
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        55,
+        56,
+        57,
+        58,
+        59,
+        78,
+        79,
+        80,
+        81,
+        82,
+        103,
+        104,
+        105,
+        106,
+        107,
+        180,
+        181,
+        182,
+        183,
+        184,
+        213,
+        214,
+        215,
+        216,
+        217
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 65416
+    }
+  },
+  "summary.alternatives_overview": {
+    "extracted_value": "The Environmental Impact Statement (EIS) evaluated four main options: doing nothing, building an east-west rail transit line, relocating the highway to a new corridor north or south of Lincoln Highway, and reconstructing in place along two centerline variants. Doing nothing was rejected because leaving the road unchanged would increase congestion, accidents, noise, and air pollution. Rail transit was ruled out because residential densities in Bloom and Rich Townships (2,046 and 1,237 persons per square mile) were too low to support it. Relocating north would have cut through residential Chicago Heights and required taking Forest Preserve land and relocating a commuter rail station; relocating south would have taken large portions of two Chicago Heights parks and damaged two Matteson cemeteries, and I-57 and a proposed east-west freeway already bracketed the corridor. Within the existing corridor, Alignment A kept the new centerline roughly on top of the existing one (with comparable takings on both sides), while Alignment B shifted the centerline toward the less-developed side; Alignment B was dropped because new subdivisions had filled in the open land it depended on. Alignment A was the only alternative presented at the public hearing and was selected as the recommended option. For the Roosevelt School land loss specifically, four schemes (A through D) vacated part of Sunnyside Avenue to offset the taking; Scheme A, which added a cul-de-sac and yielded a 275-square-foot net gain of playground space, was accepted by the School District and the City of Chicago Heights.",
+    "evidence_quote": "Bloom and Rich Townships have a gross residential density of 2,046.6 and 1,237.6 persons per square mile",
+    "source_pages": [
+      15,
+      18,
+      129,
+      137,
+      223,
+      231,
+      301
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.833333,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 129,
+      "normalized_match_span": [
+        129,
+        310,
+        414
+      ],
+      "pages_searched": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        127,
+        128,
+        129,
+        130,
+        131,
+        135,
+        136,
+        137,
+        138,
+        139,
+        221,
+        222,
+        223,
+        224,
+        225,
+        229,
+        230,
+        231,
+        232,
+        233,
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "2046.6",
+        "1237.6"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 10,
+      "n_exact_page": 10,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verified against cited pages. Alignment A/B dropped rationale on p.18/137; rail transit dismissed due to low density on p.128-129; north/south relocations with parks/cemeteries/Forest Preserve/commuter station on p.301; Roosevelt School Scheme A acceptance on p.223 (275 sq ft gain) and p.231-232 (School District and City acceptance). EIS is defined by context as Environmental Impact Sta",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        15,
+        18,
+        129,
+        137,
+        223,
+        231,
+        301
+      ],
+      "pages_included": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        127,
+        128,
+        129,
+        130,
+        131,
+        135,
+        136,
+        137,
+        138,
+        139,
+        221,
+        222,
+        223,
+        224,
+        225,
+        229,
+        230,
+        231,
+        232,
+        233,
+        299,
+        300,
+        301,
+        302,
+        303
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 59877
+    }
+  },
+  "summary.environmental_impact": {
+    "extracted_value": "Traffic noise is the dominant unavoidable impact: by the 1990 design year, 46 of 49 commercial/mixed-use sites and 26 of 28 residential sites exceed federal exterior noise standards (75 dBA and 70 dBA), and 10 of 28 residential buildings exceed the 55 dBA interior standard; no feasible noise barriers exist because driveway openings eliminate their benefit. Carbon monoxide concentrations remain below the federal standards of 35 ppm one-hour and 9 ppm eight-hour maxima through 1990. The project permanently takes approximately 16.2 acres of land and demolishes eight buildings, plus a temporary 0.17-acre easement in Woodrow Wilson Woods. Road salt poses only limited risk to the Silurian Dolomite Aquifer that supplies municipal water, and five new box culverts designed for a 50-year storm are intended to alleviate upstream flooding that occurred in 1957. There are no National Register historic sites along the route, and no archaeological reconnaissance is required because the route is entirely urban.",
+    "evidence_quote": "The Federal ambient air quality standards are 35 PPM for one-hour maximum concentration and 9 PPM for eight-hour maximum concentration",
+    "source_pages": [
+      11,
+      73,
+      79,
+      86,
+      106,
+      122,
+      141,
+      146,
+      180,
+      289
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "no",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "n/a"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "summary_numeric",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.923077,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 86,
+      "normalized_match_span": [
+        86,
+        909,
+        1043
+      ],
+      "pages_searched": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        71,
+        72,
+        73,
+        74,
+        75,
+        77,
+        78,
+        79,
+        80,
+        81,
+        84,
+        85,
+        86,
+        87,
+        88,
+        104,
+        105,
+        106,
+        107,
+        108,
+        120,
+        121,
+        122,
+        123,
+        124,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        178,
+        179,
+        180,
+        181,
+        182,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "35",
+        "9"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 12,
+      "n_exact_page": 12,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The value claims '46 of 49 commercial/mixed-use sites' exceed 75 dBA, but page 140 states the 49 buildings subject to Land Use Category 'C' are not commercial/mixed-use in the value's sense -- that may be arguable. More critically, the value claims 'no feasible noise barriers exist because driveway openings eliminate their benefit' as a blanket impact, but the document gives multiple reasons (aest; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        11,
+        73,
+        79,
+        86,
+        106,
+        122,
+        141,
+        146,
+        180,
+        289
+      ],
+      "pages_included": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        71,
+        72,
+        73,
+        74,
+        75,
+        77,
+        78,
+        79,
+        80,
+        81,
+        84,
+        85,
+        86,
+        87,
+        88,
+        104,
+        105,
+        106,
+        107,
+        108,
+        120,
+        121,
+        122,
+        123,
+        124,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        178,
+        179,
+        180,
+        181,
+        182,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 79668
+    }
+  },
+  "summary.overview": {
+    "extracted_value": "The Illinois Department of Transportation and Federal Highway Administration propose to widen and reconstruct approximately 4.6 miles of Lincoln Highway (U.S. Route 30) from Cicero Avenue to Chicago Road in Cook County, Illinois, at a total cost of about $13.2 million. The road would be rebuilt as a divided highway with three 12-foot lanes in each direction west of Western Avenue and two 12-foot lanes in each direction east of it, separated by a 14- to 16-foot median, with new curb and gutter, a replacement railroad bridge, pedestrian overpasses, and an upgraded storm-sewer system. The project runs through the City of Chicago Heights and the Villages of Park Forest, Matteson, and Olympia Fields, requiring demolition of eight structures (six commercial, two residential), a small frontage taking at Roosevelt Elementary School, and a temporary 0.17-acre construction easement in the Cook County Forest Preserve's Woodrow Wilson Woods. Agencies rejected the 'do-nothing' option, a new rail transit line, and relocation north or south of the existing road, choosing Alignment A (centered on the existing roadway) over Alignment B (shifted toward the less-developed side) because new subdivisions had eliminated Alignment B's advantage; the dominant unavoidable impact is design-year (1990) traffic noise exceeding federal standards at most of the 77 representative sites modeled, while air quality, groundwater, and historic resources are not significantly affected. Public response at the June 20, 1972 hearing in Matteson and in federal, state, and local agency reviews was broadly favorable, with local governments urging prompt approval and the Department of the Interior concurring that no feasible and prudent alternative exists to the temporary use of forest-preserve land.",
+    "evidence_quote": "It is the proposal of the Illinois Department of Transportation that Lincoln Highway (U.S. 30) be reconstructed from Cicero Avenue (Western terminus) to Chicago Road (Eastern terminus) in the Village of Park Forest, Matteson, Olympia Fields, and the City of Chicago Heights, all in Cook County, Illinois.",
+    "source_pages": [
+      7,
+      13,
+      18,
+      31,
+      43,
+      241,
+      289
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.785714,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 31,
+      "normalized_match_span": [
+        31,
+        157,
+        446
+      ],
+      "pages_searched": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        29,
+        30,
+        31,
+        32,
+        33,
+        41,
+        42,
+        43,
+        44,
+        45,
+        239,
+        240,
+        241,
+        242,
+        243,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "30"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple claims in the extracted value are unsupported or contradict the cited pages: (1) 'a 14- to 16-foot median' \u2014 the document describes three distinct cross-sections: a 16-foot median west of Western Ave, a 16-foot median from Western to Edgewood, and a 14-foot median from Edgewood to Aberdeen St; the value collapses these into a single '14- to 16-foot median' that misrepresents the structure; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        7,
+        13,
+        18,
+        31,
+        43,
+        241,
+        289
+      ],
+      "pages_included": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        29,
+        30,
+        31,
+        32,
+        33,
+        41,
+        42,
+        43,
+        44,
+        45,
+        239,
+        240,
+        241,
+        242,
+        243,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 50966
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The Federal Highway Administration and Illinois Department of Transportation propose to reconstruct approximately 4.6 miles of Lincoln Highway (U.S. Route 30) from Cicero Avenue to Chicago Road in Cook County, Illinois. The road would be widened from an undivided 4-lane highway to three 12-foot lanes in each direction between Cicero and Western Avenues, and to two 12-foot lanes in each direction between Western Avenue and Chicago Road, separated by a 14- to 16-foot median. The project also adds curb and gutter along the full length, a new storm sewer system, replacement of eight structures including the Illinois Central Gulf Railroad underpass, and two pedestrian overpasses. Total project cost is approximately $13,184,000, with $9,229,000 requested as a federal grant and construction originally scheduled to begin in 1977.",
+    "evidence_quote": "the proposed improvement is scheduled for construction in 1977",
+    "source_pages": [
+      13,
+      31,
+      43
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "no",
+      "Q9": "n/a"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.555556,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 43,
+      "normalized_match_span": [
+        43,
+        285,
+        347
+      ],
+      "pages_searched": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        29,
+        30,
+        31,
+        32,
+        33,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1977"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 5,
+      "n_exact_page": 5,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The cost figures '$13,184,000' total project cost and '$9,229,000 requested as a federal grant' do not appear on cited pages 13, 31, or 43. Additionally, the claim that the roadway is widened to 'two 12-foot lanes in each direction between Western Avenue and Chicago Road' conflates two segments: page 31 states two 12-foot lanes extend only from Western Avenue to Edgewood Avenue, with two 11-foot l; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        13,
+        31,
+        43
+      ],
+      "pages_included": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 49093
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "A public hearing was held on June 20, 1972 at the O.W. Huth Upper Grade Center in Matteson, Illinois, and eleven coordination meetings took place between September 1970 and December 1974. Public response at the hearing was favorable, with attendees raising concerns about residential screening, intersection signalization, highway access points, bike paths, and street lighting. The Mayor of Chicago Heights urged prompt approval, citing a deteriorating pavement surface and delays. The Village of Park Forest strongly supported the project and formally objected to the loss of its screen plantings, reaching an agreement with the state to fund replacement plantings through Motor Fuel Tax funds. The Northeastern Illinois Planning Commission found the project consistent with regional planning policies in May 1974, and the Interstate Planning Committee covering northeastern Illinois and northwestern Indiana voted unanimously to endorse the application. Federal reviewers \u2014 including the EPA, the Department of the Interior, the Department of Agriculture, HUD, and the Office of Economic Opportunity \u2014 requested additions to the final statement covering noise surveys, air-quality data, historic preservation consultation, and stream-impact analysis for Thorn Creek, all of which were addressed. The Department of the Interior concurred that there was no feasible and prudent alternative to the temporary use of Forest Preserve land. No adverse comments were received regarding impacts on low-income neighborhoods.",
+    "evidence_quote": "The public response to the proposed construction as exhibited at the Public Hearing was favorable.",
+    "source_pages": [
+      7,
+      43,
+      70,
+      150,
+      156,
+      163,
+      171,
+      176,
+      188,
+      241,
+      242
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.923077,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 163,
+      "normalized_match_span": [
+        163,
+        1196,
+        1293
+      ],
+      "pages_searched": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        41,
+        42,
+        43,
+        44,
+        45,
+        68,
+        69,
+        70,
+        71,
+        72,
+        148,
+        149,
+        150,
+        151,
+        152,
+        154,
+        155,
+        156,
+        157,
+        158,
+        161,
+        162,
+        163,
+        164,
+        165,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        186,
+        187,
+        188,
+        189,
+        190,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 12,
+      "n_exact_page": 12,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple unsupported claims. (1) The Mayor of Chicago Heights letter (p. 241) urges prompt approval and cites 'The present surface of Highway 30 is deteriorating rapidly' \u2014 the value's phrasing 'deteriorating pavement surface and delays' is close but acceptable. However, (2) the value states the Village of Park Forest 'formally objected to the loss of its screen plantings' \u2014 the cited support lett; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        7,
+        43,
+        70,
+        150,
+        156,
+        163,
+        171,
+        176,
+        188,
+        241,
+        242
+      ],
+      "pages_included": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        41,
+        42,
+        43,
+        44,
+        45,
+        68,
+        69,
+        70,
+        71,
+        72,
+        148,
+        149,
+        150,
+        151,
+        152,
+        154,
+        155,
+        156,
+        157,
+        158,
+        161,
+        162,
+        163,
+        164,
+        165,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        186,
+        187,
+        188,
+        189,
+        190,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 75567
+    }
+  },
+  "summary_of_interest": {
+    "extracted_value": [
+      {
+        "claim": "Noise abatement was declared infeasible for the entire corridor because the many driveway openings along Lincoln Highway would negate any barrier \u2014 leaving 46 of 49 commercial sites and 26 of 28 residential sites predicted to exceed federal exterior noise standards by 1990, with 10 of 28 residences also exceeding the interior 55 dBA standard even with storm windows and air conditioning.",
+        "salience_criterion": "large_magnitude",
+        "page": 138,
+        "evidence_quote": "There are no feasible, economic, nor prudent structural or vegetative land form noise abatement measures which could be incorporated into this proposed highway improvement project to meet the exterior design year noise standards for the developed lands along Lincoln Highway.",
+        "why_notable": "The document concedes near-universal violation of federal noise standards along an urbanized corridor and offers no mitigation, an unusually blanket acknowledgment that widening will worsen residential noise without remedy.",
+        "evidence": [
+          {
+            "quote": "There are no feasible, economic, nor prudent structural or vegetative land form noise abatement measures which could be incorporated into this proposed highway improvement project to meet the exterior design year noise standards for the developed lands along Lincoln Highway.",
+            "source_pages": [
+              "138"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The widening takes 4,385 square feet from a Roosevelt Elementary School site that is already below three acres \u2014 a site the Northeastern Illinois Planning Commission says would need to grow to 7.7 acres to meet the desirable minimum given current enrollment, meaning the highway is shrinking a school that was already substandard.",
+        "salience_criterion": "unusual_impact",
+        "page": null,
+        "evidence_quote": "the existing site is clearly below the minimum standard and would have to have 7.7 acres to achieve the desirable minimum given the current enrollment",
+        "why_notable": "A regional planning commission is on record that the project reduces an already-undersized elementary school site, an atypical equity-and-children's-welfare finding for a road-widening EIS.",
+        "evidence": [
+          {
+            "quote": "the existing site is clearly below the minimum standard and would have to have 7.7 acres to achieve the desirable minimum given the current enrollment",
+            "source_pages": [],
+            "quote_verified": false,
+            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
+          }
+        ]
+      },
+      {
+        "claim": "A rail transit alternative was considered and dismissed on the grounds that southern Cook County's suburban densities \u2014 2,046 and 1,237 persons per square mile in Bloom and Rich Townships \u2014 are too low to ever support east-west rail mass transit.",
+        "salience_criterion": "novel_alternative",
+        "page": null,
+        "evidence_quote": "It is extremely doubtful that the population and terminal employment densities will ever increase in these suburban fringe areas to a point justifying new right-of-way for construction of an east-west rail mass transit system.",
+        "why_notable": "A modal-shift (rail) alternative is uncommon in a 1970s highway-widening EIS, and the agency's categorical rejection of ever reaching transit-supportive density is a notable policy claim embedded in the record.",
+        "evidence": [
+          {
+            "quote": "It is extremely doubtful that the population and terminal employment densities will ever increase in these suburban fringe areas to a point justifying new right-of-way for construction of an east-west rail mass transit system.",
+            "source_pages": [],
+            "quote_verified": false,
+            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
+          }
+        ]
+      },
+      {
+        "claim": "Federal reviewers forced substantive additions to the final statement: EPA demanded noise and air-quality surveys, Interior required historic preservation consultation, and Agriculture required a Thorn Creek stream-impact analysis \u2014 all absent from the draft and added only after federal objections.",
+        "salience_criterion": "contested",
+        "page": 188,
+        "evidence_quote": "The statement contains no mention of any consideration given to historical values that might be affected by the proposal nor is there any indication of consultation with the State Liaison Officer for Historic Preservation.",
+        "why_notable": "The draft EIS omitted historic preservation consultation entirely until federal reviewers flagged it, showing the analysis expanded materially only under inter-agency pressure.",
+        "evidence": [
+          {
+            "quote": "The statement contains no mention of any consideration given to historical values that might be affected by the proposal nor is there any indication of consultation with the State Liaison Officer for Historic Preservation.",
+            "source_pages": [
+              "188"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The Village of Park Forest's formal objection to losing its eight-foot screen plantings produced an unusual remedy \u2014 the village passed a 1972 resolution using Motor Fuel Tax funds to relocate the plantings itself, rather than leaving mitigation to the state highway agency.",
+        "salience_criterion": "community_pushback",
+        "page": 150,
+        "evidence_quote": "On November 13, 1972, the Village of Park Forest passed the resolution for the use of Motor Fuel Tax Funds for the purpose of moving the screen plantings.",
+        "why_notable": "A municipality redirected its own state gas-tax allocation to mitigate a state highway project's visual impact \u2014 a concrete, locally-funded outcome of community pushback that shifted cost away from the highway sponsor.",
+        "evidence": [
+          {
+            "quote": "On November 13, 1972, the Village of Park Forest passed the resolution for the use of Motor Fuel Tax Funds for the purpose of moving the screen plantings.",
+            "source_pages": [
+              "150"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "Road salt applied for winter snow removal was reduced mid-project from 300\u2013400 to 250\u2013350 pounds per lane mile per pass out of concern for drinking-water contamination of the Silurian Dolomite Aquifer that supplies all four affected communities.",
+        "salience_criterion": "unusual_impact",
+        "page": 145,
+        "evidence_quote": "Application rates have been reduced to a range of 250-350 pounds per lane mile per pass in 1974 (as opposed to 300-400 pounds per lane mile per pass in 1973) on the primary system of roadways",
+        "why_notable": "The EIS documents an actual statewide operational change to salting rates tied to aquifer protection for the specific communities affected \u2014 an atypical groundwater-protection response linked directly to a highway project.",
+        "evidence": [
+          {
+            "quote": "Application rates have been reduced to a range of 250-350 pounds per lane mile per pass in 1974 (as opposed to 300-400 pounds per lane mile per pass in 1973) on the primary system of roadways",
+            "source_pages": [
+              "145"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "There are no feasible, economic, nor prudent structural or vegetative land form noise abatement measures which could be incorporated into this proposed highway improvement project to meet the exterior design year noise standards for the developed lands along Lincoln Highway.",
+    "source_pages": [
+      138,
+      145,
+      150,
+      188
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "n/a",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7a": "no",
+      "Q7b": "no",
+      "Q7c": "n/a",
+      "Q7d": "yes"
+    },
+    "composite": 0.4,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "summary_of_interest",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "critic_verdict",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.666667,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 138,
+      "normalized_match_span": [
+        138,
+        466,
+        738
+      ],
+      "pages_searched": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 4,
+      "n_exact_page": 4,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 0
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple entries contain unsupported or fabricated content. Entry 2 (Roosevelt School): the quote 'the existing site is clearly below the minimum standard and would have to have 7.7 acres to achieve the desirable minimum given the current enrollment' and the Northeastern Illinois Planning Commission attribution do not appear on the cited pages (p. 150 only mentions the 4,385 sq ft figure, with no ; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        138,
+        145,
+        150,
+        188
+      ],
+      "pages_included": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 36008
+    }
+  },
+  "themes": {
+    "extracted_value": {
+      "themes": [
+        "Transportation Infrastructure",
+        "Urban Development"
+      ],
+      "subthemes": [
+        "Mobility Networks and Connectivity",
+        "Infrastructure Impacts on Landscapes",
+        "Urban Expansion and Land Use Change",
+        "Housing, Planning, and Built Environment"
+      ]
+    },
+    "evidence_quote": "It is the proposal of the Illinois Department of Transportation that Lincoln Highway (U.S. 30) be reconstructed from Cicero Avenue (Western terminus) to Chicago Road (Eastern terminus) in the Village of Park Forest, Matteson, Olympia Fields, and the City of Chicago Heights",
+    "source_pages": [
+      31
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": null,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 31,
+      "normalized_match_span": [
+        31,
+        157,
+        418
+      ],
+      "pages_searched": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "30"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Page 31 describes a highway reconstruction project (Lincoln Highway U.S. 30) spanning multiple municipalities in Cook County, Illinois \u2014 directly supporting 'Transportation Infrastructure' with subthemes 'Mobility Networks and Connectivity' and 'Infrastructure Impacts on Landscapes'. The document also references land developers, drainage systems integrated with village infrastructure, and urban co",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        31
+      ],
+      "pages_included": [
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 7108
+    }
+  },
+  "title": {
+    "extracted_value": "Lincoln Hwy upgrade from Cicero Ave. to Chicago Road, Cook County : environmental impact statement.",
+    "evidence_quote": "Reconstruction of U.S. Route 30 (Lincoln Highway) Between Cicero Avenue and Chicago Road",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        161,
+        246
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "30"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The extracted title describes the same project as the cited pages (Lincoln Highway / U.S. Route 30 reconstruction from Cicero Avenue to Chicago Road, Cook County). The pages are FHWA internal memoranda rather than a cover page, but they consistently name the project in terms that substantiate the title. No cover page is present among the cited pages to trigger Q8.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 6773
+    }
+  },
+  "year": {
+    "extracted_value": 1976,
+    "evidence_quote": "DATE: DEC 3 1976",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 0.5,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        94,
+        109
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "3",
+        "1976"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The date 'DEC 3 1976' appears on page 1 in the transmittal memorandum header. Page 4 also contains 'DOT 7 1976' (likely OCT 7 1976 with OCR damage), consistent with 1976. No higher-priority date conflicts with 1976. The source_type 'transmittal' is appropriate for a memorandum date. No OCR misread ambiguity exists for '1976'.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 6773
+    }
+  },
+  "_meta": {
+    "doc_id": "p1074_35556039563135",
+    "artifact_stage": "v1",
+    "generated_at": "2026-11-18T17:41:20+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
+    "plan_ref": "MCAL_PLAN 3.12",
+    "schema_keys": [
+      "extracted_value",
+      "evidence_quote",
+      "source_pages",
+      "verdict",
+      "rubric_answers",
+      "composite",
+      "applied_tau",
+      "gated_to_human",
+      "gate_reason",
+      "failure_tag",
+      "bucket",
+      "artifact_stage",
+      "judge_model"
+    ],
+    "n_fields": 15,
+    "reserved_keys": [
+      "_meta",
+      "_rollup",
+      "_null_tag_monitor"
+    ],
+    "reviewer_note": "Every field is present, gated or not, with its raw extraction (MCAL_PLAN 7 Q8). Grade `extracted_value` against `evidence_quote` and `source_pages`; `gate_reason` says why the field was routed to a human. `extracted_value: []` on summary_of_interest is a legitimate 'this document is routine'; `null` plus a gate_reason is a generation failure."
+  },
+  "_rollup": {
+    "doc_id": "p1074_35556039563135",
+    "artifact_stage": "v1",
+    "geocoder_stack": "reduced",
+    "n_fields": 15,
+    "n_gated": 12,
+    "n_passed": 3,
+    "gate_rate": 0.8,
+    "gate_reasons": {
+      "none": 3,
+      "critic_verdict": 6,
+      "bucket_saturated": 2,
+      "bucket_degenerate_severe": 3,
+      "reduced_geocoder_stack": 1
+    },
+    "verdicts": {
+      "PASS": 3,
+      "HUMAN_REVIEW": 12
+    },
+    "per_bucket": {
+      "M1": {
+        "n_fields": 4,
+        "n_gated": 1,
+        "n_passed": 3,
+        "gate_reasons": {
+          "critic_verdict": 1
+        },
+        "tau_deployed": 0.5,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": false,
+        "N_wrong_docs": 3
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_gated": 5,
+        "n_passed": 0,
+        "gate_reasons": {
+          "critic_verdict": 3,
+          "bucket_saturated": 2
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 5
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "critic_verdict": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 3
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 0
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_gated": 2,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 2
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 1
+      },
+      "location": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "reduced_geocoder_stack": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "critic_verdict": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      }
+    },
+    "null_tag": {
+      "M1": {
+        "n_fields": 4,
+        "n_human_review": 1,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_human_review": 3,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 2
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_human_review": 1,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 2
+      },
+      "location": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_human_review": 1,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      }
+    },
+    "summary_coverage": {
+      "n_chunks": 8,
+      "n_chunks_summarized": 8,
+      "n_chunks_available": 8,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 98,
+      "n_located": 85,
+      "n_exact_page": 85,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
+    },
+    "summary_of_interest": {
+      "present": true,
+      "generation_failure": false,
+      "non_empty": true,
+      "n_entries": 6,
+      "salience_criterion_counts": {
+        "contested": 1,
+        "unusual_impact": 2,
+        "large_magnitude": 1,
+        "novel_alternative": 1,
+        "community_pushback": 1,
+        "precedent": 0,
+        "cross_jurisdictional": 0
+      },
+      "off_vocabulary_criteria": [],
+      "n_t17_manufactured_salience": 0,
+      "n_t18_duplicates_summary": 0,
+      "overlap_with_standard_summary": {
+        "jaccard": 0.2201,
+        "n_soi_tokens": 239,
+        "n_summary_tokens": 454,
+        "per_entry_jaccard": [
+          0.0672,
+          0.0441,
+          0.0484,
+          0.0427,
+          0.0375,
+          0.0576
+        ],
+        "max_entry_jaccard": 0.0672,
+        "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
+      },
+      "nonempty_rate_ceiling": 0.6,
+      "soi_useful": null
+    },
+    "critic": {
+      "n_fields": 15,
+      "verdicts": {
+        "PASS": 7,
+        "RE_EXTRACT": 8
+      },
+      "overrides": {},
+      "n_quote_checked": 14,
+      "n_quote_verified": 14,
+      "evidence_quote_verifiable_rate": 1.0,
+      "n_off_vocabulary_tags": 0,
+      "n_null_tag_human_review": 0,
+      "n_schema_violations": 0,
+      "n_evidence_truncated": 0
+    },
+    "re_extract": {
+      "eis_type": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.project_description": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.environmental_impact": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.public_response": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary_of_interest": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "location": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": null,
+        "replaced": false,
+        "error": null,
+        "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+      },
+      "key_people": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": null,
+        "replaced": false,
+        "error": null,
+        "note": "key_people comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+      }
+    }
+  },
+  "_null_tag_monitor": {
+    "threshold": 0.15,
+    "taxonomy_refresh_recommended": true,
+    "buckets_needing_refresh": [
+      "M1",
+      "key_people",
+      "summary_narrative",
+      "summary_numeric"
+    ],
+    "n_docs_rolling": 21,
+    "per_bucket": {
+      "M1": {
+        "n_fields": 84,
+        "n_human_review": 7,
+        "n_null_tag": 3,
+        "n_off_vocabulary": 3,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0,
+        "null_tag_rate": 0.4286,
+        "exceeds_threshold": true
+      },
+      "summary_narrative": {
+        "n_fields": 105,
+        "n_human_review": 73,
+        "n_null_tag": 25,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 28,
+        "null_tag_rate": 0.3425,
+        "exceeds_threshold": true
+      },
+      "summary_numeric": {
+        "n_fields": 21,
+        "n_human_review": 16,
+        "n_null_tag": 5,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 5,
+        "null_tag_rate": 0.3125,
+        "exceeds_threshold": true
+      },
+      "summary_of_interest": {
+        "n_fields": 21,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 20,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "alternatives+themes": {
+        "n_fields": 42,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 1,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 42,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "location": {
+        "n_fields": 21,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 21,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "key_people": {
+        "n_fields": 21,
+        "n_human_review": 15,
+        "n_null_tag": 7,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 5,
+        "null_tag_rate": 0.4667,
+        "exceeds_threshold": true
+      }
+    },
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
+    "halt_condition": false
+  }
+}

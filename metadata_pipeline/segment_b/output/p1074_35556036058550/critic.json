@@ -1,0 +1,1599 @@
+{
+  "title": {
+    "evidence_quote": "FINAL ENVIRONMENTAL STATEMENT ON OPERATION BREAKTHROUGH",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": null,
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 2,
+      "normalized_match_span": [
+        2,
+        0,
+        55
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "title",
+    "bucket": "M1",
+    "overrides": [],
+    "notes": [],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 11714
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 156,
+      "cache_creation_input_tokens": 3672,
+      "cache_read_input_tokens": 2688,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.922
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "year": {
+    "evidence_quote": "Draft: April 9, 1971",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": "The only explicit year found in pages 1\u20133 is '1971' from the Draft date on page 1 ('Draft: April 9, 1971'). The Final date field is blank, so no higher-priority date overrides this. The source_type would reflect body/cover content; the date appears in the summary section on page 1. No OCR misread risk \u2014 '1971' is unambiguous in context. Year is within 1969\u20132026 and consistent with internal dating.",
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        2340,
+        2358
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "9",
+        "1971"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "year",
+    "bucket": "M1",
+    "overrides": [],
+    "notes": [
+      "The only explicit year found in pages 1\u20133 is '1971' from the Draft date on page 1 ('Draft: April 9, 1971'). The Final date field is blank, so no higher-priority date overrides this. The source_type would reflect body/cover content; the date appears in the summary section on page 1. No OCR misread risk \u2014 '1971' is unambiguous in context. Year is within 1969\u20132026 and consistent with internal dating."
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 11714
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 284,
+      "cache_creation_input_tokens": 3665,
+      "cache_read_input_tokens": 2975,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.858
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "eis_type": {
+    "evidence_quote": "FINAL ENVIRONMENTAL STATEMENT ON OPERATION BREAKTHROUGH",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": null,
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 2,
+      "normalized_match_span": [
+        2,
+        0,
+        55
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "eis_type",
+    "bucket": "M1",
+    "overrides": [],
+    "notes": [],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 11714
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 178,
+      "cache_creation_input_tokens": 3669,
+      "cache_read_input_tokens": 2832,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.911
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "lead_agency": {
+    "evidence_quote": "Department of Housing and Urban Development Washington, D. C. 20410",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": null,
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        100,
+        164
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "20410"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "lead_agency",
+    "bucket": "M1",
+    "overrides": [],
+    "notes": [],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 11714
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 162,
+      "cache_creation_input_tokens": 3678,
+      "cache_read_input_tokens": 2759,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.919
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.overview": {
+    "evidence_quote": "innovative housing systems are being demonstrated using advanced land planning techniques on nine prototype sites in eight areas of the nation",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T03_outside_text_fabrication",
+    "note": "The extracted value contains several unsupported claims: (1) '22 housing systems' \u2014 Page 5 says 'twenty-two housing systems' were selected, but the value phrases this as the program's purpose being 'building and testing 22 housing systems on nine prototype sites,' conflating the number of systems with the program description in a way that is not a direct substring. More critically, (2) the descrip",
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1,
+      5,
+      17,
+      18,
+      19,
+      34,
+      41,
+      50,
+      52,
+      72
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 5,
+      "normalized_match_span": [
+        5,
+        430,
+        572
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        32,
+        33,
+        34,
+        35,
+        36,
+        39,
+        40,
+        41,
+        42,
+        43,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        70,
+        71,
+        72
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.overview",
+    "bucket": "summary_narrative",
+    "overrides": [],
+    "notes": [
+      "The extracted value contains several unsupported claims: (1) '22 housing systems' \u2014 Page 5 says 'twenty-two housing systems' were selected, but the value phrases this as the program's purpose being 'building and testing 22 housing systems on nine prototype sites,' conflating the number of systems with the program description in a way that is not a direct substring. More critically, (2) the descrip"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        5,
+        17,
+        18,
+        19,
+        34,
+        41,
+        50,
+        52,
+        72
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        32,
+        33,
+        34,
+        35,
+        36,
+        39,
+        40,
+        41,
+        42,
+        43,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        70,
+        71,
+        72
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 67302
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 587,
+      "cache_creation_input_tokens": 15792,
+      "cache_read_input_tokens": 3053,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.7065
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.project_description": {
+    "evidence_quote": "twenty-two housing systems, eleven sites and site planners (later reduced to nine sites and site planners)",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": null,
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      1,
+      5,
+      52,
+      72
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 6,
+      "normalized_match_span": [
+        6,
+        2256,
+        2359
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        50,
+        51,
+        52,
+        53,
+        54,
+        70,
+        71,
+        72
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.project_description",
+    "bucket": "summary_narrative",
+    "overrides": [],
+    "notes": [],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        5,
+        52,
+        72
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        50,
+        51,
+        52,
+        53,
+        54,
+        70,
+        71,
+        72
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 30491
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 207,
+      "cache_creation_input_tokens": 11792,
+      "cache_read_input_tokens": 4594,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8965
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.affected_community": {
+    "evidence_quote": "In Indianapolis, ten acres of the prototype site area was dedicated to the city, which is developing a park to serve the site and the neighborhood; prior to this, the nearest open space to the site was one and one-half miles away.",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": "All claims verified against cited pages: program targets all income levels with emphasis on groups with difficulty finding housing (p.5); mix of incomes/ethnicity (p.7); Jersey City 6.35-acre site at Newark Avenue and JFK Boulevard (p.27); Memphis Court Avenue Urban Renewal Area, former railroad switchyard (p.29); St. Louis two parcels 7.6+7.9=15.5 acres in Mill Creek Urban Renewal Area (p.30); Sa",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      5,
+      12,
+      27,
+      30,
+      72
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 12,
+      "normalized_match_span": [
+        12,
+        889,
+        1114
+      ],
+      "pages_searched": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        70,
+        71,
+        72
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.affected_community",
+    "bucket": "summary_narrative",
+    "overrides": [],
+    "notes": [
+      "All claims verified against cited pages: program targets all income levels with emphasis on groups with difficulty finding housing (p.5); mix of incomes/ethnicity (p.7); Jersey City 6.35-acre site at Newark Avenue and JFK Boulevard (p.27); Memphis Court Avenue Urban Renewal Area, former railroad switchyard (p.29); St. Louis two parcels 7.6+7.9=15.5 acres in Mill Creek Urban Renewal Area (p.30); Sa"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        5,
+        12,
+        27,
+        30,
+        72
+      ],
+      "pages_included": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        70,
+        71,
+        72
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 45076
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 521,
+      "cache_creation_input_tokens": 16648,
+      "cache_read_input_tokens": 4507,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.7395
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.alternatives_overview": {
+    "evidence_quote": "To the Program  No Program  This theoretical alternative was never seriously considered. The housing problem facing the Nation is too critical",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T02_numeric_hallucination",
+    "note": "The value states 'roughly 428 such systems were operating' but the document (page 49) states there are 507 total energy systems currently in service, 'of which 428 include generation of electricity.' The 428 figure refers to systems that include electricity generation, not total systems operating. Additionally, the value states '22 systems' but the document in the cited pages does not mention 22 s",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      18,
+      19,
+      49,
+      51,
+      52
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 93.48,
+      "coverage": 1.0,
+      "matched_page": 18,
+      "normalized_match_span": [
+        18,
+        1548,
+        1686
+      ],
+      "pages_searched": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=93.5 coverage=1.00"
+    },
+    "field": "summary.alternatives_overview",
+    "bucket": "summary_narrative",
+    "overrides": [],
+    "notes": [
+      "The value states 'roughly 428 such systems were operating' but the document (page 49) states there are 507 total energy systems currently in service, 'of which 428 include generation of electricity.' The 428 figure refers to systems that include electricity generation, not total systems operating. Additionally, the value states '22 systems' but the document in the cited pages does not mention 22 s"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        18,
+        19,
+        49,
+        51,
+        52
+      ],
+      "pages_included": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 29267
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 444,
+      "cache_creation_input_tokens": 10280,
+      "cache_read_input_tokens": 4497,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.778
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.environmental_impact": {
+    "evidence_quote": "the total energy plant fuel requirement is a little more than half of the total fuel that would be required on site for providing heating, air conditioning and domestic hot water",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "no",
+      "Q9": "no",
+      "Q10": "n/a"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T02_numeric_hallucination",
+    "note": "Multiple unsupported claims: (1) The value claims Memphis built an earth berm to block truck-traffic noise exceeding HUD's noise standard \u2014 this is not in the cited pages 17 or 52. (2) The value states 'HUD policy defines unacceptable noise as exceeding 80 dB(A) for 60 minutes per day' and 'persistent noise above 85 decibels impairs hearing for speech communication' \u2014 these specific figures (80 dB",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      17,
+      52
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 52,
+      "normalized_match_span": [
+        52,
+        559,
+        736
+      ],
+      "pages_searched": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary.environmental_impact",
+    "bucket": "summary_numeric",
+    "overrides": [],
+    "notes": [
+      "Multiple unsupported claims: (1) The value claims Memphis built an earth berm to block truck-traffic noise exceeding HUD's noise standard \u2014 this is not in the cited pages 17 or 52. (2) The value states 'HUD policy defines unacceptable noise as exceeding 80 dB(A) for 60 minutes per day' and 'persistent noise above 85 decibels impairs hearing for speech communication' \u2014 these specific figures (80 dB"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        17,
+        52
+      ],
+      "pages_included": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 22616
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 604,
+      "cache_creation_input_tokens": 8135,
+      "cache_read_input_tokens": 4698,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.698
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary.public_response": {
+    "evidence_quote": "The 1971 Directory and Data Book of Total Energy Magazine lists 507 total energy systems currently in service",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "n/a"
+    },
+    "verdict": "HUMAN_REVIEW",
+    "verdict_before_override": "PASS",
+    "failure_tag": null,
+    "note": "All eight agency comments verify against cited pages. EPA call for site-by-site statements and discussion of erosion/materials/noise verifies on p.34-35. Interior's concerns about programmatic detail, psychological effects of cluster housing, and private developer risk verify on p.36-37. Agriculture's warning about poor-quality land verifies on p.41. HEW's training/maintenance question verifies on; critic_evidence_unverifiable",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      34,
+      36,
+      37,
+      41,
+      44,
+      50
+    ],
+    "quote_check": {
+      "verified": "mixed",
+      "score": 85.71,
+      "coverage": 0.929,
+      "matched_page": 49,
+      "normalized_match_span": [
+        49,
+        0,
+        108
+      ],
+      "pages_searched": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1971",
+        "507"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=85.7 coverage=0.93"
+    },
+    "field": "summary.public_response",
+    "bucket": "summary_narrative",
+    "overrides": [
+      "critic_evidence_unverifiable"
+    ],
+    "notes": [
+      "All eight agency comments verify against cited pages. EPA call for site-by-site statements and discussion of erosion/materials/noise verifies on p.34-35. Interior's concerns about programmatic detail, psychological effects of cluster housing, and private developer risk verify on p.36-37. Agriculture's warning about poor-quality land verifies on p.41. HEW's training/maintenance question verifies on",
+      "critic_evidence_unverifiable"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        34,
+        36,
+        37,
+        41,
+        44,
+        50
+      ],
+      "pages_included": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 36235
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 425,
+      "cache_creation_input_tokens": 12388,
+      "cache_read_input_tokens": 4624,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.7875
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "summary_of_interest": {
+    "evidence_quote": "it would be necessary for an impact statement to be prepared for each of the eight sites.",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7a": "no",
+      "Q7b": "no",
+      "Q7c": "n/a",
+      "Q7d": "yes"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T17_manufactured_salience",
+    "note": "Multiple entries have manufactured or unsupported salience. Entry 1 claims EPA and DOI 'formally objected' and 'demanded separate site-by-site statements' \u2014 the EPA letter (p.34) says separate statements 'would be necessary' and DOI (p.36) says it 'would be desirable to include basic information' and 'consideration should be given' to separate statements; neither constitutes a formal objection or ",
+    "judge_model": "opus",
+    "judge_model_id": "us.anthropic.claude-opus-4-7",
+    "source_pages": [
+      5,
+      14,
+      34,
+      37,
+      50
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 34,
+      "normalized_match_span": [
+        34,
+        210,
+        298
+      ],
+      "pages_searched": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "summary_of_interest",
+    "bucket": "summary_of_interest",
+    "overrides": [],
+    "notes": [
+      "Multiple entries have manufactured or unsupported salience. Entry 1 claims EPA and DOI 'formally objected' and 'demanded separate site-by-site statements' \u2014 the EPA letter (p.34) says separate statements 'would be necessary' and DOI (p.36) says it 'would be desirable to include basic information' and 'consideration should be given' to separate statements; neither constitutes a formal objection or "
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        5,
+        14,
+        34,
+        37,
+        50
+      ],
+      "pages_included": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 52020
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-opus-4-7",
+      "input_tokens": 6,
+      "output_tokens": 576,
+      "cache_creation_input_tokens": 19035,
+      "cache_read_input_tokens": 5110,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.712
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "alternatives": {
+    "evidence_quote": "4. ALTERNATIVES TO THE PROPOSED ACTION\nA. No Program\nThis theoretical alternative was never seriously considered. The housing problem facing the Nation is too critical to back away from any significant opportunity to find a solution.\nB. Program Directed Only at Housing Technology\nOne alternative actively considered was to limit the program to the development of new housing technologies. However no purely technological program which avoided the issue of constraints to innovation could hope to be successful",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": null,
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      2,
+      18,
+      19
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 18,
+      "normalized_match_span": [
+        18,
+        1523,
+        2024
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "4"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "alternatives",
+    "bucket": "alternatives+themes",
+    "overrides": [],
+    "notes": [],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        2,
+        18,
+        19
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 54986
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 254,
+      "cache_creation_input_tokens": 12446,
+      "cache_read_input_tokens": 2997,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.873
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "themes": {
+    "evidence_quote": "Operation BREAKTHROUGH is a major research and development activity of HUD to modernize the housing industry and bring about volume production of industrialized housing",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "verdict": "PASS",
+    "verdict_before_override": null,
+    "failure_tag": null,
+    "note": "Urban Development / Housing, Planning, and Built Environment / Urban Expansion and Land Use Change are well supported by the prototype site planning and housing modernization content on pp. 1 and 5. Industrial Production and Materials / Resource Extraction and Material Flows is supported by the new building materials and production methods content (pp. 1, 5). Governance and Institutional Control /",
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      1,
+      5,
+      72
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        254,
+        421
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        70,
+        71,
+        72
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "themes",
+    "bucket": "alternatives+themes",
+    "overrides": [],
+    "notes": [
+      "Urban Development / Housing, Planning, and Built Environment / Urban Expansion and Land Use Change are well supported by the prototype site planning and housing modernization content on pp. 1 and 5. Industrial Production and Materials / Resource Extraction and Material Flows is supported by the new building materials and production methods content (pp. 1, 5). Governance and Institutional Control /"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        5,
+        72
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        70,
+        71,
+        72
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 20987
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 311,
+      "cache_creation_input_tokens": 5914,
+      "cache_read_input_tokens": 2795,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8445
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "location": {
+    "evidence_quote": "This site occupies two neighboring parcels of 7.6 acres and 7.9 acres in the Mill Creek Urban Renewal Area in downtown St. Louis.",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "no",
+      "Q10": "yes",
+      "Q11": "no"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T07_geocode_wrong_specificity",
+    "note": "Two geocoding failures require RE_EXTRACT. First, the Seattle, Washington entry resolved to Washington, D.C. (lat 38.895098, lon -77.036385, matched_name 'Washington, District of Columbia') rather than Seattle, Washington \u2014 a different city in a different state entirely. The geocoded admin_hierarchy shows 'District of Columbia' with a failed_containment_check of 'city_not_in_state', confirming the",
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [
+      12,
+      27,
+      28,
+      29,
+      30
+    ],
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 30,
+      "normalized_match_span": [
+        30,
+        843,
+        970
+      ],
+      "pages_searched": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "7.6",
+        "7.9"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "field": "location",
+    "bucket": "location",
+    "overrides": [],
+    "notes": [
+      "Two geocoding failures require RE_EXTRACT. First, the Seattle, Washington entry resolved to Washington, D.C. (lat 38.895098, lon -77.036385, matched_name 'Washington, District of Columbia') rather than Seattle, Washington \u2014 a different city in a different state entirely. The geocoded admin_hierarchy shows 'District of Columbia' with a failed_containment_check of 'city_not_in_state', confirming the"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [
+        12,
+        27,
+        28,
+        29,
+        30
+      ],
+      "pages_included": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 50420
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 498,
+      "cache_creation_input_tokens": 15287,
+      "cache_read_input_tokens": 3277,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.751
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  },
+  "key_people": {
+    "evidence_quote": null,
+    "rubric_answers": {
+      "Q1": "no",
+      "Q2": "n/a",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "n/a",
+      "Q11": "n/a"
+    },
+    "verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "failure_tag": "T01_missing_citation",
+    "note": "The extracted value cites no pages at all. All buckets are empty and no evidence is provided to confirm whether that emptiness is correct or whether the document actually contains agency preparers, cooperating agencies, consulted entities, or public commenters. A fresh extraction with proper page citations is required.; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "judge_model": "sonnet",
+    "judge_model_id": "us.anthropic.claude-sonnet-4-6",
+    "source_pages": [],
+    "quote_check": null,
+    "field": "key_people",
+    "bucket": "key_people",
+    "overrides": [],
+    "notes": [
+      "The extracted value cites no pages at all. All buckets are empty and no evidence is provided to confirm whether that emptiness is correct or whether the document actually contains agency preparers, cooperating agencies, consulted entities, or public commenters. A fresh extraction with proper page citations is required.",
+      "evidence_quote_null_consistent_with_RE_EXTRACT"
+    ],
+    "schema_violations": [],
+    "off_vocabulary_failure_tag": null,
+    "evidence_meta": {
+      "cited_pages": [],
+      "pages_included": [],
+      "pages_omitted": [],
+      "window_mode": "none",
+      "truncated": false,
+      "n_chars": 0
+    },
+    "capacity_findings": [],
+    "usage": {
+      "model": "us.anthropic.claude-sonnet-4-6",
+      "input_tokens": 3,
+      "output_tokens": 255,
+      "cache_creation_input_tokens": 570,
+      "cache_read_input_tokens": 3411,
+      "max_tokens": 2000,
+      "backend": "claude_cli",
+      "temperature_applied": false,
+      "output_headroom": 0.8725
+    },
+    "empty_but_valid": false,
+    "extraction_missing": false
+  }
+}

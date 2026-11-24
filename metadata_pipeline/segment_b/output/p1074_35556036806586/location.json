@@ -1,0 +1,628 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS analyzes a single discrete hydroelectric pumped storage facility\u2014the Bad Creek Pumped Storage Project No. 2740\u2014located on Bad Creek and West Bad Creek in Oconee County, South Carolina.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Bad Creek",
+        "admin_hierarchy": {
+          "poi": "Bad Creek Pumped Storage Project",
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "construction and operation of the proposed Bad Creek Pumped Storage Project No. 2740 to be located on Bad Creek and West Bad Creek in Oconee County, South Carolina",
+            "source_pages": [],
+            "quote_verified": false,
+            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
+          }
+        ],
+        "geocode": {
+          "lat": 34.762222,
+          "lon": -83.109965,
+          "bbox": [
+            -83.353998,
+            34.472034,
+            -82.829147,
+            35.056198
+          ],
+          "source": "nominatim",
+          "confidence": 0.706,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Oconee County",
+            "state": "South Carolina",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Oconee County, South Carolina",
+          "matched_name": "Oconee County, South Carolina, United States",
+          "bbox_synthetic": false,
+          "importance": 0.512,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "West Bad Creek",
+        "admin_hierarchy": {
+          "poi": "Bad Creek Pumped Storage Project",
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "to be located on Bad Creek and West Bad Creek in Oconee County, South Carolina",
+            "source_pages": [
+              "19"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 34.762222,
+          "lon": -83.109965,
+          "bbox": [
+            -83.353998,
+            34.472034,
+            -82.829147,
+            35.056198
+          ],
+          "source": "nominatim",
+          "confidence": 0.706,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Oconee County",
+            "state": "South Carolina",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Oconee County, South Carolina",
+          "matched_name": "Oconee County, South Carolina, United States",
+          "bbox_synthetic": false,
+          "importance": 0.512,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Lake Jocassee",
+        "admin_hierarchy": {
+          "poi": "Jocassee Pumped Storage Project",
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "discharge into the existing 7,565-acre lower reservoir, Lake Jocassee (full pond elevation of 1,110 feet)",
+            "source_pages": [
+              "19"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 34.762222,
+          "lon": -83.109965,
+          "bbox": [
+            -83.353998,
+            34.472034,
+            -82.829147,
+            35.056198
+          ],
+          "source": "nominatim",
+          "confidence": 0.706,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Oconee County",
+            "state": "South Carolina",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Oconee County, South Carolina",
+          "matched_name": "Oconee County, South Carolina, United States",
+          "bbox_synthetic": false,
+          "importance": 0.512,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Howard Creek",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "possible reduction in stream flow and possible changes in water quality during and after reservoir filling in Howard Creek downstream of the confluences of West Bad Creek and Bad Creek",
+            "source_pages": [
+              "20"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 34.977273,
+          "lon": -82.979193,
+          "bbox": [
+            -82.995159,
+            34.975509,
+            -82.953043,
+            34.986234
+          ],
+          "source": "nominatim",
+          "confidence": 0.503,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Oconee County",
+            "state": "South Carolina",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Howard Creek, Oconee County, South Carolina",
+          "matched_name": "Howard Creek, Oconee County, South Carolina, United States",
+          "bbox_synthetic": false,
+          "importance": 0.107,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "bbox_contained_in_county",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted poi; bbox contained in county.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Long Spur Ridge Site",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "8.3.1 Long Spur Ridge Site",
+            "source_pages": [
+              "9"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Bearcamp Creek Site",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "8.3.2 Bearcamp Creek Site",
+            "source_pages": [
+              "9"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Coley Creek Site",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "8.3.3 Coley Creek Site",
+            "source_pages": [
+              "9"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Oconee Nuclear Station",
+        "admin_hierarchy": {
+          "poi": "Oconee Nuclear Station",
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "A 525-kV transmission line would run from the Bad Creek Project area to the Oconee Nuclear Station switchyard via new and existing rights-of-way",
+            "source_pages": [
+              "19"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Lake Keowee",
+        "admin_hierarchy": {
+          "poi": "Keowee Hydro Station",
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Mercury levels in fish in excess of the FDA maximum level have also been reported for Lakes Keowee and Hartwell, located downstream of Lake Jocassee",
+            "source_pages": [
+              "89"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Hartwell Reservoir",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Corps of Engineers' Hartwell Reservoir is located about 40 miles south of the proposed project. This 56,000-acre facility in South Carolina and Georgia",
+            "source_pages": [
+              "54"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Chatooga River",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The Chatooga River, located about 5 miles west of the proposed project, has been designated as a National Wild and Scenic River.",
+            "source_pages": [
+              "54"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Sumter National Forest",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "South Carolina",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Although the project would be located within the proclamation boundary of the Sumter National Forest, no project lands would be administered by the Forest Service",
+            "source_pages": [
+              "52"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Nantahala National Forest",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "North Carolina",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "the Whitewater River Unit of the Nantahala National Forest is located immediately north in the State of North Carolina",
+            "source_pages": [
+              "52"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 34.762222,
+        "lon": -83.109965,
+        "bbox": [
+          -83.353998,
+          34.472034,
+          -82.829147,
+          35.056198
+        ],
+        "source": "nominatim",
+        "confidence": 0.706,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Oconee County, South Carolina",
+        "matched_name": "Oconee County, South Carolina, United States",
+        "bbox_synthetic": false,
+        "importance": 0.512,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Bad Creek",
+        "role": "primary"
+      },
+      {
+        "lat": 34.762222,
+        "lon": -83.109965,
+        "bbox": [
+          -83.353998,
+          34.472034,
+          -82.829147,
+          35.056198
+        ],
+        "source": "nominatim",
+        "confidence": 0.706,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Oconee County, South Carolina",
+        "matched_name": "Oconee County, South Carolina, United States",
+        "bbox_synthetic": false,
+        "importance": 0.512,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "West Bad Creek",
+        "role": "primary"
+      },
+      {
+        "lat": 34.762222,
+        "lon": -83.109965,
+        "bbox": [
+          -83.353998,
+          34.472034,
+          -82.829147,
+          35.056198
+        ],
+        "source": "nominatim",
+        "confidence": 0.706,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Oconee County, South Carolina",
+        "matched_name": "Oconee County, South Carolina, United States",
+        "bbox_synthetic": false,
+        "importance": 0.512,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Lake Jocassee",
+        "role": "primary"
+      },
+      {
+        "lat": 34.977273,
+        "lon": -82.979193,
+        "bbox": [
+          -82.995159,
+          34.975509,
+          -82.953043,
+          34.986234
+        ],
+        "source": "nominatim",
+        "confidence": 0.503,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Oconee County",
+          "state": "South Carolina",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Howard Creek, Oconee County, South Carolina",
+        "matched_name": "Howard Creek, Oconee County, South Carolina, United States",
+        "bbox_synthetic": false,
+        "importance": 0.107,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "bbox_contained_in_county",
+        "failed_containment_checks": [],
+        "site_name": "Howard Creek",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Blue Ridge Geologic Province, northwestern Oconee County, South Carolina",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [],
+    "human_review": false,
+    "notes": [
+      "9 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 12,
+        "nominatim": 12
+      },
+      "hits": {
+        "nominatim": 9
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.75
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": "Affected Environment",
+      "extractor_ok": true,
+      "stated_region": "Blue Ridge Geologic Province, northwestern Oconee County, South Carolina",
+      "llm_corridor_endpoints": {
+        "from": "Bad Creek project substation",
+        "to": "Oconee Nuclear Station switchyard",
+        "via": null
+      },
+      "n_sites": 13,
+      "n_primary": 4
+    }
+  }
+}

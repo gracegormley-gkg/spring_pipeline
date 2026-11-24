@@ -47,7 +47,7 @@
         }
       ],
       "evidence_quote": "DRAFT ENVIRONMENTAL IMPACT STATEMENT FOR THE NEW PANAMA CANAL TREATY AUGUST 1977",
-      "note": "agrees_with_m1:1977; The cover page clearly states August 1977; the 1976 signature is from a prior committee approval, not the publication date."
+      "note": "agrees_with_m1:1977; The 1976 signature is from the Canal Zone Environmental Quality Committee approval, which predates the final document; the cover page consistently shows August 1977."
     },
     "m1_value": 1977,
     "source_type": "cover"
@@ -59,7 +59,16 @@
       "regex (first page)",
       "Sonnet (first 2 pages)"
     ],
-    "evidence": "DRAFT ENVIRONMENTAL IMPACT STATEMENT"
+    "evidence": "DRAFT ENVIRONMENTAL IMPACT STATEMENT",
+    "regex_hits": [
+      {
+        "label": "Draft",
+        "offset": 0,
+        "matched": "DRAFT ENVIRONMENTAL IMPACT\nSTATEMENT"
+      }
+    ],
+    "regex_label": "Draft",
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [

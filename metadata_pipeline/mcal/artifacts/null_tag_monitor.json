@@ -5,7 +5,7 @@
   "rolling": true,
   "halt_condition": false,
   "note": "Rolling per-bucket rate of HUMAN_REVIEW routes with failure_tag = null. Exceeding the threshold in any bucket signals that the taxonomy needs a v(N+1) refresh with new T19+ codes. NOT a Segment B halt condition, but a mandatory input to the next M-Cal recalibration (MCAL_PLAN 6).",
-  "n_docs": 12,
+  "n_docs": 33,
   "stages_seen": [
     "v1"
   ],
@@ -21,77 +21,98 @@
     "p1074_35556036854040",
     "p1074_35556036855435",
     "p1074_35556036861656",
+    "p1074_35556038062691",
+    "p1074_35556036525913",
+    "p1074_35556036105336",
+    "p1074_35556036058550",
+    "p1074_35556036546182",
+    "p1074_35556036806586",
+    "p1074_35556036811230",
+    "p1074_35556036861797",
+    "p1074_35556038322269",
+    "p1074_35556039563135",
+    "p0491_35556036854362",
+    "p1074_35556036108041",
+    "p1074_35556036522308",
+    "p1074_35556036525772",
+    "p1074_35556036525913",
+    "p1074_35556036535615",
+    "p1074_35556036543080",
+    "p1074_35556036796613",
+    "p1074_35556036854040",
+    "p1074_35556036855435",
+    "p1074_35556036861656",
     "p1074_35556038062691"
   ],
   "per_bucket": {
     "M1": {
-      "n_fields": 48,
-      "n_human_review": 6,
-      "n_null_tag": 3,
-      "n_off_vocabulary": 3,
+      "n_fields": 132,
+      "n_human_review": 10,
+      "n_null_tag": 5,
+      "n_off_vocabulary": 4,
       "n_excluded_policy": 0,
       "n_excluded_pre_judgement": 0,
       "null_tag_rate": 0.5,
       "exceeds_threshold": true
     },
     "summary_narrative": {
-      "n_fields": 60,
-      "n_human_review": 58,
-      "n_null_tag": 24,
+      "n_fields": 165,
+      "n_human_review": 86,
+      "n_null_tag": 25,
       "n_off_vocabulary": 0,
-      "n_excluded_policy": 2,
-      "n_excluded_pre_judgement": 0,
-      "null_tag_rate": 0.4138,
+      "n_excluded_policy": 4,
+      "n_excluded_pre_judgement": 75,
+      "null_tag_rate": 0.2907,
       "exceeds_threshold": true
     },
     "summary_numeric": {
-      "n_fields": 12,
-      "n_human_review": 12,
+      "n_fields": 33,
+      "n_human_review": 22,
       "n_null_tag": 5,
       "n_off_vocabulary": 0,
       "n_excluded_policy": 0,
-      "n_excluded_pre_judgement": 0,
-      "null_tag_rate": 0.4167,
+      "n_excluded_pre_judgement": 11,
+      "null_tag_rate": 0.2273,
       "exceeds_threshold": true
     },
     "summary_of_interest": {
-      "n_fields": 12,
+      "n_fields": 33,
       "n_human_review": 0,
       "n_null_tag": 0,
       "n_off_vocabulary": 0,
-      "n_excluded_policy": 0,
-      "n_excluded_pre_judgement": 12,
+      "n_excluded_policy": 2,
+      "n_excluded_pre_judgement": 31,
       "null_tag_rate": null,
       "exceeds_threshold": false
     },
     "alternatives+themes": {
-      "n_fields": 24,
+      "n_fields": 66,
       "n_human_review": 0,
       "n_null_tag": 0,
-      "n_off_vocabulary": 0,
+      "n_off_vocabulary": 1,
       "n_excluded_policy": 0,
-      "n_excluded_pre_judgement": 24,
+      "n_excluded_pre_judgement": 66,
       "null_tag_rate": null,
       "exceeds_threshold": false
     },
     "location": {
-      "n_fields": 12,
+      "n_fields": 33,
       "n_human_review": 0,
       "n_null_tag": 0,
       "n_off_vocabulary": 0,
       "n_excluded_policy": 0,
-      "n_excluded_pre_judgement": 12,
+      "n_excluded_pre_judgement": 33,
       "null_tag_rate": null,
       "exceeds_threshold": false
     },
     "key_people": {
-      "n_fields": 12,
-      "n_human_review": 11,
+      "n_fields": 33,
+      "n_human_review": 16,
       "n_null_tag": 7,
       "n_off_vocabulary": 0,
-      "n_excluded_policy": 1,
-      "n_excluded_pre_judgement": 0,
-      "null_tag_rate": 0.6364,
+      "n_excluded_policy": 2,
+      "n_excluded_pre_judgement": 15,
+      "null_tag_rate": 0.4375,
       "exceeds_threshold": true
     }
   },
@@ -863,6 +884,1350 @@
           "n_excluded_pre_judgement": 0
         }
       }
+    },
+    {
+      "batch_id": "cli-smoke",
+      "doc_id": "p1074_35556036525913",
+      "stage": "v1",
+      "at": "2026-11-18T15:27:35+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 2,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 1,
+          "n_excluded_pre_judgement": 2
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun-smoke",
+      "doc_id": "p1074_35556036105336",
+      "stage": "v1",
+      "at": "2026-11-18T16:13:04+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036058550",
+      "stage": "v1",
+      "at": "2026-11-18T16:24:21+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 2,
+          "n_null_tag": 1,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 3
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036546182",
+      "stage": "v1",
+      "at": "2026-11-18T16:35:07+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 1,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 1,
+          "n_excluded_pre_judgement": 0
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036806586",
+      "stage": "v1",
+      "at": "2026-11-18T16:48:09+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 2,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 3
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036811230",
+      "stage": "v1",
+      "at": "2026-11-18T17:05:57+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 2,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 3
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036861797",
+      "stage": "v1",
+      "at": "2026-11-18T17:12:59+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556038322269",
+      "stage": "v1",
+      "at": "2026-11-18T17:27:15+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 2,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 3
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 1,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556039563135",
+      "stage": "v1",
+      "at": "2026-11-18T17:41:20+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 3,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p0491_35556036854362",
+      "stage": "v1",
+      "at": "2026-11-18T17:52:26+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036108041",
+      "stage": "v1",
+      "at": "2026-11-18T18:00:50+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 5
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036522308",
+      "stage": "v1",
+      "at": "2026-11-18T18:08:08+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036525772",
+      "stage": "v1",
+      "at": "2026-11-18T18:23:44+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 2,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 3
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036525913",
+      "stage": "v1",
+      "at": "2026-11-18T18:29:20+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 5
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036535615",
+      "stage": "v1",
+      "at": "2026-11-18T18:38:55+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 3,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036543080",
+      "stage": "v1",
+      "at": "2026-11-18T18:47:25+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 1,
+          "n_null_tag": 1,
+          "n_off_vocabulary": 1,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036796613",
+      "stage": "v1",
+      "at": "2026-11-18T19:04:36+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 3,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036854040",
+      "stage": "v1",
+      "at": "2026-11-24T15:56:02+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 5
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 1,
+          "n_excluded_pre_judgement": 0
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036855435",
+      "stage": "v1",
+      "at": "2026-11-24T16:04:16+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556036861656",
+      "stage": "v1",
+      "at": "2026-11-24T16:12:39+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 5
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 1,
+          "n_excluded_pre_judgement": 0
+        }
+      }
+    },
+    {
+      "batch_id": "v2-rerun",
+      "doc_id": "p1074_35556038062691",
+      "stage": "v1",
+      "at": "2026-11-24T16:26:47+00:00",
+      "per_bucket": {
+        "M1": {
+          "n_fields": 4,
+          "n_human_review": 1,
+          "n_null_tag": 1,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 0
+        },
+        "summary_narrative": {
+          "n_fields": 5,
+          "n_human_review": 1,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 4
+        },
+        "summary_numeric": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "summary_of_interest": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "alternatives+themes": {
+          "n_fields": 2,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 2
+        },
+        "location": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        },
+        "key_people": {
+          "n_fields": 1,
+          "n_human_review": 0,
+          "n_null_tag": 0,
+          "n_off_vocabulary": 0,
+          "n_excluded_policy": 0,
+          "n_excluded_pre_judgement": 1
+        }
+      }
     }
   ],
   "buckets_needing_refresh": [
@@ -872,5 +2237,5 @@
     "summary_numeric"
   ],
   "taxonomy_refresh_recommended": true,
-  "updated_at": "2026-08-10T19:26:40+00:00"
+  "updated_at": "2026-11-24T16:26:47+00:00"
 }

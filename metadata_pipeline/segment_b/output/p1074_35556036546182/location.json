@@ -1,0 +1,268 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "corridor",
+    "justification": "The EIS analyzes a 1.5-mile freeway spur connecting two discrete endpoints\u2014Interstate Route I-94 and General Mitchell Field\u2014making it a linear facility between two defined termini.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Airport Spur",
+        "admin_hierarchy": {
+          "poi": "Airport Spur freeway facility",
+          "neighborhood": null,
+          "city": "City of Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This highway improvement will provide a 1.5 mile direct freeway-airport connection, on new location within Corridor #5, between existing Interstate Route 94 and General Mitchell Field.",
+            "source_pages": [
+              "8"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "General Mitchell Field",
+        "admin_hierarchy": {
+          "poi": "General Mitchell Field",
+          "neighborhood": null,
+          "city": "City of Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "General Mitchell Field is Wisconsin's principal airport which services the southeastern area of the state and is conveniently located 6-1/2 miles directly south of downtown Milwaukee.",
+            "source_pages": [
+              "23"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Interstate Route 94",
+        "admin_hierarchy": {
+          "poi": "Interstate Route I-94 (North-South Freeway)",
+          "neighborhood": null,
+          "city": "City of Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "It would extend from Interstate Route 94, northeasterly to General Mitchell Field for a length of approximately 1.5 miles.",
+            "source_pages": [],
+            "quote_verified": false,
+            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Corridor #5",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "City of Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "It would be a new location within recommended Corridor No. 5 between Ramsey and Grange Avenues.",
+            "source_pages": [
+              "19"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Grange Avenue",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "City of Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "alternative",
+        "evidence": [
+          {
+            "quote": "Upgrading Grange Avenue from Howell Avenue to I-94 into a multi-lane highway.",
+            "source_pages": [
+              "10"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Hamlin Garland School",
+        "admin_hierarchy": {
+          "poi": "Hamlin Garland School",
+          "neighborhood": null,
+          "city": "City of Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Hamlin Garland School will also be air conditioned in order to meet the interior noise standards.",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Milwaukee Central Business District",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Central Business District",
+          "city": "Milwaukee",
+          "county": "Milwaukee County",
+          "state": "Wisconsin",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "Travel time from the Milwaukee Central Business District to General Mitchell Field was also reduced.",
+            "source_pages": [
+              "23"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 45.016573,
+        "lon": -93.09495,
+        "bbox": [
+          -93.227838,
+          44.887269,
+          -92.984234,
+          45.12455
+        ],
+        "source": "nominatim",
+        "confidence": 0.724,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Ramsey County",
+          "state": "Minnesota",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Ramsey",
+        "matched_name": "Ramsey County, Minnesota, United States",
+        "bbox_synthetic": false,
+        "importance": 0.547,
+        "confident": true,
+        "stack": "reduced",
+        "point_role": "endpoint_a",
+        "container_checked": true,
+        "container": "Wisconsin",
+        "container_ok": false,
+        "corridor": true,
+        "site_name": "Ramsey"
+      }
+    ],
+    "textual_location": "Southeastern Wisconsin",
+    "corridor": true,
+    "corridor_endpoints": {
+      "endpoint_a": "Ramsey",
+      "endpoint_b": "Grange Avenues. It",
+      "via": null,
+      "pattern": "between_and",
+      "quote": "between Ramsey and Grange Avenues. It",
+      "source": "regex",
+      "score": 3.0
+    },
+    "tags": [
+      "T09_multi_site_partial_geocode"
+    ],
+    "human_review": false,
+    "notes": [
+      "3 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "endpoint_a 'Ramsey' failed the Wisconsin container check (intersects=False, centroid_inside=False). Only one corridor endpoint resolved.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 3,
+        "nominatim": 3
+      },
+      "hits": {
+        "nominatim": 2
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.667
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": "Southeastern Wisconsin",
+      "llm_corridor_endpoints": {
+        "from": "Interstate Route I-94",
+        "to": "General Mitchell Field",
+        "via": "Corridor #5 between Ramsey and Grange Avenues"
+      },
+      "n_sites": 7,
+      "n_primary": 4
+    }
+  }
+}

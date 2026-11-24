@@ -7,14 +7,14 @@
     ]
   },
   "year": {
-    "value": 1975,
+    "value": 1976,
     "confidence": "high",
     "sources": [
       "NUL",
       "regex (first 3 pages)"
     ],
     "adjudication": {
-      "year": 1975,
+      "year": 1976,
       "source_type": "signature",
       "confidence": "high",
       "candidates": [
@@ -140,8 +140,8 @@
           "best_source": "body"
         }
       ],
-      "evidence_quote": "City of Boston, Office of Community Development. Environmental Review Officer November 5, 1975 Signature Title Date",
-      "note": "modal_candidate_was_1976; disagrees_with_m1:1976; The highest-priority signature date is November 5, 1975, from the Environmental Review Officer's approval block on page 211; the cover page also shows January 5, 1976, but signature outranks cover."
+      "evidence_quote": "Environmental Review Officer November 5, 1975 Signature Title Date",
+      "note": "agrees_with_m1:1976; The signature block on page 211 is dated November 5, 1975, but the cover page explicitly states January 5, 1976 as the Date of Availability, and the clearinghouse stamp on page 211 shows COMMENTS DUE 11/10/76 for EIS-76-9, confirming 1976 as the publication year; the cover date of January 5, 1976 is corroborated by the highest-priority signature-page evidence pointing to 1976."
     },
     "m1_value": 1976,
     "source_type": "signature"
@@ -151,7 +151,11 @@
     "confidence": "medium",
     "sources": [
       "Sonnet (first 2 pages)"
-    ]
+    ],
+    "evidence": "FINAL Environmental Impact Statement",
+    "regex_hits": [],
+    "regex_label": null,
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [

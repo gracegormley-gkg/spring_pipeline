@@ -1,0 +1,357 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "corridor",
+    "justification": "The proposed action is a 4.6-mile reconstruction of U.S. Route 30 (Lincoln Highway) between two defined endpoints\u2014Cicero Avenue and Chicago Road\u2014in Cook County, Illinois, making it a linear facility between two endpoints.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Lincoln Highway (U.S. Route 30) from Cicero Avenue to Chicago Road",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Cook County",
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The propose improvement extends along F.A.P. Route 23 (U.S. Route 30) Limboln Highway from approximately two hundred (200) feet east of the Cicero Avenue centerline (western terminus) to approximately four hundred (400) feet west of the Chicago Road centerline (eastern terminus).",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Woodrow Wilson Woods",
+        "admin_hierarchy": {
+          "poi": "Woodrow Wilson Woods of the Thorn Creek Division of the Cook County Forest Preserve District",
+          "neighborhood": null,
+          "city": null,
+          "county": "Cook County",
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The proposed use of Section 4(f) lands involves only a temporary easement to reconstruct a headwall for a culvert that carries Thorn Creek under US-30, and a temporary easement to reconstruct the entrance to a parking area for the Section 4(f) lands.",
+            "source_pages": [
+              "6"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Village of Park Forest",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Park Forest",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Village of Matteson",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Matteson",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Village of Olympia Fields",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Olympia Fields",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "City of Chicago Heights",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Chicago Heights",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The alignment studies for Lincoln Highway were made after full and careful consideration of the existing Comprehensive Plans of the villages of Park Forest, Matteson, and Olympia Fields as well as that of the city of Chicago Heights.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Roosevelt School",
+        "admin_hierarchy": {
+          "poi": "Roosevelt School",
+          "neighborhood": null,
+          "city": "Chicago Heights",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Frontage land from Roosevelt School in the City of Chicago Heights will be required for right-of-way purposes to accomplish the highway widening and reconstruction.",
+            "source_pages": [
+              "14"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Illinois Central Gulf Railroad Commuter Station",
+        "admin_hierarchy": {
+          "poi": "Illinois Central Gulf Railroad Commuter Station",
+          "neighborhood": null,
+          "city": "Olympia Fields",
+          "county": null,
+          "state": "Illinois",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "An additional Federal action in the area of this proposed improvement is concerned with the Illinois Central Gulf Railroad Commuter Station, located in the northeast quadrant of the intersection between Lincoln Highway and Olympian Way in the Village of Olympia Fields, Illinois.",
+            "source_pages": [
+              "13"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 41.52636,
+        "lon": -88.084021,
+        "bbox": [
+          -88.362197,
+          41.430404,
+          -87.990361,
+          41.594792
+        ],
+        "source": "nominatim",
+        "confidence": 0.742,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Joliet",
+          "county": "Will County",
+          "state": "Illinois",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Joliet, Illinois",
+        "matched_name": "Joliet, Will County, Illinois, United States",
+        "bbox_synthetic": false,
+        "importance": 0.583,
+        "confident": true,
+        "stack": "reduced",
+        "point_role": "endpoint_a",
+        "container_checked": true,
+        "container": "Illinois",
+        "container_ok": true,
+        "corridor": true,
+        "site_name": "Joliet, Illinois"
+      },
+      {
+        "lat": 39.78373,
+        "lon": -100.445882,
+        "bbox": [
+          -180.0,
+          -14.760836,
+          180.0,
+          71.588953
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "U.S.",
+        "matched_name": "United States",
+        "bbox_synthetic": false,
+        "importance": 1.0,
+        "confident": true,
+        "stack": "reduced",
+        "point_role": "midpoint",
+        "container_checked": true,
+        "container": "Illinois",
+        "container_ok": false,
+        "corridor": true,
+        "site_name": "U.S."
+      },
+      {
+        "lat": 41.467255,
+        "lon": -87.060449,
+        "bbox": [
+          -87.109371,
+          41.437786,
+          -86.997449,
+          41.512036
+        ],
+        "source": "nominatim",
+        "confidence": 0.718,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Valparaiso",
+          "county": "Porter County",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Valparaiso, Indiana",
+        "matched_name": "Valparaiso, Porter County, Indiana, United States",
+        "bbox_synthetic": false,
+        "importance": 0.537,
+        "confident": true,
+        "stack": "reduced",
+        "point_role": "endpoint_b",
+        "container_checked": true,
+        "container": "Illinois",
+        "container_ok": true,
+        "corridor": true,
+        "site_name": "Valparaiso, Indiana"
+      }
+    ],
+    "textual_location": "Lincoln Highway (U.S. Route 30) from Cicero Avenue to Chicago Road; Woodrow Wilson Woods; Roosevelt School",
+    "corridor": true,
+    "corridor_endpoints": {
+      "endpoint_a": "Joliet, Illinois",
+      "endpoint_b": "Valparaiso, Indiana",
+      "via": "U.S.",
+      "pattern": "between_and",
+      "quote": "between Joliet, Illinois and Valparaiso, Indiana",
+      "source": "regex",
+      "score": 3.5
+    },
+    "tags": [],
+    "human_review": false,
+    "notes": [
+      "5 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "midpoint 'U.S.' failed the Illinois container check (intersects=True, centroid_inside=False).",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 4,
+        "nominatim": 4
+      },
+      "hits": {
+        "nominatim": 4
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 1.0
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": null,
+      "llm_corridor_endpoints": {
+        "from": "Cicero Avenue",
+        "to": "Chicago Road",
+        "via": null
+      },
+      "n_sites": 8,
+      "n_primary": 3
+    }
+  }
+}

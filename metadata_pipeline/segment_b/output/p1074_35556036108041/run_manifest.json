@@ -3,58 +3,58 @@
     "extracted_value": [
       {
         "name": "No Public Action",
-        "description": "Taking no government action in the project area, leaving flood-damaged properties and conditions as they are without urban renewal intervention.",
+        "description": "Taking no action, with no public intervention or urban renewal activities undertaken in the project area.",
         "evidence": [
           {
-            "quote": "No Public A",
+            "quote": "NO PUBLIC ACTION",
             "source_pages": [
-              "7"
+              "58"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "name": "More Flood Control",
-        "description": "Pursuing additional flood control measures as an alternative approach to addressing the recurring flood hazard in the project area.",
+        "name": "Ore Flood Control",
+        "description": "An alternative focused on flood control measures rather than urban renewal activities.",
         "evidence": [
           {
-            "quote": "More Flood\nControl",
+            "quote": "A ORE FLOOD CONTROL",
             "source_pages": [
-              "7"
+              "58"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "name": "Radical Clearance and Demolition in the Flood Plain Area",
-        "description": "Undertaking extensive clearance and demolition of structures within the flood plain area as a more aggressive alternative to the proposed urban renewal plan.",
+        "name": "Total Clearance",
+        "description": "Complete clearance of structures within the project area, rather than the selective demolition and rehabilitation approach of the proposed action.",
         "evidence": [
           {
-            "quote": "Radical Cle\nthe Flood F\n\nearance and Demolition in\nPlain Area",
+            "quote": "STOTAL CLEARANCE OF TO",
             "source_pages": [
-              "7"
+              "58"
             ],
             "quote_verified": true
           }
         ]
       }
     ],
-    "evidence_quote": "ALTERNATIVES TO T\nTHE PROPOSED ACTION\nPage\nI. No Public A\n\n2. More Flood\nControl\n8I\n8I\n\n\nRadical Cle\nthe Flood F\n\n\nearance and Demolition in\nPlain Area\n82",
+    "evidence_quote": "W NO PUBLIC ACTION\nA ORE FLOOD CONTROL\nSTOTAL CLEARANCE OF TO",
     "source_pages": [
-      7
+      58
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
       "Q3": "n/a",
-      "Q4": "yes",
+      "Q4": "n/a",
       "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "yes",
-      "Q7": "n/a",
+      "Q7": "no",
       "Q8": "yes",
       "Q9": "yes",
       "Q10": "yes"
@@ -86,29 +86,32 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 7,
+      "matched_page": 58,
       "normalized_match_span": [
-        7,
-        4,
-        150
+        58,
+        395,
+        456
       ],
       "pages_searched": [
-        5,
-        6,
-        7,
-        8,
-        9
+        56,
+        57,
+        58,
+        59,
+        60
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "2",
-        "8",
-        "8",
-        "82"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 3,
+      "n_located": 3,
+      "n_exact_page": 3,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -119,25 +122,25 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Page 7 is a table of contents page listing the alternatives chapter headings with page numbers (81, 82). The three alternatives \u2014 No Public Action, More Flood Control, and Radical Clearance and Demolition in the Flood Plain Area \u2014 are all present as substrings on the cited page, with OCR damage accounted for. The no-action alternative ('No Public A[ction]') is present. Labels match the document's ",
+    "note": "All three alternatives are confirmed present on page 58 as row labels in the impact matrix. The labels match the document's own text exactly (with OCR normalization tolerance for the leading characters 'W', 'A', 'S' which appear to be matrix symbols or OCR artifacts preceding the alternative names). The No Public Action alternative satisfies Q9. Descriptions are appropriately inferred from the alt",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        7
+        58
       ],
       "pages_included": [
-        5,
-        6,
-        7,
-        8,
-        9
+        56,
+        57,
+        58,
+        59,
+        60
       ],
       "pages_omitted": [],
       "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 9598
+      "n_chars": 7969
     }
   },
   "eis_type": {
@@ -204,6 +207,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=n/a"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -239,37 +244,207 @@
   },
   "key_people": {
     "extracted_value": {
-      "agency_preparers": [
+      "agency_preparers": [],
+      "cooperating_agencies": [],
+      "consulted_entities": [
         {
-          "name": "CEW",
-          "role": "Preparer",
-          "organization": "Department of Housing and Urban Development, Scranton Special Recovery Office",
-          "bucket": "agency_preparers",
+          "name": "United States Environmental Protection Agency",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
           "evidence": [
             {
-              "quote": "31633 CEW: 10/12/73 73-2612F",
+              "quote": "United States Environmental Protection Agency",
               "source_pages": [
-                "1"
+                "91"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Department of the Army, Baltimore Distric, Corps of Engineers",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Department of the Army, Baltimore Distric, Corps of Engineers",
+              "source_pages": [
+                "93"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "United States Department of the Interior, Northeast Region",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "United States Department of the Interior, Northeast Region",
+              "source_pages": [
+                "93"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Governors Office, Office of State Planning And Development Commonwealth of Pennsylvania",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Governors Office, Office of State Planning And Development Commonwealth of Pennsylvania.",
+              "source_pages": [
+                "95"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Pennsylvania Department of Environmental Resources",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Pennsylvania Department of Environmental Resources",
+              "source_pages": [
+                "89"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Tri-County Regional Planning Commission",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Tri-County Regional Planning Commission.",
+              "source_pages": [
+                "95"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Council of Human Services (Cumberland Dauphin and Perry Counties)",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Council of Human Services (Cumberland Dauphin and Perry Counties)",
+              "source_pages": [
+                "95"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U.S. Department of Health, Education and Welfare, Region III",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "U.S. Department of Health, Education and Welfare, Region III.",
+              "source_pages": [
+                "95"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Joseph E.G. Grottenthaler",
+          "bucket": "consulted_entities",
+          "role": "other",
+          "evidence": [
+            {
+              "quote": "Chairman of the Housing Committee, Joseph E.G. Grottenthaler",
+              "source_pages": [
+                "95"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Commonwealth of Pennsylvania Department of Transportation",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Commonwealth of Pennsylvania Department of Transportation.",
+              "source_pages": [
+                "95"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Federal Insurance Administration",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "the Federal Insurance Administration (FIA) is conducting a study, coordinated through the Susquehanna River Basin Commission",
+              "source_pages": [
+                "91"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Susquehanna River Basin Commission",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "coordinated through the Susquehanna River Basin Commission",
+              "source_pages": [
+                "91"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Penn. Historical and Museum Commission",
+          "bucket": "consulted_entities",
+          "role": "consulted_agency",
+          "evidence": [
+            {
+              "quote": "Coordinate with Penn. Historical and Museum Commission and Section 106.",
+              "source_pages": [
+                "93"
               ],
               "quote_verified": true
             }
           ]
         }
       ],
-      "cooperating_agencies": [],
-      "consulted_entities": [],
       "public_commenters": [],
       "comment_response_present": false
     },
-    "evidence_quote": "Prepared by: Department of Housing and Urban Development Scranton Special Recovery Office",
+    "evidence_quote": "Chairman of the Housing Committee, Joseph E.G. Grottenthaler",
     "source_pages": [
-      1
+      89,
+      91,
+      93,
+      95
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
-      "Q3": "no",
+      "Q3": "yes",
       "Q4": "n/a",
       "Q5": "no",
       "Q6a": "n/a",
@@ -278,24 +453,25 @@
       "Q8": "n/a",
       "Q9": "n/a",
       "Q10": "yes",
-      "Q11": "n/a"
+      "Q11": "no"
     },
-    "composite": 0.85,
+    "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
-    "failure_tag": "T04_undefined_acronym",
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
     "bucket": "key_people",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "PASS_WITH_NOTE",
+    "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 1.0,
-      "s_critic": 0.7,
+      "s_critic": 1.0,
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
@@ -306,22 +482,38 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 1,
+      "matched_page": 95,
       "normalized_match_span": [
-        1,
-        249,
-        337
+        95,
+        969,
+        1027
       ],
       "pages_searched": [
-        1,
-        2,
-        3
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
       ],
       "numeric_ok": null,
       "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": false,
@@ -332,23 +524,34 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The preparer is identified only by the initials 'CEW' with no expansion anywhere in the cited pages. The organization and role are well-supported by the 'Prepared by:' block on page 1. Q10: the document is dated October 1973, predating the 1978 CEQ regulations, but cooperating_agencies is empty so the pre-1978 schema issue does not apply here.",
+    "note": "Document is pre-1978 (June 1973 hearing noted on p.89), but cooperating_agencies is correctly left empty. All consulted_entities quotes verify against cited pages. Grottenthaler is identified with a formal committee title ('Chairman of the Housing Committee') and no private-individual stance issue arises. FIA acronym is expanded within the evidence quote itself.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        1
+        89,
+        91,
+        93,
+        95
       ],
       "pages_included": [
-        1,
-        2,
-        3
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
       ],
       "pages_omitted": [],
       "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 4062
+      "n_chars": 15691
     }
   },
   "lead_agency": {
@@ -415,6 +618,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -454,7 +659,7 @@
         {
           "name": "Penn-Susquehanna Urban Renewal Project",
           "admin_hierarchy": {
-            "poi": "Penn-Susquehanna Urban Renewal Project",
+            "poi": null,
             "neighborhood": null,
             "city": "Harrisburg",
             "county": "Dauphin County",
@@ -464,9 +669,72 @@
           "role": "primary",
           "evidence": [
             {
-              "quote": "The subject of this statement is a proposed conventional urban renewal program (as previously described in part I) located in the city of Harrisburg, Pennsylvania. The Department of Housing and Urban Development has designated it as Disaster Project R-634(c). Its official name is the Penn-Susquehanna Urban Renewal Project",
+              "quote": "The project lies within the corporate limits of the city of Harrisburg, Pennsylvania.",
               "source_pages": [
-                "12"
+                "17"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Neighborhood #1",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": "Neighborhood #1",
+            "city": "Harrisburg",
+            "county": null,
+            "state": "Pennsylvania",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "This neighborhood extends through the project and is identified by its predominant land use characteristics -- professional/business.",
+              "source_pages": [
+                "20"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Neighborhood #2",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": "Neighborhood #2",
+            "city": "Harrisburg",
+            "county": null,
+            "state": "Pennsylvania",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "Neighborhood #2 developed from an older, upper-middle and middle income residential area.",
+              "source_pages": [
+                "21"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Neighborhood #3",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": "Neighborhood #3",
+            "city": "Harrisburg",
+            "county": null,
+            "state": "Pennsylvania",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "Neighborhood #3 is the \"heart\" neighborhood of the project. It contains the largest number of residential properties.",
+              "source_pages": [
+                "21"
               ],
               "quote_verified": true
             }
@@ -475,7 +743,7 @@
         {
           "name": "Hamilton Neighborhood Development Program",
           "admin_hierarchy": {
-            "poi": "Hamilton Neighborhood Development Program (NDP)",
+            "poi": "Hamilton Neighborhood Development Program",
             "neighborhood": null,
             "city": "Harrisburg",
             "county": null,
@@ -632,7 +900,7 @@
           "role": "reference",
           "evidence": [
             {
-              "quote": "the Harrisburg-York Airport located 4 miles due south of Harrisburg in York County, Pennsylvania",
+              "quote": "the Harrisburg-York Airport located 4 miles due south of Harrisburg in York County, Pennsylvania.",
               "source_pages": [
                 "17"
               ],
@@ -641,7 +909,7 @@
           ]
         }
       ],
-      "is_multi_site": false,
+      "is_multi_site": true,
       "geocoded": [
         {
           "lat": 40.266311,
@@ -674,17 +942,114 @@
           "failed_containment_checks": [],
           "site_name": "Penn-Susquehanna Urban Renewal Project",
           "role": "primary"
+        },
+        {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": [],
+          "site_name": "Neighborhood #1",
+          "role": "primary"
+        },
+        {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": [],
+          "site_name": "Neighborhood #2",
+          "role": "primary"
+        },
+        {
+          "lat": 40.266311,
+          "lon": -76.886112,
+          "bbox": [
+            -76.92449,
+            40.237859,
+            -76.836858,
+            40.326291
+          ],
+          "source": "nominatim",
+          "confidence": 0.756,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Harrisburg",
+            "county": "Dauphin County",
+            "state": "Pennsylvania",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Harrisburg, Pennsylvania",
+          "matched_name": "Harrisburg, Dauphin County, Pennsylvania, United States",
+          "bbox_synthetic": false,
+          "importance": 0.613,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": [],
+          "site_name": "Neighborhood #3",
+          "role": "primary"
         }
       ],
       "scope": "site",
-      "textual_location": "Harrisburg, Pennsylvania",
+      "textual_location": "Tri-County Regional Area",
       "corridor": false
     },
-    "evidence_quote": "The subject of this statement is a proposed conventional urban renewal program (as previously described in part I) located in the city of Harrisburg, Pennsylvania. The Department of Housing and Urban Development has designated it as Disaster Project R-634(c). Its official name is the Penn-Susquehanna Urban Renewal Project",
+    "evidence_quote": "The project lies within the corporate limits of the city of Harrisburg, Pennsylvania.",
     "source_pages": [
-      12,
       17,
-      18
+      18,
+      20,
+      21
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -713,6 +1078,7 @@
     "verdict_before_override": null,
     "gate_reasons": [
       "reduced_geocoder_stack",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -728,32 +1094,36 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 12,
+      "matched_page": 17,
       "normalized_match_span": [
-        12,
-        33,
-        350
+        17,
+        25,
+        108
       ],
       "pages_searched": [
-        10,
-        11,
-        12,
-        13,
-        14,
         15,
         16,
         17,
         18,
         19,
-        20
+        20,
+        21,
+        22,
+        23
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "634"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 12,
+      "n_exact_page": 12,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": false,
@@ -764,85 +1134,84 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The primary site is the Penn-Susquehanna Urban Renewal Project, a specific project area within Harrisburg described as approximately 103.9 acres along the east bank of the Susquehanna River. The geocode resolves only to the city of Harrisburg (city-level), which is coarser than the document's actual scope \u2014 a specific project boundary within the city. A more precise geocode (e.g., the project boun",
+    "note": "The document clearly defines a specific project footprint: an elongated rectangle of approximately 103.9 acres, roughly 5,000 feet by 1,000 feet, located in the westernmost part of Harrisburg along the east bank of the Susquehanna River, one mile northwest of the CBD. All four geocoded entries resolve only to the city of Harrisburg (city-level centroid), which is too coarse for this well-defined s",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        12,
         17,
-        18
+        18,
+        20,
+        21
       ],
       "pages_included": [
-        10,
-        11,
-        12,
-        13,
-        14,
         15,
         16,
         17,
         18,
         19,
-        20
+        20,
+        21,
+        22,
+        23
       ],
       "pages_omitted": [],
       "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 19168
+      "n_chars": 15868
     }
   },
   "summary.affected_community": {
-    "extracted_value": "The project sits on the east bank of the Susquehanna River, about a mile northwest of downtown Harrisburg, a city of 68,061 (1970) that is Pennsylvania's capital. About 3,600 permanent residents live in the project area, plus roughly 1,500 workday users; while Harrisburg as a whole is 30.7% non-white, the project area itself is only about 4% non-white, with those 65 families concentrated in neighborhood #3 along Green and Penn Streets (the surrounding census tract, which extends beyond the project boundary, is 25% non-white). The area contains three sub-neighborhoods \u2014 a professional/business strip along Front Street that includes the Governor's Mansion, an older mixed neighborhood with many elderly white residents who live there partly because they can walk 12\u201315 blocks to downtown shopping, and a dense residential row-house area with the worst flood damage. Under the plan, 49 individual residents from 110 residences and 9 businesses (employing 44 people) would be relocated; 14.9% of Harrisburg families live below the poverty line compared with 6.6% in the surrounding metro area.",
+    "extracted_value": "The project sits in the westernmost part of Harrisburg (population 68,061 in 1970), one mile northwest of the downtown center, with about 3,600 permanent residents within its boundary. The neighborhood is predominantly white working- and middle-class, with only about 65 non-white families (around 4% of residents) concentrated along Green and Penn Streets in the northeastern section \u2014 though the city as a whole is 30.7% non-white and 14.9% of city families fall below the poverty line. Cameron Elementary School (grades K\u20134) sits immediately adjacent to the project at Muench and Green Streets. The plan will displace 49 individual residents and require 9 businesses (employing about 44 people) to relocate, with twelve families already displaced into public or emergency housing from the flood itself. A Project Area Committee representing project residents held one meeting that drew more than 300 attendees.",
     "evidence_quote": "Approximately 3,600 persons classed under (1) above, live within the project area",
     "source_pages": [
-      17,
-      22,
       34,
+      36,
       37,
+      41,
       48,
       50,
-      73,
-      112,
-      113
+      51,
+      71,
+      73
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "no",
+      "Q2": "yes",
       "Q3": "n/a",
-      "Q4": "no",
+      "Q4": "yes",
       "Q5": "no",
-      "Q6a": "n/a",
+      "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "yes",
       "Q9": "n/a"
     },
-    "composite": 0.4,
+    "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T02_numeric_hallucination",
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
     "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
-      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
+      "s_quote": 1.0,
+      "s_critic": 1.0,
       "s_source": null,
-      "s_citation": 0.933333,
+      "s_citation": 1.0,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
-    "quote_verdict": "mixed",
+    "quote_verdict": "yes",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
@@ -854,16 +1223,6 @@
         2090
       ],
       "pages_searched": [
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
         32,
         33,
         34,
@@ -872,6 +1231,10 @@
         37,
         38,
         39,
+        40,
+        41,
+        42,
+        43,
         46,
         47,
         48,
@@ -879,17 +1242,14 @@
         50,
         51,
         52,
+        53,
+        69,
+        70,
         71,
         72,
         73,
         74,
-        75,
-        110,
-        111,
-        112,
-        113,
-        114,
-        115
+        75
       ],
       "numeric_ok": true,
       "quote_numbers": [
@@ -899,6 +1259,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 11,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -909,33 +1277,35 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The value states '49 individual residents from 110 residences and 9 businesses (employing 44 people) would be relocated.' Page 71 says '49 individual residents' will be relocated, and page 73 says 'Nine business properties will be acquired' with 'temporary loss of employment to some 44 individuals.' However, the '110 residences' figure is not supported: page 113 (a comment letter) says 'the projec",
+    "note": "All figures verify against cited pages: population 68,061 (p.37), 3,600 residents (p.48), 65 non-white families/4% (p.50), 30.7% non-white (p.36-37), 14.9% poverty (p.34), Cameron Elementary K-4 at Muench and Green (p.37), 49 individuals and 9 businesses/44 employees (p.71, 73), twelve families displaced (p.41), and P.A.C. meeting with 300+ attendees (p.51).; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
-        17,
-        22,
         34,
+        36,
         37,
+        41,
         48,
         50,
-        73,
-        112,
-        113
+        51,
+        71,
+        73
       ],
       "pages_included": [
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
         32,
         33,
         34,
@@ -944,6 +1314,10 @@
         37,
         38,
         39,
+        40,
+        41,
+        42,
+        43,
         46,
         47,
         48,
@@ -951,39 +1325,35 @@
         50,
         51,
         52,
+        53,
+        69,
+        70,
         71,
         72,
         73,
         74,
-        75,
-        110,
-        111,
-        112,
-        113,
-        114,
-        115
+        75
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 74328
+      "n_chars": 63116
     }
   },
   "summary.alternatives_overview": {
-    "extracted_value": "The Environmental Impact Statement (EIS) considers three alternatives to the proposed urban renewal project. 'No public action' would avoid the project's negatives but also forgo flood victim relocation aid and blight arrestment; it was rejected on a trade-off basis. 'More flood control' included six sub-options studied by the Army Corps of Engineers \u2014 a wall or levee along the full length of Front Street, upstream impoundments, channel improvements, obstruction removal, diverting the river north of the city, and floodways alongside the river; the Corps' preferred Scheme C (the wall/levee) was rejected because first costs ranged from $20 million (to protect against a 100-year flood, meaning a flood with a 1% annual chance) to $28.5 million (to protect against the 1972 flood of record), annual costs outweighed benefits by more than 5-to-1, and a five-mile wall would block views of the river. 'Radical clearance and demolition in the flood plain' was rejected as economically astronomical and socially devastating \u2014 it would 'gut' the heart of the city. U.S. Environmental Protection Agency (EPA) separately suggested tailoring land uses and building requirements to different flood probabilities (10-, 50-, 100-year, and record floods) rather than treating the flood plain as uniformly dangerous.",
-    "evidence_quote": "the total first costs are extremely high, ranging from $20 million for the 100- year flood $28.5 million for the flood of record, the 1972 Flood",
+    "extracted_value": "The document evaluates three alternatives to the proposed project. The first is 'no public action' \u2014 doing nothing, which would avoid construction harms but would forfeit flood-relief aid, rehabilitation funding, and flood-plain management measures. The second is 'more flood control,' specifically a concrete wall and earth levee along Front Street (Scheme C) priced by the Army Corps of Engineers at $20 million for 100-year flood protection and $28.5 million for protection against a flood of the 1972 magnitude; it was rejected because annual costs would outweigh annual benefits by more than five to one, and because a five-mile wall would block river views. The third is 'radical clearance and demolition in the flood plain area' \u2014 total clearance \u2014 which the document dismisses as economically, culturally, and socially more devastating than another flood several times greater than the flood of record.",
+    "evidence_quote": "ranging from $20 million for the 100- year flood $28.5 million for the flood of record, the 1972 Flood. Moreover, the annual costs outweigh the expected annual benefits by a ratio of more than five to one. These economic factors, coupled with the environmental disadvantage of a five-mile-long wall which would block the view of the River",
     "source_pages": [
       3,
       84,
       85,
-      86,
-      101
+      86
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "yes",
-      "Q3": "yes",
+      "Q3": "n/a",
       "Q4": "yes",
       "Q5": "no",
       "Q6a": "yes",
@@ -995,7 +1365,7 @@
     "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
@@ -1003,6 +1373,7 @@
     "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -1011,7 +1382,7 @@
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
     "quote_verdict": "yes",
     "quote_check": {
@@ -1021,8 +1392,8 @@
       "matched_page": 85,
       "normalized_match_span": [
         85,
-        1348,
-        1487
+        1389,
+        1719
       ],
       "pages_searched": [
         1,
@@ -1036,12 +1407,7 @@
         85,
         86,
         87,
-        88,
-        99,
-        100,
-        101,
-        102,
-        103
+        88
       ],
       "numeric_ok": true,
       "quote_numbers": [
@@ -1053,6 +1419,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1063,7 +1437,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All three alternatives (No Public Action, More Flood Control with six sub-options, Radical Clearance) are present on pp. 84-86. Scheme C cost figures ($20M/$28.5M), 5-to-1 benefit ratio, and five-mile wall view-blocking rationale all verify on p. 85. EPA's suggestion regarding 10/50/100/record-year flood tailoring verifies on p. 101. 'Gut the heart of the City' verifies on p. 86. Acronyms EIS and ",
+    "note": "All three alternatives (no public action, more flood control/Scheme C, radical clearance) are present on pages 3, 84-86. Figures $20 million for 100-year flood and $28.5 million for 1972 flood of record verify. The 'more than five to one' ratio and 'five-mile-long wall which would block the view' both verify. No preferred alternative is designated in the extracted value, consistent with the docume",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -1072,8 +1446,7 @@
         3,
         84,
         85,
-        86,
-        101
+        86
       ],
       "pages_included": [
         1,
@@ -1087,423 +1460,26 @@
         85,
         86,
         87,
-        88,
-        99,
-        100,
-        101,
-        102,
-        103
+        88
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 23282
+      "n_chars": 16875
     }
   },
   "summary.environmental_impact": {
-    "extracted_value": "Reviewers found no major adverse environmental effects that would block approval. Identified minor negative effects include small irreversible use of natural resources, slight air and water pollution from construction and demolition (offset by watering during demolition and pollution controls on equipment), some loss of local tax base from public acquisition, inconvenience to residents during relocation, and short-term impacts on noise and soil erosion. Effects on geology, groundwater, river ecology, animal life, and soils are expected to be slight, though groundwater in carbonate bedrock areas could produce short-lived surface subsidence as levels return to normal after the 1972 flood, and new project lighting would draw about 70 kilowatts per day (roughly the power needs of two homes). The primary major negative impact is that resources committed to rehabilitating buildings inside the unprotected 100-year flood plain (the area with a 1% annual chance of flooding) would be 'irrevocably lost' if the area floods again; new construction would be protected because the flood plain ordinance requires first floors at least one foot above the 100-year flood elevation, bans residential basements in the flood plain, and requires buildings, tanks, and ducts to be anchored to prevent flotation. Federally-backed flood insurance is available (up to $17,500 for single dwellings, $30,000 for other structures, $5,000 contents). Existing conditions the project must work within include combined storm-and-sanitary sewers that overflow into the Susquehanna during heavy rain, a sewage treatment plant put out of service for six weeks by the 1972 flood (with three deaths at the Ninth and Market lift station), and eleven industrial air pollution sources in the city. U.S. Environmental Protection Agency (EPA) and Interior warn that increased upstream urbanization may have raised actual flood probabilities beyond historical estimates.",
-    "evidence_quote": "The additional lights will require approximately 70 kilowatts per day",
+    "extracted_value": "The single largest unavoidable negative impact is that rehabilitated properties remaining within the unprotected 100-year flood plain \u2014 the area statistically likely to flood at least once a century \u2014 could be severely damaged or destroyed if the Susquehanna River floods again, putting federally committed resources at risk. During construction, phased over two to five years, the project will cause minor, short-term increases in noise, dust, air pollution, soil erosion, and water pollution. The project will permanently remove 119 structures from the tax rolls, reducing the city tax base, and consume materials including copper, steel, lumber, and energy that cannot be recovered. Reviewers also urged coordination with the Pennsylvania Historical and Museum Commission on historic and archaeological sites under Section 106 of the National Historic Preservation Act of 1966 (a federal law requiring agencies to consider effects on historic properties before approving projects), and reduction of construction-related siltation harming fish and wildlife. Proposed building-code amendments require residential first floors to be built at least one foot above the 100-year flood elevation and prohibit basements in residential structures.",
+    "evidence_quote": "Adverse effects, due to project construction in the execution period, will increase noise levels, air pollution levels, soil erosion, and water pollution, to some minor degree.",
     "source_pages": [
       3,
-      37,
-      42,
-      43,
-      63,
-      64,
-      66,
+      77,
       78,
-      82,
-      101,
-      138
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes",
-      "Q9": "yes",
-      "Q10": "yes"
-    },
-    "composite": 0.75,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
-    "failure_tag": null,
-    "bucket": "summary_numeric",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "PASS",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 1.0,
-      "s_source": null,
-      "s_citation": 0.941176,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 66,
-      "normalized_match_span": [
-        66,
-        2346,
-        2415
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43,
-        44,
-        45,
-        61,
-        62,
-        63,
-        64,
-        65,
-        66,
-        67,
-        68,
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        82,
-        83,
-        84,
-        99,
-        100,
-        101,
-        102,
-        103,
-        136,
-        137,
-        138,
-        139,
-        140
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "70"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 3
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "All major claims verified against cited pages: minor negative effects list (p.3), watering/pollution controls (p.66), carbonate bedrock subsidence quote (p.64), 70 kW/day and two-home comparison (pp.66-67), irrevocably lost resources in flood plain (p.78), flood plain ordinance requirements including one foot above 100-year flood, no residential basements, anchoring (p.138), flood insurance amount",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        3,
-        37,
-        42,
-        43,
-        63,
-        64,
-        66,
-        78,
-        82,
-        101,
-        138
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        35,
-        36,
-        37,
-        38,
-        39,
-        40,
-        41,
-        42,
-        43,
-        44,
-        45,
-        61,
-        62,
-        63,
-        64,
-        65,
-        66,
-        67,
-        68,
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        82,
-        83,
-        84,
-        99,
-        100,
-        101,
-        102,
-        103,
-        136,
-        137,
-        138,
-        139,
-        140
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 74469
-    }
-  },
-  "summary.overview": {
-    "extracted_value": "This is a federal urban renewal plan to help Harrisburg, Pennsylvania recover from Tropical Storm Agnes, which in June 1972 crested the Susquehanna River 15 feet above flood level and flooded a 103.9-acre riverside neighborhood of about 1,002 buildings and 3,600 residents. Over five years and $5.57 million (including $4.11 million in federal Housing and Urban Development (HUD) funds), the Harrisburg Redevelopment Authority would demolish 119 structures, rehabilitate 565 buildings to code, add about 400 new dwelling units (at least 51% for low- and moderate-income households), reduce residential density in the flood plain, and require the city to adopt an ordinance forcing new construction to be elevated or floodproofed. The document considers three alternatives \u2014 no public action, more flood control (including a five-mile-long wall along Front Street that the Army Corps of Engineers rejected because costs of $20\u201328.5 million outweighed benefits by more than 5-to-1 and would block views of the river), and radical clearance of the flood plain (rejected as economically and socially devastating). Reviewers found no major adverse environmental effects, only minor short-term construction-related pollution, some tax base loss, and the risk that money spent rehabilitating buildings inside the 100-year flood plain would be 'irrevocably lost' if the area floods again. Ten federal, state, local, and citizen reviewers commented; none recommended disapproval, though U.S. Environmental Protection Agency (EPA), the Department of the Interior, and PennDOT asked for finer flood-probability mapping, completion of historic-preservation review, and correction of factual errors.",
-    "evidence_quote": "On June 24th the Susquehanna River reached flood crest at 15 feet above flood level at Harrisburg and completely inundated the project area which lies within the 100-year flood plain",
-    "source_pages": [
-      2,
-      3,
-      12,
-      13,
-      52,
-      55,
-      78,
-      85,
-      86,
-      91,
+      79,
+      88,
       104,
-      113
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "n/a",
-      "Q6b": "yes",
-      "Q7": "no",
-      "Q8": "yes"
-    },
-    "composite": 0.4,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T03_outside_text_fabrication",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "sonnet",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 0.944444,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 12,
-      "normalized_match_span": [
-        12,
-        1514,
-        1696
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        50,
-        51,
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        76,
-        77,
-        78,
-        79,
-        80,
-        83,
-        84,
-        85,
-        86,
-        87,
-        88,
-        89,
-        90,
-        91,
-        92,
-        93,
-        102,
-        103,
-        104,
-        105,
-        106,
-        111,
-        112,
-        113,
-        114,
-        115
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "24",
-        "15",
-        "100"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The claim '3,600 residents' cannot be verified from the cited pages. Page 14 contains population data but the OCR is too damaged to read the actual figures ('# 2.44', '2 mm 2 2.3'). No substring matching '3,600' or '3600' appears in the cited pages. All other claims verify against the cited pages.",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        2,
-        3,
-        12,
-        13,
-        52,
-        55,
-        78,
-        85,
-        86,
-        91,
-        104,
-        113
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        50,
-        51,
-        52,
-        53,
-        54,
-        55,
-        56,
-        57,
-        76,
-        77,
-        78,
-        79,
-        80,
-        83,
-        84,
-        85,
-        86,
-        87,
-        88,
-        89,
-        90,
-        91,
-        92,
-        93,
-        102,
-        103,
-        104,
-        105,
-        106,
-        111,
-        112,
-        113,
-        114,
-        115
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 75473
-    }
-  },
-  "summary.project_description": {
-    "extracted_value": "The Penn-Susquehanna Urban Renewal Project (Housing and Urban Development (HUD) Project No. PA-R-634C) is a federally funded plan to help Harrisburg, Pennsylvania recover from Tropical Storm Agnes flooding of June 1972, which crested the Susquehanna River 15 feet above flood level and inundated the 103.9-acre project area (about 5,000 by 1,000 feet along the river) containing about 1,002 buildings and 3,600 residents. Over a five-year execution with a total budget of $5,571,643 ($4,110,484 in federal funds), the Harrisburg Redevelopment Authority would demolish 119 structures, rehabilitate 565 buildings to code, add about 400 new dwelling units (at least 51% for low- and moderate-income households, at least 20% for low-income households), reduce residential density east of Second Street, add parks, open space and off-street parking, rebuild streets and utilities, and require the city to adopt a flood plain ordinance mandating that new construction be elevated or floodproofed. The three stated goals are to reduce future flood damage, repair storm damage to public and private property, and generally upgrade neighborhood services, parking, utilities, and open space.",
-    "evidence_quote": "And has now been approved with a budget of $5,571,643 (approved June 29,1973). The Federal contribution will amount to $4,110,84.",
-    "source_pages": [
-      2,
-      3,
-      12,
-      13,
-      52,
-      55,
-      113
+      105,
+      138
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -1516,40 +1492,222 @@
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "no",
-      "Q9": "n/a"
+      "Q9": "yes",
+      "Q10": "yes"
     },
-    "composite": 0.4,
+    "composite": 0.65,
     "applied_tau": 1.0,
     "gated_to_human": true,
     "gate_reason": "critic_verdict",
     "failure_tag": "T02_numeric_hallucination",
-    "bucket": "summary_narrative",
+    "bucket": "summary_numeric",
     "artifact_stage": "v1",
     "judge_model": "opus",
     "critic_verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "gate_reasons": [
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 0.5,
+      "s_quote": 1.0,
       "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 0.833333,
+      "s_citation": 1.0,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
-    "quote_verdict": "mixed",
+    "quote_verdict": "yes",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 13,
+      "matched_page": 79,
       "normalized_match_span": [
-        13,
-        0,
-        123
+        79,
+        130,
+        299
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        86,
+        87,
+        88,
+        89,
+        90,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 8,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple numeric/factual problems: (1) The value states construction is 'phased over two to five years'; page 87 says 'phasing of activities over a two to three year period' (not two to five). (2) The value claims the project will 'permanently remove 119 structures from the tax rolls'; no such figure (119) appears on the cited pages \u2014 page 81 only notes '9 of the properties to be acquired are in a; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        77,
+        78,
+        79,
+        88,
+        104,
+        105,
+        138
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        86,
+        87,
+        88,
+        89,
+        90,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        136,
+        137,
+        138,
+        139,
+        140
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 43312
+    }
+  },
+  "summary.overview": {
+    "extracted_value": "The U.S. Department of Housing and Urban Development is deciding whether to give final approval and $4,110,484 in federal funding, over five years, to the Penn-Susquehanna Urban Renewal Project \u2014 a roughly 103.9-acre flood-recovery redevelopment along the east bank of the Susquehanna River in Harrisburg, Pennsylvania, damaged by Tropical Storm Agnes in June 1972. The plan would rehabilitate 565 buildings, demolish 119 structures, add parks and parking, and impose new flood-plain building rules on about 3,600 residents, including 65 non-white families concentrated along Green and Penn Streets and students at the adjacent Cameron Elementary School. The document considered three alternatives \u2014 no public action, more flood control (a $20\u2013$28.5 million concrete wall and earth levee rejected because annual costs exceeded benefits by more than five to one), and total flood-plain clearance (dismissed as devastating to the city). The main unavoidable negative impact is that rehabilitated buildings remaining in the unprotected 100-year flood plain could be destroyed by a future flood, alongside minor short-term construction noise, dust, and pollution. Ten federal, state, and local agencies and a local housing committee chair submitted comments, none recommending disapproval; a Project Area Committee drew more than 300 residents to one meeting.",
+    "evidence_quote": "The project is being considered for final approval and funding by the Department of Housing and Urban Development (HUD) in an effort to offset the damage caused by Tropical Storm Agnes.",
+    "source_pages": [
+      2,
+      3,
+      12,
+      18,
+      37,
+      48,
+      50,
+      51,
+      53,
+      55,
+      78,
+      79,
+      85,
+      86
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 12,
+      "normalized_match_span": [
+        12,
+        425,
+        607
       ],
       "pages_searched": [
         1,
@@ -1562,7 +1720,20 @@
         12,
         13,
         14,
-        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        35,
+        36,
+        37,
+        38,
+        39,
+        46,
+        47,
+        48,
+        49,
         50,
         51,
         52,
@@ -1571,22 +1742,32 @@
         55,
         56,
         57,
-        111,
-        112,
-        113,
-        114,
-        115
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "5571643",
-        "29197",
-        "4110",
-        "84"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 17,
+      "n_located": 17,
+      "n_exact_page": 17,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1597,7 +1778,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Multiple numeric problems. (1) The value claims '565 buildings to be rehabilitated' \u2014 this matches p.55. (2) The value claims '119 structures' will be demolished \u2014 p.53 confirms '119 of the 1,002 structures... will have been cleared'. However, p.13 lists '119' as the number of Commercial nonresidential buildings in the area, not the demolition count; that reading is fine since p.53 supports 119 cl",
+    "note": "All key claims verify against cited pages. '$4,110,484' matches page 2 ('4,110,484 cver a five year period'); '103.9 acres' matches page 13 ('Total Project Area 103.9 acres'); '565 buildings' for rehabilitation matches page 55 ('all of the 565 buildings designated for rehabilitation'); '119 structures' demolished matches page 53 ('119 of the 1,002 structures ... will have been cleared'); '65 non-w",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -1606,10 +1787,17 @@
         2,
         3,
         12,
-        13,
-        52,
+        18,
+        37,
+        48,
+        50,
+        51,
+        53,
         55,
-        113
+        78,
+        79,
+        85,
+        86
       ],
       "pages_included": [
         1,
@@ -1622,7 +1810,20 @@
         12,
         13,
         14,
-        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        35,
+        36,
+        37,
+        38,
+        39,
+        46,
+        47,
+        48,
+        49,
         50,
         51,
         52,
@@ -1631,43 +1832,189 @@
         55,
         56,
         57,
-        111,
-        112,
-        113,
-        114,
-        115
+        76,
+        77,
+        78,
+        79,
+        80,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ],
+      "pages_omitted": [
+        81
+      ],
+      "window_mode": "clustered",
+      "truncated": true,
+      "n_chars": 79200
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The U.S. Department of Housing and Urban Development, through its Scranton Special Recovery Office, is deciding whether to give final approval and funding to the Penn-Susquehanna Urban Renewal Project \u2014 a roughly 103.9-acre area in Harrisburg, Pennsylvania, running approximately 5,000 feet along the east bank of the Susquehanna River. The project is a direct response to Tropical Storm Agnes in June 1972, which flooded the project area to 15 feet above flood level and caused over $1 billion in property damage across Pennsylvania. Using a $4,110,484 federal capital grant over five years, the Harrisburg Redevelopment Authority would rehabilitate 565 buildings, demolish 119 structures, add off-street parking and site improvements, and adopt flood-plain ordinances intended to reduce future flood losses.",
+    "evidence_quote": "The project is being considered for final approval and funding by the Department of Housing and Urban Development (HUD) in an effort to offset the damage caused by Tropical Storm Agnes.",
+    "source_pages": [
+      2,
+      12,
+      18,
+      53,
+      55
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 12,
+      "normalized_match_span": [
+        12,
+        425,
+        607
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 7,
+      "n_located": 7,
+      "n_exact_page": 7,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verify: 103.9-acre area (p.13, 18), ~5,000 feet along east bank of Susquehanna (p.17, 18), Tropical Storm Agnes June 1972 (p.12), 15 feet above flood level (p.12), over $1 billion in property damage in Pennsylvania (p.12), $4,110,484 federal capital grant (p.2, 13), five-year period (p.2), 565 buildings rehabilitated (p.55), 119 structures cleared (p.53), off-street parking and site imp",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        2,
+        12,
+        18,
+        53,
+        55
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 41199
+      "n_chars": 36610
     }
   },
   "summary.public_response": {
-    "extracted_value": "Written comments came from ten federal, state, local, and citizen sources, including the U.S. U.S. Environmental Protection Agency (EPA), the Army Corps of Engineers, the Department of the Interior, HEW, the Pennsylvania Governor's Office and Department of Environmental Resources, PennDOT, the Tri-County Regional Planning Commission, the Council for Human Services, a Presbyterian Synod housing committee, and the chairman of the local Housing Committee; none recommended disapproval on environmental grounds. Citizen participation ran through a Project Area Committee (PAC) formed during the Survey and Planning stage, whose second meeting drew more than 300 project residents, plus a public hearing on June 11, 1973. EPA classified the statement as 'LO-2' (lack of objections, more detail needed) and asked for finer flood-probability mapping (10-, 50-, 100-year) not treating the flood plain as homogenous; Housing and Urban Development (HUD) replied that a Federal Insurance Administration study due May 1974 would provide it. The Corps of Engineers corrected an error about its role in establishing flood areas; Interior asked about historic preservation coordination under Section 106 of the National Historic Preservation Act (which requires federal agencies to consider effects on historic properties), wildlife impacts, siltation control, and further measures to reduce loss in the 100-year flood plain. PennDOT disagreed with framing the project purely as Agnes recovery, arguing the neighborhood was already blighted, and flagged factual errors (for example, a table of PP&L electricity generation sources adds to 104%). The Council for Human Services expected some 'discomfort due to dislocation and move out of less than 100 families,' and the Synod housing committee argued that housing barriers are sales appeal, credit, and neighborhood uncertainty rather than absolute shortage. The Housing Committee chair called for 'massive help' from federal and state sources for housing.",
-    "evidence_quote": "Some expected discomfort due to dislocation and move out of less than 100 families",
+    "extracted_value": "Ten federal, state, and local agencies as well as the chair of a local housing committee submitted written comments, including the U.S. Environmental Protection Agency (EPA), the Army Corps of Engineers, the Department of the Interior, the Pennsylvania Department of Environmental Resources, the Tri-County Regional Planning Commission, and the Pennsylvania Department of Transportation. None of the responding agencies recommended disapproval on environmental grounds. The EPA rated the statements in category LO-2, indicating general lack of objections but a need for more detailed information, and asked for flood-plain maps keyed to 10-, 50-, and 100-year and record flood events. The Department of the Interior asked each project to document steps taken to minimize new incompatible flood-plain development and to coordinate with the Pennsylvania Historical and Museum Commission regarding historic sites. The Pennsylvania Department of Transportation flagged specific errors in the draft and argued that displacing only 49 residents while adding roughly 400 new dwelling units represents a significant population increase whose socioeconomic impact was not evaluated. A Project Area Committee was established during the planning stage and one meeting drew more than 300 project residents; the latest public hearing was held on June 11, 1973.",
+    "evidence_quote": "We are reporting these reviews in EPA reference category LO-2; this indicates our general lack of objections to the projects, as described, and the need for more detailed information",
     "source_pages": [
       3,
       4,
       51,
       89,
       91,
-      95,
       100,
       104,
-      105,
-      108,
-      110,
-      111,
-      112
+      113
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "no",
+      "Q2": "yes",
       "Q3": "yes",
-      "Q4": "no",
-      "Q5": "yes",
+      "Q4": "yes",
+      "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
@@ -1675,39 +2022,38 @@
       "Q9": "yes",
       "Q10": "n/a"
     },
-    "composite": 0.25,
+    "composite": 0.75,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "policy_private_individual",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
     "judge_model": "opus",
-    "critic_verdict": "HUMAN_REVIEW",
-    "verdict_before_override": "HUMAN_REVIEW",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
     "gate_reasons": [
-      "policy_private_individual",
-      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 0.5,
-      "s_critic": 0.0,
+      "s_critic": 1.0,
       "s_source": null,
       "s_citation": 0.888889,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
     "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 108,
+      "matched_page": 100,
       "normalized_match_span": [
-        108,
-        1014,
-        1096
+        100,
+        688,
+        867
       ],
       "pages_searched": [
         1,
@@ -1728,10 +2074,6 @@
         91,
         92,
         93,
-        94,
-        95,
-        96,
-        97,
         98,
         99,
         100,
@@ -1741,22 +2083,27 @@
         104,
         105,
         106,
-        107,
-        108,
-        109,
-        110,
         111,
         112,
         113,
-        114
+        114,
+        115
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "100"
+        "2"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 8,
+      "n_exact_page": 8,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1765,11 +2112,9 @@
       "tau_deployed_infinite": false,
       "N_wrong_docs": 5
     },
-    "critic_overrides": [
-      "policy_private_individual"
-    ],
+    "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Q5 triggers HUMAN_REVIEW: the value attributes stances to named individuals \u2014 Joseph E.G. Grottenthaler is identified as 'Chairman of local Housing Committee' (a non-private role, OK), but the Presbyterian Synod housing committee comments are attributed to Grottenthaler as chairman writing on behalf of the committee; the letter on p.110 is signed by Grottenthaler as 'Chairman of the Housing Commit; policy_private_individual; rubric_Q5_private_individual_stance",
+    "note": "Claims verify against cited pages: ten commenters listed on p.4 (including Grottenthaler as Chairman of local Housing Committee), EPA LO-2 rating and flood-plain map request on pp.100-101, Interior's requests on pp.104-105, PennDOT's comments on pp.111-113 including the 49 residents/400 new dwelling units figure, PAC meeting of 300+ residents on p.51, and June 11, 1973 public hearing on p.89.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -1780,14 +2125,9 @@
         51,
         89,
         91,
-        95,
         100,
         104,
-        105,
-        108,
-        110,
-        111,
-        112
+        113
       ],
       "pages_included": [
         1,
@@ -1808,10 +2148,6 @@
         91,
         92,
         93,
-        94,
-        95,
-        96,
-        97,
         98,
         99,
         100,
@@ -1821,64 +2157,61 @@
         104,
         105,
         106,
-        107,
-        108,
-        109,
-        110,
         111,
         112,
         113,
-        114
+        114,
+        115
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 60303
+      "n_chars": 49301
     }
   },
   "summary_of_interest": {
     "extracted_value": [
       {
-        "claim": "The Environmental Impact Statement (EIS)'s central choice is to rebuild inside a 100-year flood plain that has just flooded, and the document itself flags this as 'the primary major negative impact' \u2014 money spent rehabilitating 565 buildings will be 'irrevocably lost' if the area floods again.",
+        "claim": "Federal reviewers in the Department of the Interior raised a fundamental objection to the project's core premise, warning that rebuilding within the 100-year flood plain would 'ensure that we incur future flood losses' \u2014 directly questioning whether the rehabilitation strategy should proceed at all.",
         "salience_criterion": "contested",
-        "page": 78,
-        "evidence_quote": "if future flooding of the area occurs, a large part of the resources committed under the scheduled rehabilitation activity will be irrevocably lost. This is \"the primary major negative impact\"",
-        "why_notable": "The agency is knowingly committing federal funds to rehabilitate structures in a flood zone that just experienced a catastrophic flood, and names this contradiction as the project's principal environmental downside.",
+        "page": 105,
+        "evidence_quote": "we are concerned, in a broader sense, with the long range implications of rebuilding within the 100 year flood plains. To do so will ensure that we incur future flood losses.",
+        "why_notable": "A federal agency on the record stating the project will guarantee future flood losses is substantive disagreement with Housing and Urban Development (HUD)'s decision to rehabilitate rather than clear the flood plain.",
         "evidence": [
           {
-            "quote": "if future flooding of the area occurs, a large part of the resources committed under the scheduled rehabilitation activity will be irrevocably lost. This is \"the primary major negative impact\"",
+            "quote": "we are concerned, in a broader sense, with the long range implications of rebuilding within the 100 year flood plains. To do so will ensure that we incur future flood losses.",
             "source_pages": [
-              "78"
+              "105"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "U.S. Environmental Protection Agency (EPA) and Interior warn that upstream urbanization may have already made the historical 100-year flood probability an underestimate, undercutting the flood-plain elevation and floodproofing standard the project relies on.",
+        "claim": "The Pennsylvania Department of Transportation challenged the project's socioeconomic analysis as incomplete, noting that displacing only 49 residents while adding roughly 400 new dwelling units \u2014 a 25% increase over existing housing stock \u2014 represents a significant population change the Environmental Impact Statement (EIS) never evaluated.",
         "salience_criterion": "contested",
-        "page": 101,
-        "evidence_quote": "due to the increased urbanization of large portions of drainage basins, it is likely that the probabilities of flooding given portions of the flood plains have also increased",
-        "why_notable": "Reviewing agencies are telling Housing and Urban Development (HUD) that the flood risk baseline embedded in the project's core mitigation standard is likely obsolete, a substantive technical disagreement about whether the design will actually protect new construction.",
+        "page": 113,
+        "evidence_quote": "Since the project will displace only 49 individual residents from 110 residences, the redevelopment housing constitutes a significant increase in population.",
+        "why_notable": "A state agency identifying an unanalyzed 25% population increase on the same cited page is a substantive gap in the Environmental Impact Statement (EIS)'s socioeconomic review.",
         "evidence": [
           {
-            "quote": "due to the increased urbanization of large portions of drainage basins, it is likely that the probabilities of flooding given portions of the flood plains have also increased",
+            "quote": "Since the project will displace only 49 individual residents from 110 residences, the redevelopment housing constitutes a significant increase in population.",
             "source_pages": [
-              "101"
+              "113"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "The Army Corps of Engineers rejected its own preferred structural flood control alternative \u2014 a five-mile wall along Front Street \u2014 partly on aesthetic grounds, because it would block views of the Susquehanna River.",
-        "salience_criterion": "unusual_impact",
+        "claim": "The Army Corps of Engineers' rejected flood-wall alternative would have cost between $20 million and $28.5 million \u2014 roughly five to seven times the $4.1 million federal grant for the entire urban renewal project \u2014 with annual costs exceeding benefits by more than 5:1.",
+        "salience_criterion": "large_magnitude",
         "page": 85,
-        "evidence_quote": "the environmental disadvantage of a five-mile-long wall which would block the view of the River, caused this Scheme to be eliminated from consideration.",
-        "why_notable": "A scenic/viewshed impact was treated as decisive in eliminating a major engineered flood-control alternative, alongside a 5-to-1 unfavorable benefit-cost ratio.",
+        "evidence_quote": "the total first costs are extremely high, ranging from $20 million for the 100- year flood $28.5 million for the flood of record, the 1972 Flood",
+        "why_notable": "The cost of the rejected engineered flood-protection alternative dwarfs the actual project budget, illustrating why Housing and Urban Development (HUD) chose rehabilitation plus building codes over structural protection.",
         "evidence": [
           {
-            "quote": "the environmental disadvantage of a five-mile-long wall which would block the view of the River, caused this Scheme to be eliminated from consideration.",
+            "quote": "the total first costs are extremely high, ranging from $20 million for the 100- year flood $28.5 million for the flood of record, the 1972 Flood",
             "source_pages": [
               "85"
             ],
@@ -1887,95 +2220,94 @@
         ]
       },
       {
-        "claim": "PennDOT directly disputes the project's framing as disaster recovery, arguing the neighborhood was already blighted before Hurricane Agnes and that the storm is being used to justify a pre-existing urban renewal agenda.",
+        "claim": "The U.S. Environmental Protection Agency (EPA) flagged that historical flood-plain boundary estimates may be obsolete because upstream urbanization has increased flood probabilities \u2014 a critique that undermines the baseline risk assumption used throughout the Environmental Impact Statement (EIS).",
         "salience_criterion": "contested",
-        "page": 111,
-        "evidence_quote": "We disagree with the project's basic objective which is to eliminate or lessen the suffering and damage caused by the storm. The fact is that even before the big flood the Penn-Susquehanna neighborhood could already be considered as blighted",
-        "why_notable": "A state agency is challenging the causal premise of a federally funded disaster recovery project, which bears on whether the funding mechanism (Title I disaster urban renewal) is being used as intended.",
+        "page": 101,
+        "evidence_quote": "due to the increased urbanization of large portions of drainage basins, it is likely that the probabilities of flooding given portions of the flood plains have also increased.",
+        "why_notable": "The U.S. Environmental Protection Agency (EPA) is telling Housing and Urban Development (HUD) that the flood-plain maps underlying the entire project's risk calculus may understate actual flood risk.",
         "evidence": [
           {
-            "quote": "We disagree with the project's basic objective which is to eliminate or lessen the suffering and damage caused by the storm. The fact is that even before the big flood the Penn-Susquehanna neighborhood could already be considered as blighted",
+            "quote": "due to the increased urbanization of large portions of drainage basins, it is likely that the probabilities of flooding given portions of the flood plains have also increased.",
             "source_pages": [
-              "111"
+              "101"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "Housing and Urban Development (HUD) declined to use 1970 census tract data to characterize the racial and economic makeup of the project area because the tracts do not align with the project boundary, leaving demographic claims (4% non-white in-project vs. 25% in the surrounding tract, 30.7% citywide) resting on the Redevelopment Authority's own survey.",
-        "salience_criterion": "contested",
-        "page": 98,
-        "evidence_quote": "since the tracts do not overlay the project area exactly or to a degree that would lend credibility to relationships developed, such information was not used",
-        "why_notable": "The very large gap between the project area's reported non-white share (4%) and the surrounding tract (25%) \u2014 in a project that will displace 49 residents and add ~400 new units with income-mix requirements \u2014 makes the choice of demographic baseline consequential for civil rights review.",
+        "claim": "The Harrisburg Project Area Committee drew more than 300 residents to a single meeting \u2014 an unusually large turnout for a local urban-renewal advisory body, including residents then living in temporary housing outside the project area.",
+        "salience_criterion": "community_pushback",
+        "page": 51,
+        "evidence_quote": "The second P. A. C. meeting held drew more than 300 project residents, some of whom were living in temporary housing outside of the project area at the time.",
+        "why_notable": "Turnout by displaced residents still living outside the area shows sustained community engagement that shaped the planning process.",
         "evidence": [
           {
-            "quote": "since the tracts do not overlay the project area exactly or to a degree that would lend credibility to relationships developed, such information was not used",
+            "quote": "The second P. A. C. meeting held drew more than 300 project residents, some of whom were living in temporary housing outside of the project area at the time.",
             "source_pages": [
-              "98"
+              "51"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "The document reports three deaths at the Ninth and Market sewage lift station during the 1972 flood, tying human fatalities to the failure of combined storm-and-sanitary sewers that the project does not itself fix.",
-        "salience_criterion": "unusual_impact",
-        "page": 43,
-        "evidence_quote": "Three people were killed when the latter station exploded.",
-        "why_notable": "Fatalities are rarely a documented existing condition in an urban renewal Environmental Impact Statement (EIS), and they underscore that the flood-recovery project leaves the underlying sewer overflow infrastructure \u2014 which contributed to the deaths \u2014 unaddressed.",
+        "claim": "The project area suffered flooding to 15 feet above flood level during Tropical Storm Agnes, part of a Pennsylvania-wide disaster that killed 31 people and caused over $1 billion in property damage \u2014 the triggering event that created the specialized Scranton Special Recovery Office handling this action.",
+        "salience_criterion": "large_magnitude",
+        "page": 12,
+        "evidence_quote": "On June 24th the Susquehanna River reached flood crest at 15 feet above flood level at Harrisburg and completely inundated the project area which lies within the 100-year flood plain",
+        "why_notable": "The project exists only because of a billion-dollar disaster, and Housing and Urban Development (HUD) stood up a dedicated recovery office to process it \u2014 an atypical institutional posture for routine urban renewal.",
         "evidence": [
           {
-            "quote": "Three people were killed when the latter station exploded.",
+            "quote": "On June 24th the Susquehanna River reached flood crest at 15 feet above flood level at Harrisburg and completely inundated the project area which lies within the 100-year flood plain",
             "source_pages": [
-              "43"
+              "12"
             ],
             "quote_verified": true
           }
         ]
       }
     ],
-    "evidence_quote": "if future flooding of the area occurs, a large part of the resources committed under the scheduled rehabilitation activity will be irrevocably lost. This is \"the primary major negative impact\"",
+    "evidence_quote": "we are concerned, in a broader sense, with the long range implications of rebuilding within the 100 year flood plains. To do so will ensure that we incur future flood losses.",
     "source_pages": [
-      43,
-      78,
+      12,
+      51,
       85,
-      98,
       101,
-      111
+      105,
+      113
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "no",
+      "Q2": "yes",
       "Q3": "yes",
-      "Q4": "no",
+      "Q4": "yes",
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
-      "Q7a": "no",
+      "Q7a": "yes",
       "Q7b": "no",
       "Q7c": "n/a",
       "Q7d": "yes"
     },
-    "composite": 0.65,
+    "composite": 1.0,
     "applied_tau": null,
     "gated_to_human": true,
     "gate_reason": "bucket_degenerate_severe",
-    "failure_tag": "T02_numeric_hallucination",
+    "failure_tag": null,
     "bucket": "summary_of_interest",
     "artifact_stage": "v1",
     "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
       "bucket_degenerate_severe",
-      "critic_verdict",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 1.0,
-      "s_critic": 0.3,
+      "s_critic": 1.0,
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
@@ -1986,47 +2318,58 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 78,
+      "matched_page": 105,
       "normalized_match_span": [
-        78,
-        50,
-        238
+        105,
+        1663,
+        1832
       ],
       "pages_searched": [
-        41,
-        42,
-        43,
-        44,
-        45,
-        76,
-        77,
-        78,
-        79,
-        80,
+        10,
+        11,
+        12,
+        13,
+        14,
+        49,
+        50,
+        51,
+        52,
+        53,
         83,
         84,
         85,
         86,
         87,
-        96,
-        97,
-        98,
         99,
         100,
         101,
         102,
         103,
-        109,
-        110,
+        104,
+        105,
+        106,
+        107,
         111,
         112,
-        113
+        113,
+        114,
+        115
       ],
-      "numeric_ok": null,
-      "quote_numbers": [],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "100"
+      ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -2037,53 +2380,54 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Entry #1 claims '565 buildings' will be rehabilitated \u2014 this figure does not appear on page 78 or the surrounding cited pages. Page 41 mentions '915 structures within the project area received damage' and '2,000 dwelling units were damaged,' but no '565' figure is supported. Entry #4 attributes the PennDOT quote to disputing the project framing on page 111 \u2014 the quote verifies, but the extraction ",
+    "note": "All six entries are supported by their cited pages with verbatim or near-verbatim substrings. The salience criteria map plausibly to the cited passages: DOI's objection to rebuilding in the flood plain (contested), PennDOT's identification of an unanalyzed population increase (contested), the $20-28.5M flood-wall cost (large_magnitude), EPA's concern about outdated flood-plain estimates (contested",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        43,
-        78,
+        12,
+        51,
         85,
-        98,
         101,
-        111
+        105,
+        113
       ],
       "pages_included": [
-        41,
-        42,
-        43,
-        44,
-        45,
-        76,
-        77,
-        78,
-        79,
-        80,
+        10,
+        11,
+        12,
+        13,
+        14,
+        49,
+        50,
+        51,
+        52,
+        53,
         83,
         84,
         85,
         86,
         87,
-        96,
-        97,
-        98,
         99,
         100,
         101,
         102,
         103,
-        109,
-        110,
+        104,
+        105,
+        106,
+        107,
         111,
         112,
-        113
+        113,
+        114,
+        115
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 45672
+      "n_chars": 47846
     }
   },
   "themes": {
@@ -2094,18 +2438,17 @@
         "Governance and Institutional Control"
       ],
       "subthemes": [
-        "Urban Expansion and Land Use Change",
         "Housing, Planning, and Built Environment",
-        "Water Infrastructure and Management",
-        "Adaptation to Climate Variability",
+        "Urban Expansion and Land Use Change",
+        "Water Scarcity and Environmental Change",
         "Environmental Regulation and Policy"
       ]
     },
-    "evidence_quote": "proposed conventional urban renewal program (as previously described in part I) located in the city of Harrisburg, Pennsylvania",
+    "evidence_quote": "approval and funding of an Urban Renewal Program under Title I of the Housing Act of 1949",
     "source_pages": [
       2,
       12,
-      13
+      18
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -2135,23 +2478,23 @@
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": null,
       "s_critic": 1.0,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": null,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "yes",
+    "quote_verdict": null,
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 12,
+      "matched_page": 2,
       "normalized_match_span": [
-        12,
-        68,
-        192
+        2,
+        391,
+        480
       ],
       "pages_searched": [
         1,
@@ -2163,13 +2506,21 @@
         12,
         13,
         14,
-        15
+        16,
+        17,
+        18,
+        19,
+        20
       ],
-      "numeric_ok": null,
-      "quote_numbers": [],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1949"
+      ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -2180,7 +2531,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All three themes are well-supported by the cited pages. Urban Development is supported by the urban renewal program description on pages 12-13. Water Systems is supported by the Susquehanna River flooding and flood plain management content on pages 12 and 15. Governance and Institutional Control is supported by HUD approval, federal disaster declaration, and multi-level governmental coordination r",
+    "note": "Urban Development is well supported by pages 2 and 12 (urban renewal program, housing, land use). Water Systems is supported by page 12's extensive discussion of Susquehanna River flooding and the 100-year flood plain. Governance and Institutional Control is supported by page 2's references to Federal, State and local requirements and flood plain ordinances. The subtheme 'Water Scarcity and Enviro",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -2188,7 +2539,7 @@
       "cited_pages": [
         2,
         12,
-        13
+        18
       ],
       "pages_included": [
         1,
@@ -2205,12 +2556,17 @@
         12,
         13,
         14,
-        15
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
       ],
       "pages_omitted": [],
       "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 25373
+      "n_chars": 33540
     }
   },
   "title": {
@@ -2224,7 +2580,7 @@
     "verdict": "PASS",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "n/a",
+      "Q2": "yes",
       "Q3": "n/a",
       "Q4": "n/a",
       "Q5": "no",
@@ -2277,6 +2633,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -2287,7 +2645,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted title uses a colon and lowercase 'urban renewal project' and 'environmental impact statement' compared to the cover page's capitalized form, but this is a minor formatting difference, not a substantive discrepancy. The content matches the cover page on page 1.",
+    "note": "The extracted title uses a hyphen-less 'Penn Susquehanna' whereas the cover page reads 'Penn-Susquehanna' (with hyphen). This is a minor OCR/normalization difference within tolerance. The word 'project' is lowercase in the extracted value but that is not a substantive discrepancy. The title is a plausible and complete EIS title matching the cover page.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -2377,6 +2735,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -2387,7 +2747,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The date 'October 5, 1973' appears on page 1 as the document date, and is confirmed by page 4 which states 'Final: October 5, 1973'. The source_type 'cover' is appropriate as this date appears on the cover page. No OCR misread is plausible for '1973'.",
+    "note": "The date 'October 5, 1973' appears on page 1 as the cover date of the Final Environmental Impact Statement. Page 4 also confirms 'Final: October 5, 1973'. The source_type 'cover' is appropriate. No higher-priority signature or transmittal date contradicts 1973. OCR digits are unambiguous.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -2413,7 +2773,13 @@
   "_meta": {
     "doc_id": "p1074_35556036108041",
     "artifact_stage": "v1",
-    "generated_at": "2026-08-10T18:27:12+00:00",
+    "generated_at": "2026-11-18T18:00:50+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
     "plan_ref": "MCAL_PLAN 3.12",
     "schema_keys": [
       "extracted_value",
@@ -2448,9 +2814,8 @@
     "gate_rate": 0.7333,
     "gate_reasons": {
       "none": 4,
-      "critic_verdict": 3,
-      "composite_below_tau": 3,
-      "policy_private_individual": 1,
+      "bucket_saturated": 6,
+      "critic_verdict": 1,
       "bucket_degenerate_severe": 3,
       "reduced_geocoder_stack": 1
     },
@@ -2468,6 +2833,7 @@
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": false,
         "N_wrong_docs": 3
       },
       "summary_narrative": {
@@ -2475,14 +2841,13 @@
         "n_gated": 5,
         "n_passed": 0,
         "gate_reasons": {
-          "critic_verdict": 3,
-          "composite_below_tau": 1,
-          "policy_private_individual": 1
+          "bucket_saturated": 5
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 5
       },
       "summary_numeric": {
@@ -2490,12 +2855,13 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "composite_below_tau": 1
+          "critic_verdict": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 3
       },
       "summary_of_interest": {
@@ -2509,6 +2875,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 0
       },
       "alternatives+themes": {
@@ -2522,6 +2889,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 1
       },
       "location": {
@@ -2535,6 +2903,7 @@
         "gate_all_to_human": true,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       },
       "key_people": {
@@ -2542,12 +2911,13 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "composite_below_tau": 1
+          "bucket_saturated": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       }
     },
@@ -2562,16 +2932,16 @@
       },
       "summary_narrative": {
         "n_fields": 5,
-        "n_human_review": 4,
-        "n_null_tag": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 1,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 5
       },
       "summary_numeric": {
         "n_fields": 1,
         "n_human_review": 1,
-        "n_null_tag": 1,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0
@@ -2602,12 +2972,28 @@
       },
       "key_people": {
         "n_fields": 1,
-        "n_human_review": 1,
+        "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 1
       }
+    },
+    "summary_coverage": {
+      "n_chunks": 3,
+      "n_chunks_summarized": 3,
+      "n_chunks_available": 3,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 92,
+      "n_located": 91,
+      "n_exact_page": 91,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
     },
     "summary_of_interest": {
       "present": true,
@@ -2615,11 +3001,11 @@
       "non_empty": true,
       "n_entries": 6,
       "salience_criterion_counts": {
-        "contested": 4,
-        "unusual_impact": 2,
-        "large_magnitude": 0,
+        "contested": 3,
+        "unusual_impact": 0,
+        "large_magnitude": 2,
         "novel_alternative": 0,
-        "community_pushback": 0,
+        "community_pushback": 1,
         "precedent": 0,
         "cross_jurisdictional": 0
       },
@@ -2627,18 +3013,18 @@
       "n_t17_manufactured_salience": 0,
       "n_t18_duplicates_summary": 0,
       "overlap_with_standard_summary": {
-        "jaccard": 0.194,
-        "n_soi_tokens": 205,
-        "n_summary_tokens": 472,
+        "jaccard": 0.2062,
+        "n_soi_tokens": 183,
+        "n_summary_tokens": 361,
         "per_entry_jaccard": [
-          0.0577,
-          0.0447,
-          0.0496,
-          0.0389,
-          0.0505,
-          0.0432
+          0.0553,
+          0.0587,
+          0.0722,
+          0.0507,
+          0.0372,
+          0.0658
         ],
-        "max_entry_jaccard": 0.0577,
+        "max_entry_jaccard": 0.0722,
         "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
       },
       "nonempty_rate_ceiling": 0.6,
@@ -2647,106 +3033,131 @@
     "critic": {
       "n_fields": 15,
       "verdicts": {
-        "PASS": 8,
-        "RE_EXTRACT": 4,
-        "HUMAN_REVIEW": 1,
-        "PASS_WITH_NOTE": 2
+        "PASS": 13,
+        "RE_EXTRACT": 1,
+        "PASS_WITH_NOTE": 1
       },
-      "overrides": {
-        "policy_private_individual": 1
-      },
+      "overrides": {},
       "n_quote_checked": 15,
       "n_quote_verified": 15,
       "evidence_quote_verifiable_rate": 1.0,
       "n_off_vocabulary_tags": 0,
-      "n_null_tag_human_review": 1,
+      "n_null_tag_human_review": 0,
       "n_schema_violations": 0,
-      "n_evidence_truncated": 0
+      "n_evidence_truncated": 1
     },
-    "re_extract": {}
+    "re_extract": {
+      "summary.affected_community": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.environmental_impact": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      }
+    }
   },
   "_null_tag_monitor": {
     "threshold": 0.15,
     "taxonomy_refresh_recommended": true,
     "buckets_needing_refresh": [
+      "M1",
       "key_people",
       "summary_narrative",
       "summary_numeric"
     ],
-    "n_docs_rolling": 3,
+    "n_docs_rolling": 23,
     "per_bucket": {
       "M1": {
-        "n_fields": 12,
-        "n_human_review": 0,
-        "n_null_tag": 0,
-        "n_off_vocabulary": 0,
+        "n_fields": 92,
+        "n_human_review": 7,
+        "n_null_tag": 3,
+        "n_off_vocabulary": 3,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0,
-        "null_tag_rate": null,
-        "exceeds_threshold": false
+        "null_tag_rate": 0.4286,
+        "exceeds_threshold": true
       },
       "summary_narrative": {
-        "n_fields": 15,
-        "n_human_review": 14,
-        "n_null_tag": 8,
+        "n_fields": 115,
+        "n_human_review": 74,
+        "n_null_tag": 25,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 1,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.5714,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 37,
+        "null_tag_rate": 0.3378,
         "exceeds_threshold": true
       },
       "summary_numeric": {
-        "n_fields": 3,
-        "n_human_review": 3,
-        "n_null_tag": 1,
+        "n_fields": 23,
+        "n_human_review": 18,
+        "n_null_tag": 5,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.3333,
+        "n_excluded_pre_judgement": 5,
+        "null_tag_rate": 0.2778,
         "exceeds_threshold": true
       },
       "summary_of_interest": {
-        "n_fields": 3,
+        "n_fields": 23,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 3,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 22,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "alternatives+themes": {
-        "n_fields": 6,
+        "n_fields": 46,
         "n_human_review": 0,
         "n_null_tag": 0,
-        "n_off_vocabulary": 0,
+        "n_off_vocabulary": 1,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 6,
+        "n_excluded_pre_judgement": 46,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "location": {
-        "n_fields": 3,
+        "n_fields": 23,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 3,
+        "n_excluded_pre_judgement": 23,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "key_people": {
-        "n_fields": 3,
-        "n_human_review": 3,
-        "n_null_tag": 2,
+        "n_fields": 23,
+        "n_human_review": 15,
+        "n_null_tag": 7,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.6667,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 7,
+        "null_tag_rate": 0.4667,
         "exceeds_threshold": true
       }
     },
-    "path": "/Users/gracegormley/Desktop/EIS Job/spring_pipeline/May25/mcal/artifacts/null_tag_monitor.json",
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
     "halt_condition": false
   }
 }

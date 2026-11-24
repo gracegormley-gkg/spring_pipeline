@@ -1,0 +1,18 @@
+2026-11-18 10:04:31,673 [INFO] __main__: [1/1] p1074_35556036105336
+2026-11-18 10:04:32,302 [INFO] inventory: Loaded inventory from eis-inventory-2nd-pass(eis inventory 2nd pass csv).csv: 54105 unique accessions (of 54220 rows; 11 duplicate keys skipped)
+2026-11-18 10:04:32,325 [INFO] segment_b.run: === p1074_35556036105336 | 'Randolph urban renewal area : environmental impact statement' (123 pages) ===
+2026-11-18 10:04:32,336 [INFO] segment_b.run:   3 chunks, 2 CEQ chapters detected
+2026-11-18 10:04:34,159 [INFO] segment_b.run:   M1: year=1973 type=Final
+2026-11-18 10:04:36,803 [INFO] m2: M2: 3 chunks, 2 CEQ-mapped chapters detected
+2026-11-18 10:07:25,071 [INFO] segment_b.run:   M2: summary_of_interest = 5 claim(s)
+2026-11-18 10:07:49,556 [INFO] segment_b.run:   location: scope=site sites=6 geocoded=1 stack=reduced
+2026-11-18 10:07:52,549 [INFO] segment_b.run:   key_people: preparers=2 cooperating=0 consulted=0 commenters=0
+2026-11-18 10:07:52,587 [INFO] segment_b.run:   acronyms: 9 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-18 10:08:09,869 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 46 of 49 window pages included, 3 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 10:09:54,198 [INFO] segment_b.run:   critic: PASS=12, RE_EXTRACT=3 over 15 fields
+2026-11-18 10:13:04,358 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 10:13:04,360 [INFO] segment_b.gate: p1074_35556036105336: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036105336/run_manifest.json
+2026-11-18 10:13:04,360 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 10:13:04,360 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=1, none=4, reduced_geocoder_stack=1
+2026-11-18 10:13:04,428 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 10:13:04,428 [INFO] segment_b.run:   done in 513s, $2.25

@@ -55,7 +55,7 @@
         }
       ],
       "evidence_quote": "Summary FINAL ENVIRONMENTAL IMPACT STATEMENT Ross Ice Shelf Project (RISP) June 30, 1976",
-      "note": "agrees_with_m1:1976; The cover page explicitly dates the Final EIS as June 30, 1976."
+      "note": "agrees_with_m1:1976; Cover page carries an explicit dated title of June 30, 1976, outranking all in-body mentions."
     },
     "m1_value": 1976,
     "source_type": "cover"
@@ -65,7 +65,11 @@
     "confidence": "medium",
     "sources": [
       "Sonnet (first 2 pages)"
-    ]
+    ],
+    "evidence": "FINAL ENVIRONMENTAL IMPACT STATEMENT",
+    "regex_hits": [],
+    "regex_label": null,
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [

@@ -1,0 +1,69 @@
+{
+  "title": {
+    "value": "Randolph urban renewal area : environmental impact statement.",
+    "confidence": "high",
+    "sources": [
+      "inventory index (MARC 245$ab)"
+    ]
+  },
+  "year": {
+    "value": 1973,
+    "confidence": "high",
+    "sources": [
+      "NUL",
+      "regex (first 3 pages)"
+    ],
+    "adjudication": {
+      "year": 1973,
+      "source_type": "cover",
+      "confidence": "high",
+      "candidates": [
+        {
+          "year": 1973,
+          "count": 3,
+          "pages": [
+            1,
+            2,
+            5
+          ],
+          "source_types": [
+            "cover",
+            "body"
+          ],
+          "best_source": "cover"
+        }
+      ],
+      "evidence_quote": "INAL ENVIRONMENTAL STATEMENT PREPARED BY DEPARTMENT OF HOUSING AND URBAN DEVELOPMENT MAY, 1973",
+      "note": "agrees_with_m1:1973; Cover page clearly states May 1973; transmittal letter corroborates May 8, 1973."
+    },
+    "m1_value": 1973,
+    "source_type": "cover"
+  },
+  "eis_type": {
+    "value": "Final",
+    "confidence": "high",
+    "sources": [
+      "regex (first page)",
+      "Sonnet (first 2 pages)"
+    ],
+    "evidence": "FINAL ENVIRONMENTAL IMPACT STATEMENT",
+    "regex_hits": [
+      {
+        "label": "Final",
+        "offset": 31,
+        "matched": "FINAL ENVIRONMENTAL STATEMENT"
+      }
+    ],
+    "regex_label": "Final",
+    "selection_rule": "earliest match in first page"
+  },
+  "lead_agency": {
+    "value": [
+      "Department of Housing and Urban Development"
+    ],
+    "confidence": "high",
+    "sources": [
+      "NUL"
+    ]
+  }
+}

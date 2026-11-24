@@ -1,0 +1,444 @@
+{
+  "_inputs": "085319ddb7e885aa",
+  "value": {
+    "agency_preparers": [],
+    "cooperating_agencies": [],
+    "consulted_entities": [
+      {
+        "name": "City of Chicago Heights Park District",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "City of Chicago Heights Park District",
+            "source_pages": [
+              "78"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "U.S. Department of Interior",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "early coordination correspondence received from the U.S. Department of Interior concerning the Park District",
+            "source_pages": [
+              "78"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Superintendent of Schools (Chicago Heights, District No. 170, Cook County)",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Superintendent of Schools (Chicago Heights, District No. 170, Cook County)",
+            "source_pages": [
+              "78"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "School District",
+        "bucket": "consulted_entities",
+        "role": "other",
+        "evidence": [
+          {
+            "quote": "the Park District would contact the School District",
+            "source_pages": [
+              "78"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "City of Chicago Heights",
+        "bucket": "consulted_entities",
+        "role": "other",
+        "evidence": [
+          {
+            "quote": "the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme",
+            "source_pages": [
+              "78"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "FHWA",
+        "bucket": "consulted_entities",
+        "role": "other",
+        "evidence": [
+          {
+            "quote": "prior to submission to FHWA for signature of adoption",
+            "source_pages": [
+              "78"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "public_commenters": [
+      {
+        "name": "Forest Preserve District of Cook County",
+        "bucket": "public_commenters",
+        "kind": "organization",
+        "affiliation": null,
+        "stance": "conditional",
+        "capacity": {
+          "capacity": "non_private",
+          "basis": "entity_name_is_an_organization",
+          "non_private_cues": [
+            "org:district"
+          ],
+          "private_cues": [],
+          "name_located_in_passage": true,
+          "requires_human_review": false
+        },
+        "human_review": false,
+        "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+        "heading_pages": "158-161",
+        "evidence": [
+          {
+            "quote": "It is our opinion that the temporary use will not have any significant effect on the recreational opportunities of the community.",
+            "source_pages": [
+              "158"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "United States Department of Housing and Urban Development",
+        "bucket": "public_commenters",
+        "kind": "official",
+        "affiliation": null,
+        "stance": "support",
+        "capacity": {
+          "capacity": "non_private",
+          "basis": "entity_name_is_an_organization",
+          "non_private_cues": [
+            "org:department of"
+          ],
+          "private_cues": [],
+          "name_located_in_passage": true,
+          "requires_human_review": false
+        },
+        "human_review": false,
+        "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+        "heading_pages": "158-161",
+        "evidence": [
+          {
+            "quote": "We are aware of no significantly harmful effect that the temporary use of this 4(f) land west of Thorn Creek Bridge would have on this area.",
+            "source_pages": [
+              "159"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "United States Department of the Interior (BOR)",
+        "bucket": "public_commenters",
+        "kind": "official",
+        "affiliation": "Bureau of Outdoor Recreation",
+        "stance": "neutral",
+        "capacity": {
+          "capacity": "non_private",
+          "basis": "entity_name_is_an_organization",
+          "non_private_cues": [
+            "org:department of"
+          ],
+          "private_cues": [],
+          "name_located_in_passage": true,
+          "requires_human_review": false
+        },
+        "human_review": false,
+        "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+        "heading_pages": "158-161",
+        "evidence": [
+          {
+            "quote": "our opinion is provided on the basis of technical assistance and does not necessarily represent the position of the Department of the Interior.",
+            "source_pages": [
+              "160"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "era_gate": {
+      "year": 1976,
+      "year_critic_verdict": null,
+      "field_human_review": true,
+      "cooperating_human_review": true,
+      "skip_cooperating_extraction": false,
+      "allow_cooperating_fallback": false,
+      "tags": [],
+      "reason": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "dependent_fields_config": {
+        "year": [
+          "key_people"
+        ]
+      }
+    },
+    "human_review": true,
+    "human_review_fields": {
+      "agency_preparers": false,
+      "cooperating_agencies": true,
+      "consulted_entities": false,
+      "public_commenters": false
+    },
+    "tags": [],
+    "notes": [
+      "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "No heading matched the cooperating-agency whitelist and the era gate suppressed the designation-check fallback; empty list + HUMAN_REVIEW."
+    ],
+    "sources": {
+      "agency_preparers": {
+        "source": "consultation_chapter",
+        "sections": [],
+        "extractor_ok": true,
+        "n": 0
+      },
+      "cooperating_agencies": {
+        "source": "fallback_suppressed_by_era_gate",
+        "sections": [],
+        "human_review": true,
+        "fallback_answer": null,
+        "fallback_reasoning": null,
+        "note": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+        "n": 0
+      },
+      "consulted_entities": {
+        "source": "ceq_consultation_chapter",
+        "n": 6,
+        "extractor_ok": true,
+        "n_excluded_as_cooperating": 0
+      },
+      "public_commenters": {
+        "source": "comment_heading",
+        "sections": [
+          {
+            "heading": "Comments Received as a Result of the Circulation of the Draft Environmental Statement",
+            "matched_phrase": "comments received",
+            "match_rule": "substring",
+            "match_score": 100.0,
+            "pages": "28-57",
+            "n_chars": 37076
+          },
+          {
+            "heading": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE",
+            "matched_phrase": "comments received",
+            "match_rule": "substring",
+            "match_score": 100.0,
+            "pages": "158-161",
+            "n_chars": 6851
+          },
+          {
+            "heading": "C. Comments Received as a Result of the Circulation of the Draft Environmental Statement",
+            "matched_phrase": "comments received",
+            "match_rule": "substring",
+            "match_score": 100.0,
+            "pages": "169-179",
+            "n_chars": 13179
+          }
+        ],
+        "human_review": false,
+        "n": 3,
+        "extractor_ok": true,
+        "n_private_or_ambiguous": 0
+      }
+    },
+    "counts": {
+      "agency_preparers": 0,
+      "cooperating_agencies": 0,
+      "consulted_entities": 6,
+      "public_commenters": 3
+    },
+    "role_check_items": [
+      {
+        "item_id": "consulted_entities[0]",
+        "bucket": "consulted_entities",
+        "entity": "City of Chicago Heights Park District",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "City of Chicago Heights Park District",
+        "source_pages": [
+          "78"
+        ],
+        "quote_verified": true,
+        "cited_passage": "COORDINATION\nCITY OF CHICAGO HEIGHTS\nPARK DISTRICT\nconcerning\nROOSEVELT SCHOOL PROPERTY\nA meeting was held on Monday evening, December 16, 1974, with the City of Chicago Heights Park District. The purpose of the meeting was to explain the Lincoln Highway improvement in relation to Section 4(f) land procedures and early coordination correspondence received from the U.S. Department of Interior concerning the Park District as \"...the officials having responsibility for providing recreational opportunities to the community\".\nA request for the Park District's concurrence in the findings reached by the Superintendent of Schools (Chicago Heights, District No. 170, Cook County) in his letter of August 30,1974, was presented. The playfield area was discussed in its role as, \"...not significant to the recreational needs of the community\".\nIt was decided, at the meeting, that the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme; and then would again consider the matter of \"non-significance\". Because of the time required for review and upon consideration of their regular scheduled meetings, the Park District Board promised to have a response within thirty (30) days.\nUpon receipt of response from the Park District, it will replace this page; and appropriate documentation and text material will be revised appropriately, prior to submission to FHWA for signature of adoption."
+      },
+      {
+        "item_id": "consulted_entities[1]",
+        "bucket": "consulted_entities",
+        "entity": "U.S. Department of Interior",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "early coordination correspondence received from the U.S. Department of Interior concerning the Park District",
+        "source_pages": [
+          "78"
+        ],
+        "quote_verified": true,
+        "cited_passage": "COORDINATION\nCITY OF CHICAGO HEIGHTS\nPARK DISTRICT\nconcerning\nROOSEVELT SCHOOL PROPERTY\nA meeting was held on Monday evening, December 16, 1974, with the City of Chicago Heights Park District. The purpose of the meeting was to explain the Lincoln Highway improvement in relation to Section 4(f) land procedures and early coordination correspondence received from the U.S. Department of Interior concerning the Park District as \"...the officials having responsibility for providing recreational opportunities to the community\".\nA request for the Park District's concurrence in the findings reached by the Superintendent of Schools (Chicago Heights, District No. 170, Cook County) in his letter of August 30,1974, was presented. The playfield area was discussed in its role as, \"...not significant to the recreational needs of the community\".\nIt was decided, at the meeting, that the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme; and then would again consider the matter of \"non-significance\". Because of the time required for review and upon consideration of their regular scheduled meetings, the Park District Board promised to have a response within thirty (30) days.\nUpon receipt of response from the Park District, it will replace this page; and appropriate documentation and text material will be revised appropriately, prior to submission to FHWA for signature of adoption."
+      },
+      {
+        "item_id": "consulted_entities[2]",
+        "bucket": "consulted_entities",
+        "entity": "Superintendent of Schools (Chicago Heights, District No. 170, Cook County)",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Superintendent of Schools (Chicago Heights, District No. 170, Cook County)",
+        "source_pages": [
+          "78"
+        ],
+        "quote_verified": true,
+        "cited_passage": "COORDINATION\nCITY OF CHICAGO HEIGHTS\nPARK DISTRICT\nconcerning\nROOSEVELT SCHOOL PROPERTY\nA meeting was held on Monday evening, December 16, 1974, with the City of Chicago Heights Park District. The purpose of the meeting was to explain the Lincoln Highway improvement in relation to Section 4(f) land procedures and early coordination correspondence received from the U.S. Department of Interior concerning the Park District as \"...the officials having responsibility for providing recreational opportunities to the community\".\nA request for the Park District's concurrence in the findings reached by the Superintendent of Schools (Chicago Heights, District No. 170, Cook County) in his letter of August 30,1974, was presented. The playfield area was discussed in its role as, \"...not significant to the recreational needs of the community\".\nIt was decided, at the meeting, that the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme; and then would again consider the matter of \"non-significance\". Because of the time required for review and upon consideration of their regular scheduled meetings, the Park District Board promised to have a response within thirty (30) days.\nUpon receipt of response from the Park District, it will replace this page; and appropriate documentation and text material will be revised appropriately, prior to submission to FHWA for signature of adoption."
+      },
+      {
+        "item_id": "consulted_entities[3]",
+        "bucket": "consulted_entities",
+        "entity": "School District",
+        "claimed_role": "other",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "the Park District would contact the School District",
+        "source_pages": [
+          "78"
+        ],
+        "quote_verified": true,
+        "cited_passage": "COORDINATION\nCITY OF CHICAGO HEIGHTS\nPARK DISTRICT\nconcerning\nROOSEVELT SCHOOL PROPERTY\nA meeting was held on Monday evening, December 16, 1974, with the City of Chicago Heights Park District. The purpose of the meeting was to explain the Lincoln Highway improvement in relation to Section 4(f) land procedures and early coordination correspondence received from the U.S. Department of Interior concerning the Park District as \"...the officials having responsibility for providing recreational opportunities to the community\".\nA request for the Park District's concurrence in the findings reached by the Superintendent of Schools (Chicago Heights, District No. 170, Cook County) in his letter of August 30,1974, was presented. The playfield area was discussed in its role as, \"...not significant to the recreational needs of the community\".\nIt was decided, at the meeting, that the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme; and then would again consider the matter of \"non-significance\". Because of the time required for review and upon consideration of their regular scheduled meetings, the Park District Board promised to have a response within thirty (30) days.\nUpon receipt of response from the Park District, it will replace this page; and appropriate documentation and text material will be revised appropriately, prior to submission to FHWA for signature of adoption."
+      },
+      {
+        "item_id": "consulted_entities[4]",
+        "bucket": "consulted_entities",
+        "entity": "City of Chicago Heights",
+        "claimed_role": "other",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme",
+        "source_pages": [
+          "78"
+        ],
+        "quote_verified": true,
+        "cited_passage": "COORDINATION\nCITY OF CHICAGO HEIGHTS\nPARK DISTRICT\nconcerning\nROOSEVELT SCHOOL PROPERTY\nA meeting was held on Monday evening, December 16, 1974, with the City of Chicago Heights Park District. The purpose of the meeting was to explain the Lincoln Highway improvement in relation to Section 4(f) land procedures and early coordination correspondence received from the U.S. Department of Interior concerning the Park District as \"...the officials having responsibility for providing recreational opportunities to the community\".\nA request for the Park District's concurrence in the findings reached by the Superintendent of Schools (Chicago Heights, District No. 170, Cook County) in his letter of August 30,1974, was presented. The playfield area was discussed in its role as, \"...not significant to the recreational needs of the community\".\nIt was decided, at the meeting, that the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme; and then would again consider the matter of \"non-significance\". Because of the time required for review and upon consideration of their regular scheduled meetings, the Park District Board promised to have a response within thirty (30) days.\nUpon receipt of response from the Park District, it will replace this page; and appropriate documentation and text material will be revised appropriately, prior to submission to FHWA for signature of adoption."
+      },
+      {
+        "item_id": "consulted_entities[5]",
+        "bucket": "consulted_entities",
+        "entity": "FHWA",
+        "claimed_role": "other",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "prior to submission to FHWA for signature of adoption",
+        "source_pages": [
+          "78"
+        ],
+        "quote_verified": true,
+        "cited_passage": "COORDINATION\nCITY OF CHICAGO HEIGHTS\nPARK DISTRICT\nconcerning\nROOSEVELT SCHOOL PROPERTY\nA meeting was held on Monday evening, December 16, 1974, with the City of Chicago Heights Park District. The purpose of the meeting was to explain the Lincoln Highway improvement in relation to Section 4(f) land procedures and early coordination correspondence received from the U.S. Department of Interior concerning the Park District as \"...the officials having responsibility for providing recreational opportunities to the community\".\nA request for the Park District's concurrence in the findings reached by the Superintendent of Schools (Chicago Heights, District No. 170, Cook County) in his letter of August 30,1974, was presented. The playfield area was discussed in its role as, \"...not significant to the recreational needs of the community\".\nIt was decided, at the meeting, that the Park District would contact the School District and the City of Chicago Heights to verify the replacement scheme; and then would again consider the matter of \"non-significance\". Because of the time required for review and upon consideration of their regular scheduled meetings, the Park District Board promised to have a response within thirty (30) days.\nUpon receipt of response from the Park District, it will replace this page; and appropriate documentation and text material will be revised appropriately, prior to submission to FHWA for signature of adoption."
+      },
+      {
+        "item_id": "public_commenters[0]",
+        "bucket": "public_commenters",
+        "entity": "Forest Preserve District of Cook County",
+        "claimed_role": "public_commenter/conditional",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "b",
+        "evidence_quote": "It is our opinion that the temporary use will not have any significant effect on the recreational opportunities of the community.",
+        "source_pages": [
+          "158"
+        ],
+        "quote_verified": true,
+        "cited_passage": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE\nAnd the second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second second s\nNAME OF AGENCY\nNATURE OF COMMENTS\nEVALUATION AND DISPOSITION\n\u00f7 , ~\nForest Preserve District of Cook County (September 4, 1974)\n1(a) It is our opinion that the temporary use will not have any significant effect on the recreational opportunities of the community.\n\n1(b) It is required that any areas disturbed by construction work or\n1(a) Concur.\nchanges in grade be regraded, topsoiled, tertilized and sodded, and that your contractor post with the District the necessary insurance naming the District at trict as insured or additional insured.\n2.\ntes D\nture\nncur - The\nen except t\nated into t\nIX-3\n(September 20, 1974)\nthat of the Cook County Forest Pre-\nserve District, with whom you have been\nworking. A few trees and shrubs in\ncause of potential probability of induced driver eye fatigue resulting from the rythmatic interruption of driver line-of-sight toward the\nent distraction bet\nwestbound traffic.\ntre\nwhere heeged.\ntive depth is available - median width for the project is only 4 to 16 feet.\nW mine The\nresidential properties mentioned are not concerned with the use of Section 4(f) land from the Forest Preserve District. The relation of the trees,\ntion of the losses of trees, resulting from the increase of the width of the right of way, would facilitate evaluation of environmental impact.\nlandscaping and aesthetics is evaluated and discussed in the appropriate chapters and sections of the Environmental Statement.\n\u00b7 ************************************"
+      },
+      {
+        "item_id": "public_commenters[1]",
+        "bucket": "public_commenters",
+        "entity": "United States Department of Housing and Urban Development",
+        "claimed_role": "public_commenter/support",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "b",
+        "evidence_quote": "We are aware of no significantly harmful effect that the temporary use of this 4(f) land west of Thorn Creek Bridge would have on this area.",
+        "source_pages": [
+          "159"
+        ],
+        "quote_verified": true,
+        "cited_passage": "EVALUATION AND DISPOSITION OF COMMENTS RECEIVED FROM EARLY COORDINATION PROCEDURE\nNAME OF AGE.CY\nNATURE OF COMMENTS\nEVALUATION AND DISPOSITION\n5.\nThe Department of\nAgriculture - Forest\nService (cont'd)\n2(c) Some water may be trapped behind the slight slopes on both sides of the road at the western section (Exhibit \"B\") unless provisions are made for drainage of the low spots.\n2(c) The typical proposed cross sections (in Exhibit 2) are not intended to depict the actual ground surface undulations at or outside the highway rights-of-way. All drainage will be in accordance, with the provisions and limitations established by the General Assembly and contained in the Illinois Revised Statutes.\n\u00b7 \u00b7\nUnited States Department of Housing and Urban Development (September 17, 1974)\n3. We are aware of no significantly harmful effect that the temporary use of this 4(f) land west of Thorn Creek Bridge would have on this area.\n3. Concur.\n- IX-4\nUnited States Department\nof the Interior (BOR)\n(November 7, 1974)\n4(a) This is in response to your reapplicability of Section 4(f) to the Roosevelt School property, F.A. Route 23 (U.S. 30) Lincoln Highway, Cook County, Illinois. We regret the delay in our response.\n4(a) Concur - It is to be noted that our request not only concerned the Roosevelt School property but also an involvement with the Cook County Forest Preserve District by way of a temporary construction easement.\nIn telephone conversation with Mr. Bob Frantz of the Bureau of Outdoor Recreation on November 14, 1974, Mr. Frantz said no additional response would be forthcoming concerning the Cook County Forest Preserve Property since the material submitted for early coordination and our cooperative efforts with the Forest Preserve District were well documented. The"
+      },
+      {
+        "item_id": "public_commenters[2]",
+        "bucket": "public_commenters",
+        "entity": "United States Department of the Interior (BOR)",
+        "claimed_role": "public_commenter/neutral",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "b",
+        "evidence_quote": "our opinion is provided on the basis of technical assistance and does not necessarily represent the position of the Department of the Interior.",
+        "source_pages": [
+          "160"
+        ],
+        "quote_verified": true,
+        "cited_passage": "EVALUATION AND DISPOSITION OF COMMENTS RECFIVED FROM EARLY COORDINALION PROCEDURE\nPark District for Chicago Heights,\nIllinois.\n\n4(c) At this time our opinion corresponds with that of Mr. Davis. However,\nour opinion is provided on the basis of\ntechnical assistance and does not\nnecessarily represent the position of\nthe Department of the Interior.\nPark District for Chicago Heights,\nIllinois.\npondence from Benjamin O. Davis, Jr.,\nDepartment of Transportation to Bruce\nBlanchard, Department of the Interior,\nwould appear to provide an answer to\nyour request. In this regard, the\nproper person to make a determination\nof recreation significance would be\nMr. Robert Luedner, Director of the\nb) The enclosed copy of corres-\nndence from Benjamin O. Davis, Jr.,\npartment of Transportation to Bruce\nanchard, Department of the Interior,\\nuld appear to provide an answer to\\nur request. In this regard, the\noper person to make a determination\nrecreation significance would be\nRobert Luedner, Director of the\nted States Department\nthe Interior - Bureau\ntule States Department\nthe Interior - Bureau\noutdoor Recreation\nnt'd)\n\n4(b) The enclosed copy of corres-\npondence from Benjamin O. Davis, Jr.,\nDepartment of Transportation to Bruce\nBlanchard, Department of the Interior,\nwould appear to provide an answer to\nyour request. In this regard, the\nproper person to make a determination\nof recreation significance would be\nMr. Robert Luedner, Director of the"
+      }
+    ]
+  }
+}

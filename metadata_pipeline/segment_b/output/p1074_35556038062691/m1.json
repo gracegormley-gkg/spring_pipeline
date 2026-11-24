@@ -74,7 +74,7 @@
         }
       ],
       "evidence_quote": "MARCH 10, 1978 .. \u30cb\u30f3\u30c8\u30fb \u306b\u3044\u3044 APPROVED DATE Submitted herewith are our comments on the Draft Environmental",
-      "note": "agrees_with_m1:1978; The signature/approval block dated March 10, 1978 is the highest-priority evidence, consistent with the cover page date of June 1, 1978."
+      "note": "agrees_with_m1:1978; Signature block dated March 10, 1978 outranks all cover and body evidence; the cover date of June 1, 1978 is consistent but lower priority."
     },
     "m1_value": 1978,
     "source_type": "signature"
@@ -84,7 +84,11 @@
     "confidence": "medium",
     "sources": [
       "Sonnet (first 2 pages)"
-    ]
+    ],
+    "evidence": "FINAL printed prominently at the top of the document",
+    "regex_hits": [],
+    "regex_label": null,
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [

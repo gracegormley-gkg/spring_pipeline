@@ -1,0 +1,152 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "corridor",
+    "justification": "The EIS evaluates transit system improvement alternatives between discrete endpoints (Los Angeles CBD, Wilshire corridor, Hollywood, and North Hollywood) within a 55-square-mile 'Regional Core,' functioning as a linear transit corridor analysis rather than a named multi-county region analyzed as a whole.",
+    "classifier_source": "sonnet",
+    "sites": [],
+    "geocoded": [
+      {
+        "lat": 34.16495,
+        "lon": -118.374752,
+        "bbox": [
+          -118.401403,
+          34.152246,
+          -118.355897,
+          34.1867
+        ],
+        "source": "nominatim",
+        "confidence": 0.709,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Los Angeles",
+          "county": "Los Angeles County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "North Hollywood",
+        "matched_name": "North Hollywood Neighborhood Council District, Los Angeles, Los Angeles County, California, United States",
+        "bbox_synthetic": false,
+        "importance": 0.518,
+        "confident": true,
+        "stack": "reduced",
+        "point_role": "endpoint_a",
+        "container_checked": true,
+        "container": "California",
+        "container_ok": true,
+        "corridor": true,
+        "site_name": "North Hollywood"
+      },
+      {
+        "lat": 34.106473,
+        "lon": -118.313426,
+        "bbox": [
+          -118.433426,
+          33.986473,
+          -118.193426,
+          34.226473
+        ],
+        "source": "interpolated",
+        "confidence": 0.567,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "California",
+          "country": null
+        },
+        "level": "city",
+        "query": "midpoint(North Hollywood .. Downtown Los Angeles)",
+        "matched_name": "",
+        "bbox_synthetic": true,
+        "point_role": "midpoint",
+        "container_checked": true,
+        "container_ok": true,
+        "corridor": true,
+        "site_name": "midpoint"
+      },
+      {
+        "lat": 34.047996,
+        "lon": -118.2521,
+        "bbox": [
+          -118.2721,
+          34.027996,
+          -118.2321,
+          34.067996
+        ],
+        "source": "nominatim",
+        "confidence": 0.723,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Los Angeles",
+          "county": "Los Angeles County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Downtown Los Angeles",
+        "matched_name": "Downtown, Los Angeles, Los Angeles County, California, 90071, United States",
+        "bbox_synthetic": false,
+        "importance": 0.546,
+        "confident": true,
+        "stack": "reduced",
+        "point_role": "endpoint_b",
+        "container_checked": true,
+        "container": "California",
+        "container_ok": true,
+        "corridor": true,
+        "site_name": "Downtown Los Angeles"
+      }
+    ],
+    "textual_location": "North Hollywood to Downtown Los Angeles",
+    "corridor": true,
+    "corridor_endpoints": {
+      "endpoint_a": "North Hollywood",
+      "endpoint_b": "Downtown Los Angeles",
+      "via": null,
+      "pattern": "from_to",
+      "quote": "from North Hollywood to Downtown Los Angeles",
+      "source": "regex",
+      "score": 3.0
+    },
+    "tags": [],
+    "human_review": false,
+    "notes": [
+      "Site extractor returned no usable JSON.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 3,
+        "nominatim": 3
+      },
+      "hits": {
+        "nominatim": 3
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 1.0
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": false,
+      "stated_region": null
+    }
+  }
+}

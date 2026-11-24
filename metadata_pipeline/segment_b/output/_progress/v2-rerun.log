@@ -1,0 +1,434 @@
+2026-11-18 10:13:05,312 [INFO] __main__: [1/19] p1074_35556036058550
+2026-11-18 10:13:05,984 [INFO] inventory: Loaded inventory from eis-inventory-2nd-pass(eis inventory 2nd pass csv).csv: 54105 unique accessions (of 54220 rows; 11 duplicate keys skipped)
+2026-11-18 10:13:06,009 [INFO] segment_b.run: === p1074_35556036058550 | 'Operation Breakthrough : environmental impact statement.' (72 pages) ===
+2026-11-18 10:13:06,013 [INFO] segment_b.run:   2 chunks, 1 CEQ chapters detected
+2026-11-18 10:13:07,554 [INFO] segment_b.run:   M1: year=1972 type=Final
+2026-11-18 10:13:10,126 [INFO] segment_b.run:   year adjudicated 1972 -> 1971 (transmittal, high)
+2026-11-18 10:13:10,126 [INFO] m2: M2: 2 chunks, 1 CEQ-mapped chapters detected
+2026-11-18 10:15:48,105 [WARNING] llm: us.anthropic.claude-sonnet-4-6 used 742/800 output tokens (92.8% of budget). Raise max_tokens at this call site before it truncates on a longer document.
+2026-11-18 10:15:59,254 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=10)")': /search?q=Indianapolis%2C+Indiana&format=json&limit=1
+2026-11-18 10:16:22,517 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 10:17:53,566 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)")': /search?q=Seattle%2C+Washington&format=json&limit=1&addressdetails=1
+2026-11-18 10:18:07,565 [INFO] segment_b.run:   location: scope=site sites=9 geocoded=9 stack=reduced
+2026-11-18 10:18:09,639 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=0 commenters=0
+2026-11-18 10:18:09,676 [INFO] segment_b.run:   acronyms: 11 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-18 10:19:56,193 [INFO] segment_b.run:   critic: HUMAN_REVIEW=1, PASS=8, RE_EXTRACT=6 over 15 fields
+2026-11-18 10:24:21,164 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 10:24:21,166 [INFO] segment_b.gate: p1074_35556036058550: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036058550/run_manifest.json
+2026-11-18 10:24:21,166 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 10:24:21,166 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=3, critic_verdict=4, none=4, reduced_geocoder_stack=1
+2026-11-18 10:24:21,250 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 10:24:21,250 [INFO] segment_b.run:   done in 676s, $2.25
+2026-11-18 10:24:21,250 [INFO] __main__: [2/19] p1074_35556036546182
+2026-11-18 10:24:21,260 [INFO] segment_b.run: === p1074_35556036546182 | 'Airport Spur connection, I-94 to General Mitchell Field, Mil' (290 pages) ===
+2026-11-18 10:24:21,278 [INFO] segment_b.run:   6 chunks, 3 CEQ chapters detected
+2026-11-18 10:24:23,028 [INFO] segment_b.run:   M1: year=1976 type=Final
+2026-11-18 10:24:31,933 [INFO] m2: M2: 6 chunks, 3 CEQ-mapped chapters detected
+2026-11-18 10:28:19,183 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 10:28:51,115 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)")': /search?q=Ramsey&format=json&limit=1&addressdetails=1
+2026-11-18 10:28:54,507 [INFO] segment_b.run:   location: scope=corridor sites=7 geocoded=1 stack=reduced
+2026-11-18 10:29:11,351 [INFO] segment_b.run:   key_people: preparers=2 cooperating=0 consulted=6 commenters=1
+2026-11-18 10:29:11,402 [INFO] segment_b.run:   acronyms: 8 in glossary, 0 first-use rewrites, 1 undefined
+2026-11-18 10:30:14,789 [WARNING] llm: us.anthropic.claude-sonnet-4-6 used 1894/2000 output tokens (94.7% of budget). Raise max_tokens at this call site before it truncates on a longer document.
+2026-11-18 10:32:13,724 [INFO] segment_b.run:   critic: HUMAN_REVIEW=2, PASS=7, PASS_WITH_NOTE=1, RE_EXTRACT=5 over 15 fields
+2026-11-18 10:35:07,693 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 10:35:07,695 [INFO] segment_b.gate: p1074_35556036546182: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036546182/run_manifest.json
+2026-11-18 10:35:07,695 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 10:35:07,695 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=2, bucket_saturated=5, critic_verdict=1, none=4, policy_private_individual=2, reduced_geocoder_stack=1
+2026-11-18 10:35:07,814 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 10:35:07,814 [INFO] segment_b.run:   done in 647s, $2.66
+2026-11-18 10:35:07,814 [INFO] __main__: [3/19] p1074_35556036806586
+2026-11-18 10:35:07,825 [INFO] segment_b.run: === p1074_35556036806586 | 'Bad Creek pumped storage project : environmental impact stat' (387 pages) ===
+2026-11-18 10:35:07,854 [INFO] segment_b.run:   9 chunks, 4 CEQ chapters detected
+2026-11-18 10:35:11,656 [INFO] segment_b.run:   M1: year=1977 type=Draft
+2026-11-18 10:35:14,337 [INFO] m2: M2: 9 chunks, 4 CEQ-mapped chapters detected
+2026-11-18 10:38:52,314 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 10:39:31,307 [INFO] segment_b.run:   location: scope=site sites=13 geocoded=4 stack=reduced
+2026-11-18 10:39:33,416 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=0 commenters=0
+2026-11-18 10:39:33,474 [INFO] segment_b.run:   acronyms: 14 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-18 10:39:56,220 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 50 of 61 window pages included, 11 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 10:41:51,585 [INFO] segment_b.run:   critic: HUMAN_REVIEW=1, PASS=6, PASS_WITH_NOTE=2, RE_EXTRACT=6 over 15 fields
+2026-11-18 10:48:09,495 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 10:48:09,497 [INFO] segment_b.gate: p1074_35556036806586: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036806586/run_manifest.json
+2026-11-18 10:48:09,497 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 10:48:09,497 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=4, critic_verdict=3, none=4, reduced_geocoder_stack=1
+2026-11-18 10:48:09,599 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 10:48:09,600 [INFO] segment_b.run:   done in 782s, $3.47
+2026-11-18 10:48:09,600 [INFO] __main__: [4/19] p1074_35556036811230
+2026-11-18 10:48:09,606 [INFO] segment_b.run: === p1074_35556036811230 | 'Buffalo light rail rapid transit project construction : envi' (284 pages) ===
+2026-11-18 10:48:09,625 [INFO] segment_b.run:   6 chunks, 2 CEQ chapters detected
+2026-11-18 10:48:11,380 [INFO] segment_b.run:   M1: year=1977 type=Draft
+2026-11-18 10:48:13,908 [INFO] m2: M2: 6 chunks, 2 CEQ-mapped chapters detected
+2026-11-18 10:52:00,167 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 10:52:25,061 [INFO] segment_b.run:   location: scope=corridor sites=9 geocoded=1 stack=reduced
+2026-11-18 10:52:28,241 [INFO] segment_b.run:   key_people: preparers=1 cooperating=0 consulted=0 commenters=0
+2026-11-18 10:52:28,289 [INFO] segment_b.run:   acronyms: 29 in glossary, 0 first-use rewrites, 2 undefined
+2026-11-18 10:54:41,343 [INFO] segment_b.run:   critic: PASS=8, PASS_WITH_NOTE=2, RE_EXTRACT=5 over 15 fields
+2026-11-18 11:05:57,237 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 11:05:57,240 [INFO] segment_b.gate: p1074_35556036811230: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036811230/run_manifest.json
+2026-11-18 11:05:57,241 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 11:05:57,241 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=4, critic_verdict=3, none=4, reduced_geocoder_stack=1
+2026-11-18 11:05:57,348 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 11:05:57,348 [INFO] segment_b.run:   done in 1068s, $2.71
+2026-11-18 11:05:57,349 [INFO] __main__: [5/19] p1074_35556036861797
+2026-11-18 11:05:57,356 [INFO] segment_b.run: === p1074_35556036861797 | 'Average fuel economy standard for nonpassenger automobiles, ' (165 pages) ===
+2026-11-18 11:05:57,365 [INFO] segment_b.run:   4 chunks, 2 CEQ chapters detected
+2026-11-18 11:05:59,200 [INFO] segment_b.run:   M1: year=1977 type=Final
+2026-11-18 11:06:02,656 [INFO] m2: M2: 4 chunks, 2 CEQ-mapped chapters detected
+2026-11-18 11:08:53,938 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 11:08:57,254 [INFO] segment_b.run:   location: scope=national sites=0 geocoded=0 stack=reduced
+2026-11-18 11:09:01,250 [INFO] segment_b.run:   key_people: preparers=1 cooperating=0 consulted=0 commenters=0
+2026-11-18 11:09:01,295 [INFO] segment_b.run:   acronyms: 14 in glossary, 0 first-use rewrites, 2 undefined
+2026-11-18 11:10:56,733 [INFO] segment_b.run:   critic: PASS=11, RE_EXTRACT=4 over 15 fields
+2026-11-18 11:12:59,584 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 11:12:59,587 [INFO] segment_b.gate: p1074_35556036861797: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036861797/run_manifest.json
+2026-11-18 11:12:59,587 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 11:12:59,587 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=1, none=4, reduced_geocoder_stack=1
+2026-11-18 11:12:59,660 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 11:12:59,660 [INFO] segment_b.run:   done in 422s, $1.99
+2026-11-18 11:12:59,661 [INFO] __main__: [6/19] p1074_35556038322269
+2026-11-18 11:12:59,670 [INFO] segment_b.run: === p1074_35556038322269 | 'Los Angeles regional core transit system improvements altern' (293 pages) ===
+2026-11-18 11:12:59,716 [INFO] segment_b.run:   7 chunks, 3 CEQ chapters detected
+2026-11-18 11:13:01,718 [INFO] segment_b.run:   M1: year=1980 type=Draft
+2026-11-18 11:13:04,697 [INFO] segment_b.run:   year adjudicated 1980 -> 1979 (cover, high)
+2026-11-18 11:13:04,697 [INFO] m2: M2: 7 chunks, 3 CEQ-mapped chapters detected
+2026-11-18 11:16:36,681 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 11:17:43,420 [WARNING] llm: us.anthropic.claude-sonnet-4-6 used 5470/2500 output tokens (218.8% of budget). Raise max_tokens at this call site before it truncates on a longer document.
+2026-11-18 11:17:51,955 [INFO] segment_b.run:   location: scope=corridor sites=0 geocoded=3 stack=reduced
+2026-11-18 11:17:57,826 [INFO] segment_b.run:   key_people: preparers=5 cooperating=0 consulted=0 commenters=0
+2026-11-18 11:17:57,938 [INFO] segment_b.run:   acronyms: 44 in glossary, 0 first-use rewrites, 2 undefined
+2026-11-18 11:18:21,864 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 39 of 51 window pages included, 12 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 11:19:18,744 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 28 of 46 window pages included, 18 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 11:20:34,019 [INFO] segment_b.run:   critic: HUMAN_REVIEW=1, PASS=6, PASS_WITH_NOTE=1, RE_EXTRACT=7 over 15 fields
+2026-11-18 11:21:37,844 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 37 of 48 window pages included, 11 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 11:25:58,267 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 27 of 37 window pages included, 10 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 11:27:15,458 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 11:27:15,460 [INFO] segment_b.gate: p1074_35556038322269: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556038322269/run_manifest.json
+2026-11-18 11:27:15,461 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 11:27:15,461 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=4, critic_verdict=3, none=4, reduced_geocoder_stack=1
+2026-11-18 11:27:15,566 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 11:27:15,567 [INFO] segment_b.run:   done in 856s, $3.73
+2026-11-18 11:27:15,567 [INFO] __main__: [7/19] p1074_35556039563135
+2026-11-18 11:27:15,577 [INFO] segment_b.run: === p1074_35556039563135 | 'Lincoln Hwy upgrade from Cicero Ave. to Chicago Road, Cook C' (347 pages) ===
+2026-11-18 11:27:15,616 [INFO] segment_b.run:   8 chunks, 3 CEQ chapters detected
+2026-11-18 11:27:18,306 [INFO] segment_b.run:   M1: year=1972 type=ROD
+2026-11-18 11:27:21,888 [INFO] segment_b.run:   year adjudicated 1972 -> 1976 (signature, high)
+2026-11-18 11:27:21,889 [INFO] m2: M2: 8 chunks, 3 CEQ-mapped chapters detected
+2026-11-18 11:31:11,985 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 11:31:37,791 [INFO] segment_b.run:   location: scope=corridor sites=8 geocoded=3 stack=reduced
+2026-11-18 11:31:53,845 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=6 commenters=3
+2026-11-18 11:31:53,943 [INFO] segment_b.run:   acronyms: 8 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-18 11:33:00,316 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 48 of 55 window pages included, 7 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 11:34:16,145 [INFO] segment_b.run:   critic: PASS=7, RE_EXTRACT=8 over 15 fields
+2026-11-18 11:41:20,125 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 11:41:20,128 [INFO] segment_b.gate: p1074_35556039563135: 12/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556039563135/run_manifest.json
+2026-11-18 11:41:20,129 [INFO] segment_b.run:   gate: 12 gated / 15 fields
+2026-11-18 11:41:20,129 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=2, critic_verdict=6, none=3, reduced_geocoder_stack=1
+2026-11-18 11:41:20,263 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 11:41:20,264 [INFO] segment_b.run:   done in 845s, $4.02
+2026-11-18 11:41:20,264 [INFO] __main__: [8/19] p0491_35556036854362
+2026-11-18 11:41:20,267 [INFO] segment_b.run: === p0491_35556036854362 | 'Ross Ice Shelf project : environmental impact statement.' (84 pages) ===
+2026-11-18 11:41:20,272 [INFO] segment_b.run:   2 chunks, 2 CEQ chapters detected
+2026-11-18 11:41:24,179 [INFO] segment_b.run:   M1: year=1976 type=Final
+2026-11-18 11:41:28,096 [INFO] m2: M2: 2 chunks, 2 CEQ-mapped chapters detected
+2026-11-18 11:43:45,246 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 11:43:47,922 [INFO] segment_b.run:   location: scope=international sites=0 geocoded=0 stack=reduced
+2026-11-18 11:43:56,746 [INFO] segment_b.run:   key_people: preparers=6 cooperating=0 consulted=0 commenters=0
+2026-11-18 11:43:56,774 [INFO] segment_b.run:   acronyms: 7 in glossary, 0 first-use rewrites, 3 undefined
+2026-11-18 11:44:58,074 [WARNING] llm: us.anthropic.claude-sonnet-4-6 used 1887/2000 output tokens (94.3% of budget). Raise max_tokens at this call site before it truncates on a longer document.
+2026-11-18 11:46:28,767 [INFO] segment_b.run:   critic: PASS=9, PASS_WITH_NOTE=1, RE_EXTRACT=5 over 15 fields
+2026-11-18 11:52:26,333 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 11:52:26,335 [INFO] segment_b.gate: p0491_35556036854362: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p0491_35556036854362/run_manifest.json
+2026-11-18 11:52:26,336 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 11:52:26,336 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=5, critic_verdict=2, none=4, reduced_geocoder_stack=1
+2026-11-18 11:52:26,390 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 11:52:26,391 [INFO] segment_b.run:   done in 666s, $1.67
+2026-11-18 11:52:26,391 [INFO] __main__: [9/19] p1074_35556036108041
+2026-11-18 11:52:26,394 [INFO] segment_b.run: === p1074_35556036108041 | 'Penn Susquehanna urban renewal project : environmental impac' (141 pages) ===
+2026-11-18 11:52:26,404 [INFO] segment_b.run:   3 chunks, 4 CEQ chapters detected
+2026-11-18 11:52:28,086 [INFO] segment_b.run:   M1: year=1973 type=Final
+2026-11-18 11:52:31,170 [INFO] m2: M2: 3 chunks, 4 CEQ-mapped chapters detected
+2026-11-18 11:55:09,367 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 11:55:46,934 [INFO] segment_b.run:   location: scope=site sites=12 geocoded=4 stack=reduced
+2026-11-18 11:55:59,297 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=13 commenters=0
+2026-11-18 11:55:59,343 [INFO] segment_b.run:   acronyms: 9 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-18 11:56:19,562 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 43 of 44 window pages included, 1 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 11:58:32,757 [INFO] segment_b.run:   critic: PASS=12, PASS_WITH_NOTE=1, RE_EXTRACT=2 over 15 fields
+2026-11-18 12:00:50,190 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 12:00:50,193 [INFO] segment_b.gate: p1074_35556036108041: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036108041/run_manifest.json
+2026-11-18 12:00:50,194 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 12:00:50,194 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=1, none=4, reduced_geocoder_stack=1
+2026-11-18 12:00:50,314 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 12:00:50,315 [INFO] segment_b.run:   done in 504s, $2.15
+2026-11-18 12:00:50,315 [INFO] __main__: [10/19] p1074_35556036522308
+2026-11-18 12:00:50,319 [INFO] segment_b.run: === p1074_35556036522308 | 'Vinyl chloride emission standard : environmental impact stat' (135 pages) ===
+2026-11-18 12:00:50,329 [INFO] segment_b.run:   3 chunks, 1 CEQ chapters detected
+2026-11-18 12:00:52,298 [INFO] segment_b.run:   M1: year=1976 type=Final
+2026-11-18 12:00:55,472 [INFO] m2: M2: 3 chunks, 1 CEQ-mapped chapters detected
+2026-11-18 12:03:37,871 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 12:03:41,470 [INFO] segment_b.run:   location: scope=national sites=0 geocoded=0 stack=reduced
+2026-11-18 12:03:45,247 [INFO] segment_b.run:   key_people: preparers=1 cooperating=0 consulted=0 commenters=0
+2026-11-18 12:03:45,285 [INFO] segment_b.run:   acronyms: 7 in glossary, 0 first-use rewrites, 7 undefined
+2026-11-18 12:05:35,187 [INFO] segment_b.run:   critic: PASS=10, PASS_WITH_NOTE=1, RE_EXTRACT=4 over 15 fields
+2026-11-18 12:08:08,440 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 12:08:08,443 [INFO] segment_b.gate: p1074_35556036522308: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036522308/run_manifest.json
+2026-11-18 12:08:08,443 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 12:08:08,443 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=1, none=4, reduced_geocoder_stack=1
+2026-11-18 12:08:08,538 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 12:08:08,539 [INFO] segment_b.run:   done in 438s, $1.99
+2026-11-18 12:08:08,539 [INFO] __main__: [11/19] p1074_35556036525772
+2026-11-18 12:08:08,546 [INFO] segment_b.run: === p1074_35556036525772 | 'Proposed endangered species conservation act of 1973 (incomp' (303 pages) ===
+2026-11-18 12:08:08,559 [INFO] segment_b.run:   7 chunks, 5 CEQ chapters detected
+2026-11-18 12:08:12,189 [INFO] segment_b.run:   M1: year=1973 type=Final
+2026-11-18 12:11:40,484 [INFO] m2: M2: 7 chunks, 5 CEQ-mapped chapters detected
+2026-11-18 12:15:14,512 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 12:15:18,119 [INFO] segment_b.run:   location: scope=national sites=0 geocoded=0 stack=reduced
+2026-11-18 12:15:23,189 [INFO] segment_b.run:   key_people: preparers=1 cooperating=0 consulted=0 commenters=0
+2026-11-18 12:15:23,246 [INFO] segment_b.run:   acronyms: 3 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-18 12:17:31,812 [INFO] segment_b.run:   critic: PASS=5, PASS_WITH_NOTE=4, RE_EXTRACT=6 over 15 fields
+2026-11-18 12:23:44,143 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 12:23:44,145 [INFO] segment_b.gate: p1074_35556036525772: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036525772/run_manifest.json
+2026-11-18 12:23:44,145 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 12:23:44,145 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=4, critic_verdict=3, none=4, reduced_geocoder_stack=1
+2026-11-18 12:23:44,212 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 12:23:44,212 [INFO] segment_b.run:   done in 936s, $3.03
+2026-11-18 12:23:44,212 [INFO] __main__: [12/19] p1074_35556036525913
+2026-11-18 12:23:44,213 [INFO] segment_b.run: === p1074_35556036525913 | 'Marijuana eradication project, Pulaski County : environmenta' (30 pages) ===
+2026-11-18 12:23:44,214 [INFO] segment_b.run:   1 chunks, 2 CEQ chapters detected
+2026-11-18 12:23:45,850 [INFO] segment_b.run:   M1: year=1972 type=Final
+2026-11-18 12:23:49,300 [INFO] m2: M2: 1 chunks, 2 CEQ-mapped chapters detected
+2026-11-18 12:25:47,177 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPSConnection(host='nominatim.openstreetmap.org', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable")': /search?q=Pulaski+County%2C+Indiana&format=json&limit=1
+2026-11-18 12:25:58,114 [INFO] segment_b.run:   M2: summary_of_interest = 4 claim(s)
+2026-11-18 12:26:23,828 [INFO] segment_b.run:   location: scope=site sites=7 geocoded=3 stack=reduced
+2026-11-18 12:26:35,702 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=6 commenters=0
+2026-11-18 12:26:35,711 [INFO] segment_b.run:   acronyms: 0 in glossary, 0 first-use rewrites, 1 undefined
+2026-11-18 12:28:25,357 [INFO] segment_b.run:   critic: PASS=10, PASS_WITH_NOTE=2, RE_EXTRACT=3 over 15 fields
+2026-11-18 12:29:20,265 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 12:29:20,267 [INFO] segment_b.gate: p1074_35556036525913: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036525913/run_manifest.json
+2026-11-18 12:29:20,268 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 12:29:20,268 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=7, none=4, reduced_geocoder_stack=1
+2026-11-18 12:29:20,321 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 12:29:20,321 [INFO] segment_b.run:   done in 336s, $0.90
+2026-11-18 12:29:20,321 [INFO] __main__: [13/19] p1074_35556036535615
+2026-11-18 12:29:20,323 [INFO] segment_b.run: === p1074_35556036535615 | 'Kendall Square urban renewal : environmental impact statemen' (101 pages) ===
+2026-11-18 12:29:20,327 [INFO] segment_b.run:   3 chunks, 1 CEQ chapters detected
+2026-11-18 12:29:22,223 [INFO] segment_b.run:   M1: year=1978 type=Final
+2026-11-18 12:29:26,490 [INFO] m2: M2: 3 chunks, 1 CEQ-mapped chapters detected
+2026-11-18 12:31:54,470 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 12:32:06,840 [INFO] segment_b.run:   location: scope=site sites=1 geocoded=1 stack=reduced
+2026-11-18 12:32:33,371 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=43 commenters=0
+2026-11-18 12:32:33,401 [INFO] segment_b.run:   acronyms: 15 in glossary, 0 first-use rewrites, 1 undefined
+2026-11-18 12:34:21,923 [INFO] segment_b.run:   critic: PASS=10, RE_EXTRACT=5 over 15 fields
+2026-11-18 12:38:55,220 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 12:38:55,222 [INFO] segment_b.gate: p1074_35556036535615: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036535615/run_manifest.json
+2026-11-18 12:38:55,222 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 12:38:55,222 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=3, critic_verdict=4, none=4, reduced_geocoder_stack=1
+2026-11-18 12:38:55,348 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 12:38:55,348 [INFO] segment_b.run:   done in 575s, $2.09
+2026-11-18 12:38:55,348 [INFO] __main__: [14/19] p1074_35556036543080
+2026-11-18 12:38:55,352 [INFO] segment_b.run: === p1074_35556036543080 | 'Boston demolition plan : environmental impact statement.' (233 pages) ===
+2026-11-18 12:38:55,362 [INFO] segment_b.run:   5 chunks, 4 CEQ chapters detected
+2026-11-18 12:38:57,216 [INFO] segment_b.run:   M1: year=1976 type=Final
+2026-11-18 12:39:01,450 [INFO] m2: M2: 5 chunks, 4 CEQ-mapped chapters detected
+2026-11-18 12:42:09,585 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 12:43:02,177 [INFO] segment_b.run:   location: scope=site sites=10 geocoded=10 stack=reduced
+2026-11-18 12:43:05,898 [INFO] segment_b.run:   key_people: preparers=2 cooperating=0 consulted=0 commenters=0
+2026-11-18 12:43:05,975 [INFO] segment_b.run:   acronyms: 11 in glossary, 0 first-use rewrites, 2 undefined
+2026-11-18 12:43:28,563 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 49 of 50 window pages included, 1 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 12:45:18,618 [INFO] segment_b.run:   critic: PASS=7, PASS_WITH_NOTE=4, RE_EXTRACT=4 over 15 fields
+2026-11-18 12:47:25,939 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 12:47:25,941 [INFO] segment_b.gate: p1074_35556036543080: 12/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036543080/run_manifest.json
+2026-11-18 12:47:25,941 [INFO] segment_b.run:   gate: 12 gated / 15 fields
+2026-11-18 12:47:25,941 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=2, none=3, reduced_geocoder_stack=1
+2026-11-18 12:47:26,018 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 12:47:26,018 [INFO] segment_b.run:   done in 511s, $2.25
+2026-11-18 12:47:26,018 [INFO] __main__: [15/19] p1074_35556036796613
+2026-11-18 12:47:26,021 [INFO] segment_b.run: === p1074_35556036796613 | 'New Panama Canal Treaty : environmental impact statement.' (180 pages) ===
+2026-11-18 12:47:26,035 [INFO] segment_b.run:   4 chunks, 4 CEQ chapters detected
+2026-11-18 12:47:27,866 [INFO] segment_b.run:   M1: year=1977 type=Draft
+2026-11-18 12:47:30,700 [INFO] m2: M2: 4 chunks, 4 CEQ-mapped chapters detected
+2026-11-18 12:50:30,048 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-18 12:50:33,081 [INFO] segment_b.run:   location: scope=international sites=0 geocoded=0 stack=reduced
+2026-11-18 12:50:36,724 [INFO] segment_b.run:   key_people: preparers=1 cooperating=0 consulted=0 commenters=0
+2026-11-18 12:50:36,795 [INFO] segment_b.run:   acronyms: 24 in glossary, 0 first-use rewrites, 4 undefined
+2026-11-18 12:50:55,852 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 38 of 52 window pages included, 14 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 12:53:09,881 [INFO] segment_b.run:   critic: PASS=6, PASS_WITH_NOTE=1, RE_EXTRACT=8 over 15 fields
+2026-11-18 12:59:31,241 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 37 of 43 window pages included, 6 omitted (0 of them CITED: []), mode=clustered
+2026-11-18 13:01:26,882 [WARNING] llm: LLM call failed (attempt 1/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 5s
+2026-11-18 13:01:33,072 [WARNING] llm: LLM call failed (attempt 2/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 15s
+2026-11-18 13:01:49,319 [WARNING] llm: LLM call failed (attempt 3/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 45s
+2026-11-18 13:02:35,478 [WARNING] llm: LLM call failed (attempt 4/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 120s
+2026-11-18 13:04:36,613 [WARNING] segment_b.critic: Critic call failed on summary_of_interest (opus): LLM call failed after 5 attempts: claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago)
+2026-11-18 13:04:36,722 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-18 13:04:36,724 [INFO] segment_b.gate: p1074_35556036796613: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036796613/run_manifest.json
+2026-11-18 13:04:36,724 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-18 13:04:36,724 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=3, critic_verdict=4, none=4, reduced_geocoder_stack=1
+2026-11-18 13:04:36,808 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-18 13:04:36,808 [INFO] segment_b.run:   done in 1031s, $3.48
+2026-11-18 13:04:36,809 [INFO] __main__: [16/19] p1074_35556036854040
+2026-11-18 13:04:36,823 [INFO] segment_b.run: === p1074_35556036854040 | 'Crow Indian ceded area, tracts II and III : environmental im' (775 pages) ===
+2026-11-18 13:04:36,932 [INFO] segment_b.run:   17 chunks, 5 CEQ chapters detected
+2026-11-18 13:04:38,116 [WARNING] llm: LLM call failed (attempt 1/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 5s
+2026-11-18 13:04:44,238 [WARNING] llm: LLM call failed (attempt 2/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 15s
+2026-11-18 13:05:00,334 [WARNING] llm: LLM call failed (attempt 3/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 45s
+2026-11-18 13:05:46,388 [WARNING] llm: LLM call failed (attempt 4/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 120s
+2026-11-18 13:07:47,527 [ERROR] segment_b.run:   FAILED: LLM call failed after 5 attempts: claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago)
+Traceback (most recent call last):
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/run.py", line 208, in process_doc
+    m1 = m1_mod.run_m1(work or {}, doc)
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/m1.py", line 367, in run_m1
+    "eis_type": extract_eis_type(doc),
+                ~~~~~~~~~~~~~~~~^^^^^
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/m1.py", line 253, in extract_eis_type
+    out = sonnet(
+        system=(
+    ...<7 lines>...
+        max_tokens=300,
+    )
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 746, in sonnet
+    return call_json(MODEL_SONNET, system, user, **kw)
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 733, in call_json
+    out, _ = call_json_with_usage(
+             ~~~~~~~~~~~~~~~~~~~~^
+        model, system, user,
+        ^^^^^^^^^^^^^^^^^^^^
+        max_tokens=max_tokens,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        temperature=temperature,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 704, in call_json_with_usage
+    raw, usage = call_with_usage(
+                 ~~~~~~~~~~~~~~~^
+        model, system, user,
+        ^^^^^^^^^^^^^^^^^^^^
+        max_tokens=max_tokens,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        temperature=temperature,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 673, in call_with_usage
+    raise RuntimeError(f"LLM call failed after {max_retries} attempts: {last_exc}")
+RuntimeError: LLM call failed after 5 attempts: claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago)
+2026-11-18 13:07:47,539 [INFO] segment_b.run:   done in 191s, $0.00
+2026-11-18 13:07:47,539 [INFO] __main__: [17/19] p1074_35556036855435
+2026-11-18 13:07:47,541 [INFO] segment_b.run: === p1074_35556036855435 | 'Rio Grande, Amistad hydroelectric plant : environmental impa' (92 pages) ===
+2026-11-18 13:07:47,547 [INFO] segment_b.run:   2 chunks, 4 CEQ chapters detected
+2026-11-18 13:07:48,656 [WARNING] llm: LLM call failed (attempt 1/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 5s
+2026-11-18 13:07:54,695 [WARNING] llm: LLM call failed (attempt 2/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 15s
+2026-11-18 13:08:10,623 [WARNING] llm: LLM call failed (attempt 3/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 45s
+2026-11-18 13:08:56,921 [WARNING] llm: LLM call failed (attempt 4/5): claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago). Retrying in 120s
+2026-11-18 13:10:58,674 [ERROR] segment_b.run:   FAILED: LLM call failed after 5 attempts: claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago)
+Traceback (most recent call last):
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/run.py", line 208, in process_doc
+    m1 = m1_mod.run_m1(work or {}, doc)
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/m1.py", line 367, in run_m1
+    "eis_type": extract_eis_type(doc),
+                ~~~~~~~~~~~~~~~~^^^^^
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/m1.py", line 253, in extract_eis_type
+    out = sonnet(
+        system=(
+    ...<7 lines>...
+        max_tokens=300,
+    )
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 746, in sonnet
+    return call_json(MODEL_SONNET, system, user, **kw)
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 733, in call_json
+    out, _ = call_json_with_usage(
+             ~~~~~~~~~~~~~~~~~~~~^
+        model, system, user,
+        ^^^^^^^^^^^^^^^^^^^^
+        max_tokens=max_tokens,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        temperature=temperature,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 704, in call_json_with_usage
+    raw, usage = call_with_usage(
+                 ~~~~~~~~~~~~~~~^
+        model, system, user,
+        ^^^^^^^^^^^^^^^^^^^^
+        max_tokens=max_tokens,
+        ^^^^^^^^^^^^^^^^^^^^^^
+        temperature=temperature,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_a/llm.py", line 673, in call_with_usage
+    raise RuntimeError(f"LLM call failed after {max_retries} attempts: {last_exc}")
+RuntimeError: LLM call failed after 5 attempts: claude -p error (success, status=429): You've hit your 5-hour limit · resets 1:50pm (America/Chicago)
+2026-11-18 13:10:58,675 [INFO] segment_b.run:   done in 191s, $0.00
+2026-11-24 09:40:05,915 [INFO] __main__: [1/4] p1074_35556036854040
+2026-11-24 09:40:06,543 [INFO] inventory: Loaded inventory from eis-inventory-2nd-pass(eis inventory 2nd pass csv).csv: 54105 unique accessions (of 54220 rows; 11 duplicate keys skipped)
+2026-11-24 09:40:06,566 [INFO] segment_b.run: === p1074_35556036854040 | 'Crow Indian ceded area, tracts II and III : environmental im' (775 pages) ===
+2026-11-24 09:40:06,675 [INFO] segment_b.run:   17 chunks, 5 CEQ chapters detected
+2026-11-24 09:40:08,317 [INFO] segment_b.run:   M1: year=1976 type=Draft
+2026-11-24 09:40:11,160 [INFO] m2: M2: 17 chunks, 5 CEQ-mapped chapters detected
+2026-11-24 09:44:44,563 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-24 09:45:19,335 [INFO] segment_b.run:   location: scope=site sites=10 geocoded=6 stack=reduced
+2026-11-24 09:45:25,275 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=4 commenters=0
+2026-11-24 09:45:25,457 [INFO] segment_b.run:   acronyms: 19 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-24 09:47:33,016 [INFO] segment_b.run:   critic: HUMAN_REVIEW=1, PASS=6, PASS_WITH_NOTE=1, RE_EXTRACT=7 over 15 fields
+2026-11-24 09:56:02,007 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-24 09:56:02,009 [INFO] segment_b.gate: p1074_35556036854040: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036854040/run_manifest.json
+2026-11-24 09:56:02,010 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-24 09:56:02,010 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=2, critic_verdict=1, none=4, policy_private_individual=1, reduced_geocoder_stack=1, summary_source_incomplete=6
+2026-11-24 09:56:02,121 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-24 09:56:02,121 [INFO] segment_b.run:   done in 956s, $4.69
+2026-11-24 09:56:02,121 [INFO] __main__: [2/4] p1074_35556036855435
+2026-11-24 09:56:02,123 [INFO] segment_b.run: === p1074_35556036855435 | 'Rio Grande, Amistad hydroelectric plant : environmental impa' (92 pages) ===
+2026-11-24 09:56:02,129 [INFO] segment_b.run:   2 chunks, 4 CEQ chapters detected
+2026-11-24 09:56:05,258 [INFO] segment_b.run:   M1: year=1976 type=Draft
+2026-11-24 09:56:08,596 [INFO] m2: M2: 2 chunks, 4 CEQ-mapped chapters detected
+2026-11-24 09:58:54,471 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-24 09:58:58,060 [INFO] segment_b.run:   location: scope=international sites=0 geocoded=0 stack=reduced
+2026-11-24 09:59:11,120 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=21 commenters=0
+2026-11-24 09:59:11,157 [INFO] segment_b.run:   acronyms: 7 in glossary, 0 first-use rewrites, 1 undefined
+2026-11-24 10:01:35,838 [INFO] segment_b.run:   critic: PASS=7, PASS_WITH_NOTE=4, RE_EXTRACT=4 over 15 fields
+2026-11-24 10:04:16,813 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-24 10:04:16,815 [INFO] segment_b.gate: p1074_35556036855435: 11/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036855435/run_manifest.json
+2026-11-24 10:04:16,815 [INFO] segment_b.run:   gate: 11 gated / 15 fields
+2026-11-24 10:04:16,815 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=5, critic_verdict=2, none=4, reduced_geocoder_stack=1
+2026-11-24 10:04:16,961 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-24 10:04:16,961 [INFO] segment_b.run:   done in 495s, $2.25
+2026-11-24 10:04:16,961 [INFO] __main__: [3/4] p1074_35556036861656
+2026-11-24 10:04:16,965 [INFO] segment_b.run: === p1074_35556036861656 | 'Motor carrier commercial zones and terminal areas : environm' (216 pages) ===
+2026-11-24 10:04:16,973 [INFO] segment_b.run:   5 chunks, 5 CEQ chapters detected
+2026-11-24 10:04:19,446 [INFO] segment_b.run:   M1: year=1977 type=Unknown
+2026-11-24 10:04:22,349 [INFO] segment_b.run:   year adjudicated 1977 -> 1976 (cover, high)
+2026-11-24 10:04:22,349 [INFO] m2: M2: 5 chunks, 5 CEQ-mapped chapters detected
+2026-11-24 10:07:20,328 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-24 10:07:23,697 [INFO] segment_b.run:   location: scope=national sites=0 geocoded=0 stack=reduced
+2026-11-24 10:07:47,348 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=15 commenters=12
+2026-11-24 10:07:47,378 [INFO] segment_b.run:   acronyms: 12 in glossary, 0 first-use rewrites, 9 undefined
+2026-11-24 10:10:27,440 [INFO] segment_b.run:   critic: HUMAN_REVIEW=1, PASS=6, PASS_WITH_NOTE=3, RE_EXTRACT=5 over 15 fields
+2026-11-24 10:12:39,143 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-24 10:12:39,146 [INFO] segment_b.gate: p1074_35556036861656: 12/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556036861656/run_manifest.json
+2026-11-24 10:12:39,146 [INFO] segment_b.run:   gate: 12 gated / 15 fields
+2026-11-24 10:12:39,146 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=1, none=3, policy_private_individual=1, reduced_geocoder_stack=1
+2026-11-24 10:12:39,297 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-24 10:12:39,297 [INFO] segment_b.run:   done in 502s, $2.24
+2026-11-24 10:12:39,298 [INFO] __main__: [4/4] p1074_35556038062691
+2026-11-24 10:12:39,301 [INFO] segment_b.run: === p1074_35556038062691 | 'San Jose community development block grant 3-year plan, July' (197 pages) ===
+2026-11-24 10:12:39,312 [INFO] segment_b.run:   5 chunks, 3 CEQ chapters detected
+2026-11-24 10:12:41,669 [INFO] segment_b.run:   M1: year=1978 type=Final
+2026-11-24 10:12:45,198 [INFO] m2: M2: 5 chunks, 3 CEQ-mapped chapters detected
+2026-11-24 10:15:30,178 [INFO] segment_b.run:   M2: summary_of_interest = 6 claim(s)
+2026-11-24 10:16:24,852 [WARNING] urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='nominatim.openstreetmap.org', port=443): Read timed out. (read timeout=15)")': /search?q=Alma+CNRA%2C+San+Jose%2C+CA&format=json&limit=1&addressdetails=1
+2026-11-24 10:16:39,360 [INFO] segment_b.run:   location: scope=site sites=13 geocoded=10 stack=reduced
+2026-11-24 10:17:20,782 [INFO] segment_b.run:   key_people: preparers=0 cooperating=0 consulted=41 commenters=3
+2026-11-24 10:17:20,829 [INFO] segment_b.run:   acronyms: 14 in glossary, 0 first-use rewrites, 0 undefined
+2026-11-24 10:17:42,669 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 41 of 43 window pages included, 2 omitted (0 of them CITED: []), mode=clustered
+2026-11-24 10:18:23,654 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 34 of 39 window pages included, 5 omitted (0 of them CITED: []), mode=clustered
+2026-11-24 10:20:23,915 [WARNING] llm: us.anthropic.claude-sonnet-4-6 used 2348/2000 output tokens (117.4% of budget). Raise max_tokens at this call site before it truncates on a longer document.
+2026-11-24 10:20:23,921 [INFO] segment_b.run:   critic: PASS=5, PASS_WITH_NOTE=1, RE_EXTRACT=9 over 15 fields
+2026-11-24 10:24:07,849 [WARNING] segment_b.critic: EVIDENCE cap of 80000 chars bit: 32 of 36 window pages included, 4 omitted (0 of them CITED: []), mode=clustered
+2026-11-24 10:26:47,731 [WARNING] segment_b.gate: null-tag rate exceeds 15% in bucket(s) ['M1', 'summary_narrative', 'summary_numeric', 'key_people']: the taxonomy needs a v(N+1) refresh with new T19+ codes (MCAL_PLAN 6). Not a halt.
+2026-11-24 10:26:47,734 [INFO] segment_b.gate: p1074_35556038062691: 12/15 fields gated to HUMAN_REVIEW -> /home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/segment_b/output/p1074_35556038062691/run_manifest.json
+2026-11-24 10:26:47,734 [INFO] segment_b.run:   gate: 12 gated / 15 fields
+2026-11-24 10:26:47,734 [INFO] segment_b.run:   reasons: bucket_degenerate_severe=3, bucket_saturated=6, critic_verdict=2, none=3, reduced_geocoder_stack=1
+2026-11-24 10:26:47,886 [INFO] segment_b.run:   sheets: blind, reveal
+2026-11-24 10:26:47,886 [INFO] segment_b.run:   done in 849s, $3.17

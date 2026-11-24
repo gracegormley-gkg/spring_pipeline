@@ -6,15 +6,15 @@
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "no",
-      "Q2": "n/a",
+      "Q2": "no",
       "Q3": "n/a",
       "Q4": "n/a",
-      "Q5": "n/a",
+      "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "n/a",
       "Q7": "yes",
       "Q8": "n/a",
-      "Q9": "n/a",
+      "Q9": "no",
       "Q10": "n/a"
     },
     "composite": 0.15,
@@ -42,6 +42,8 @@
     },
     "quote_verdict": "no",
     "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -52,10 +54,22 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted value is an empty list with no cited pages and no explicit 'alternatives_chapter_not_found' status. This is a silent empty list, which is never acceptable per the field-specific rules. A fresh extraction of the alternatives chapter is warranted.; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "note": "The extracted value is a bare empty list with no cited pages and no explicit `alternatives_chapter_not_found` status. Per field-specific rule 1, a silent empty list is never acceptable and must be re-extracted.; evidence_quote_null_consistent_with_RE_EXTRACT; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [],
       "pages_included": [],
@@ -67,7 +81,7 @@
   },
   "eis_type": {
     "extracted_value": "Final",
-    "evidence_quote": "Foreword to the Final Environmental Impact Statement for the City of San Jose's Community Development Block Grant Three Year Plan",
+    "evidence_quote": "FINAL\nPREPARED PURSUANT TO TITLE I\nOF THE HOUSING AND COMMUNITY\nDEVELOPMENT ACT OF 1974",
     "source_pages": [
       1,
       2,
@@ -111,11 +125,11 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 3,
+      "matched_page": 1,
       "normalized_match_span": [
-        3,
+        1,
         0,
-        129
+        87
       ],
       "pages_searched": [
         1,
@@ -124,11 +138,15 @@
         4,
         5
       ],
-      "numeric_ok": null,
-      "quote_numbers": [],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1974"
+      ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -164,102 +182,380 @@
   },
   "key_people": {
     "extracted_value": {
-      "agency_preparers": [
-        {
-          "name": "James L. Goggin",
-          "role": "Preparer/Contact for EIR",
-          "organization": "David J. Powers and Associates",
-          "bucket": "agency_preparers",
-          "evidence": [
-            {
-              "quote": "Mr. James L. Goggin\nDavid J. Powers and Associates\n1530 The Alameda, Suite 200\nSan Jose, CA 95126",
-              "source_pages": [
-                "6"
-              ],
-              "quote_verified": true
-            }
-          ]
-        }
-      ],
+      "agency_preparers": [],
       "cooperating_agencies": [],
       "consulted_entities": [
         {
-          "name": "Arthur Ogilvie, Ph,D.",
+          "name": "Dr. Knox Mellon, State of California Department of Parks and Recreation",
           "bucket": "consulted_entities",
           "role": "consulted_agency",
           "evidence": [
             {
-              "quote": "Arthur Ogilvie, Ph,D.",
+              "quote": "Response to comments from Dr. Knox Mellon, State of California Department of Parks and Recreation.",
               "source_pages": [
-                "173"
+                "15"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Beth Perlmutter",
+          "name": "Office of Historical Preservation",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Beth Perlmutter",
+              "quote": "The Office of Historical Preservation is furnished a copy by the State Clearinghouse, to which we furnished five (5) copies.",
               "source_pages": [
-                "173"
+                "15"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Attendance Division",
+          "name": "Gene Saalwaechter, Director of Parks and Recreation",
           "bucket": "consulted_entities",
           "role": "consulted_agency",
           "evidence": [
             {
-              "quote": "Attendance Division",
+              "quote": "Response to comments from Gene Saalwaechter, Director of Parks and Recreation, is on errata sheet.",
               "source_pages": [
-                "173"
+                "15"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Bob Shields",
+          "name": "Gordon Schmelzer",
           "bucket": "consulted_entities",
           "role": "consulted_agency",
           "evidence": [
             {
-              "quote": "Bob Shields",
+              "quote": "Response to comment from Gordon Schmelzer is on errata sheet.",
               "source_pages": [
-                "173"
+                "15"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Gary Thompson",
+          "name": "United States Environmental Protection Agency, Region IX, San Francisco, CA",
           "bucket": "consulted_entities",
           "role": "consulted_agency",
           "evidence": [
             {
-              "quote": "Gary Thompson",
+              "quote": "Response to comments from United States Environmental Protection Agency, Region IX, San Francisco, CA.",
               "source_pages": [
-                "173"
+                "16"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Hugh Baker",
+          "name": "City of San Jose, Public Works Department, Engineering Services",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Hugh Baker",
+              "quote": "City of San Jose, Public Works Department, Engineering Services",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of San Jose, Public Works Department, Transportation Planning",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "City of San Jose, Public Works Department, Transportation Planning",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of San Jose, Public Works Department, Hydraulics",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "City of San Jose, Public Works Department, Hydraulics",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of San Jose, Parks and Recreation Department",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "City of San Jose, Parks and Recreation Department",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of San Jose, Public Library, Main Branch",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "City of San Jose, Public Library, Main Branch",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of San Jose, Historical Landmarks Commission",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "City of San Jose, Historical Landmarks Commission",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "City of San Jose, Redevelopment Agency",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "City of San Jose, Redevelopment Agency",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "County of Santa Clara, Planning Department",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "County of Santa Clara, Planning Department",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Santa Clara Valley Water District",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Santa Clara Valley Water District",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "County of Santa Clara, Historical Heritage Commission",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "County of Santa Clara, Historical Heritage Commission",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Society for California Archaeology",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Society for California Archaeology",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Association of Bay Area Governments",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Association of Bay Area Governments",
+              "source_pages": [
+                "22"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "State Clearinghouse",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "State Clearinghouse",
+              "source_pages": [
+                "15"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Department of Housing and Urban Development",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Department of Housing and Urban Development",
+              "source_pages": [
+                "7"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "U. S. Environmental Protection Agency",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "U. S. Environmental Protection Agency",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Bay Area Pollution Control District",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Bay Area Pollution Control District",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "San Jose Unified School District",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "San Jose Unified School District",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "East Side Union High School District",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "East Side Union High School District",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Santa Clara Unified School District",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Santa Clara Unified School District",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "San Jose City Clerk",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "San Jose City Clerk",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "San Jose Planning Commission",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "San Jose Planning Commission",
+              "source_pages": [
+                "31"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Ted Tedesco, City Manager",
+          "bucket": "consulted_entities",
+          "role": "recipient_of_draft",
+          "evidence": [
+            {
+              "quote": "Ted Tedesco, City Manager",
               "source_pages": [
                 "4"
               ],
@@ -268,448 +564,196 @@
           ]
         },
         {
-          "name": "Shirley Harris",
+          "name": "San Jose Alliance of Homeowners",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Shirley Harris",
+              "quote": "San Jose Alliance of Homeowners",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Margaret Cohen",
+          "name": "Tony Bennetti, City of San Jose Attorney's Office",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Margaret Cohen",
+              "quote": "Tony Bennetti, City of San Jose Attorney's Office",
               "source_pages": [
-                "10"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Bonnie Bamberg",
+          "name": "Meadowfair Neighborhood Association",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Bonnie Bamberg",
+              "quote": "Meadowfair Neighborhood Association",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Kathy Kaiser",
+          "name": "Father Goode, Alviso Neighborhood Council",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Kathy Kaiser",
+              "quote": "Father Goode, Alviso Neighborhood Council",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Dennis Korbiak",
+          "name": "Miguel Ramos",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Dennis Korbiak",
+              "quote": "Miguel Ramos",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Norman LaPointe",
+          "name": "Juanita Lennon",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Norman LaPointe",
+              "quote": "Juanita Lennon",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Howard Overhouse",
+          "name": "Manuel Juarez",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Howard Overhouse",
+              "quote": "Manuel Juarez",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Ed Lukus",
+          "name": "Susanne Wilson",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Ed Lukus",
+              "quote": "Susanne Wilson",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Orville Welsh",
+          "name": "Bill Wells",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Orville Welsh",
+              "quote": "Bill Wells",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Martin Sawa",
+          "name": "Borg Haugen",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Martin Sawa",
+              "quote": "Borg Haugen",
               "source_pages": [
-                "5"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "John Brezzo",
+          "name": "Bobbie Fischler",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "John Brezzo",
+              "quote": "Bobbie Fischler",
               "source_pages": [
-                "41"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Charles Kahr",
+          "name": "William Bell",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Charles Kahr",
+              "quote": "William Bell",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Gene Itogawa",
+          "name": "I. Christopher Aguilera",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Gene Itogawa",
+              "quote": "I. Christopher Aguilera",
               "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
           ]
         },
         {
-          "name": "Tad Masaoka",
+          "name": "Joyce Ellington",
           "bucket": "consulted_entities",
-          "role": "consulted_agency",
+          "role": "recipient_of_draft",
           "evidence": [
             {
-              "quote": "Tad Masaoka",
+              "quote": "Joyce Ellington",
               "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "Santa Clara County Planning Dept.",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "Santa Clara County Planning Dept.",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "Santa Clara County Office of Education",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "Santa Clara County Office of Education",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Public Works Dept., Hydraulics Div.",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Public Works Dept., Hydraulics Div.",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Public Works Dept., Transportation D",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Public Works Dept., Transportation D",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose City Planning Department",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose City Planning Department",
-              "source_pages": [
-                "98"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose City Dept. of Property and Code Enforcement",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose City Dept. of Property and Code Enforcement",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose City Dept. of Property & Code Enforcement",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose City Dept. of Property & Code Enforcement",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Historic Landmarks Commission",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Historic Landmarks Commission",
-              "source_pages": [
-                "35"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Planning Department",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Planning Department",
-              "source_pages": [
-                "152"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Parks and Recreation Dept.",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Parks and Recreation Dept.",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose City Fire Dept., Support Bureau",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose City Fire Dept., Support Bureau",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose City Police Dept., Research Div.",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose City Police Dept., Research Div.",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Public Works Dept., Hydraulic Div.",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Public Works Dept., Hydraulic Div.",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Parks & Recreation Dept.",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Parks & Recreation Dept.",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "San Jose Dept. of Property & Code Enforcement, Housing Division",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "San Jose Dept. of Property & Code Enforcement, Housing Division",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "George S. Nolte and Associates",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "George S. Nolte and Associates",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "State Office of Historic Preservation",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "State Office of Historic Preservation",
-              "source_pages": [
-                "173"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "U.S. Dept. of Housing & Urban Development",
-          "bucket": "consulted_entities",
-          "role": "consulted_agency",
-          "evidence": [
-            {
-              "quote": "U.S. Dept. of Housing & Urban Development",
-              "source_pages": [
-                "173"
+                "31"
               ],
               "quote_verified": true
             }
@@ -748,6 +792,36 @@
           ]
         },
         {
+          "name": "Mellon",
+          "bucket": "public_commenters",
+          "kind": "official",
+          "affiliation": "State of California Department of Parks and Recreation",
+          "stance": "neutral",
+          "capacity": {
+            "capacity": "non_private",
+            "basis": "institutional_identification_in_cited_passage",
+            "non_private_cues": [
+              "title:dr.",
+              "org:department of"
+            ],
+            "private_cues": [],
+            "name_located_in_passage": true,
+            "requires_human_review": false
+          },
+          "human_review": false,
+          "heading": "RESPONSE TO COMMENTS",
+          "heading_pages": "15-41",
+          "evidence": [
+            {
+              "quote": "The Office of Historical Preservation would appreciate an opportunity to review and comment on the EIR/EIS prepared for the Block Grant Program.",
+              "source_pages": [
+                "15"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
           "name": "United States Environmental Protection Agency, Region IX",
           "bucket": "public_commenters",
           "kind": "organization",
@@ -778,27 +852,23 @@
       ],
       "comment_response_present": true
     },
-    "evidence_quote": "Mr. James L. Goggin\nDavid J. Powers and Associates\n1530 The Alameda, Suite 200\nSan Jose, CA 95126",
+    "evidence_quote": "Response to comments from Dr. Knox Mellon, State of California Department of Parks and Recreation.",
     "source_pages": [
       4,
-      5,
-      6,
-      10,
+      7,
       15,
-      35,
-      41,
-      98,
-      152,
-      173
+      16,
+      22,
+      31
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
-      "Q1": "no",
+      "Q1": "yes",
       "Q2": "yes",
-      "Q3": "yes",
+      "Q3": "no",
       "Q4": "yes",
       "Q5": "no",
-      "Q6a": "n/a",
+      "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "n/a",
       "Q8": "n/a",
@@ -806,25 +876,25 @@
       "Q10": "no",
       "Q11": "n/a"
     },
-    "composite": 0.4,
+    "composite": 0.6,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T01_missing_citation",
+    "gate_reason": "bucket_saturated",
+    "failure_tag": "T04_undefined_acronym",
     "bucket": "key_people",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "PASS_WITH_NOTE",
     "verdict_before_override": null,
     "gate_reasons": [
-      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 0.5,
-      "s_critic": 0.3,
+      "s_critic": 0.7,
       "s_source": null,
-      "s_citation": 0.97561,
+      "s_citation": 0.977273,
       "s_shard": null,
       "s_acronym": null
     },
@@ -833,11 +903,11 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 6,
+      "matched_page": 15,
       "normalized_match_span": [
-        6,
-        82,
-        174
+        15,
+        121,
+        215
       ],
       "pages_searched": [
         2,
@@ -848,49 +918,36 @@
         7,
         8,
         9,
-        10,
-        11,
-        12,
         13,
         14,
         15,
         16,
         17,
-        33,
-        34,
-        35,
-        36,
-        37,
-        39,
-        40,
-        41,
-        42,
-        43,
-        96,
-        97,
-        98,
-        99,
-        100,
-        150,
-        151,
-        152,
-        153,
-        154,
-        171,
-        172,
-        173,
-        174,
-        175
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        29,
+        30,
+        31,
+        32,
+        33
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "1530",
-        "200",
-        "95126"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 44,
+      "n_located": 43,
+      "n_exact_page": 43,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": false,
@@ -901,22 +958,18 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The EPA (United States Environmental Protection Agency, Region IX) public_commenters entry has source_pages: [] \u2014 an empty citation array. The supporting quote appears on page 16 of the document (within the Response to Comments section), but that page is not cited in the evidence array. The extraction pipeline itself flagged this as unverified. All other entries appear well-supported.",
+    "note": "NAAQS appears in the EPA commenter evidence quote without expansion within the extracted field. The document expands it as 'National Ambient Air Quality Standards (NAAQS)' on pages 12 and 16, but the field itself does not gloss it on first use. The EPA commenter entry carries source_pages:[] and quote_verified:false in extraction metadata; however, the quoted text is present verbatim on page 16 wi",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
         4,
-        5,
-        6,
-        10,
+        7,
         15,
-        35,
-        41,
-        98,
-        152,
-        173
+        16,
+        22,
+        31
       ],
       "pages_included": [
         2,
@@ -935,36 +988,27 @@
         15,
         16,
         17,
-        33,
-        34,
-        35,
-        36,
-        37,
-        39,
-        40,
-        41,
-        42,
-        43,
-        96,
-        97,
-        98,
-        99,
-        100,
-        150,
-        151,
-        152,
-        153,
-        154,
-        171,
-        172,
-        173,
-        174,
-        175
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
       ],
       "pages_omitted": [],
-      "window_mode": "clustered",
+      "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 64089
+      "n_chars": 48408
     }
   },
   "lead_agency": {
@@ -985,8 +1029,8 @@
       "Q4": "n/a",
       "Q5": "no",
       "Q6a": "n/a",
-      "Q6b": "yes",
-      "Q7": "yes",
+      "Q6b": "no",
+      "Q7": "no",
       "Q8": "n/a"
     },
     "composite": 0.65,
@@ -1012,6 +1056,8 @@
     },
     "quote_verdict": null,
     "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1021,11 +1067,23 @@
       "N_wrong_docs": 3
     },
     "critic_overrides": [],
-    "off_vocabulary_failure_tag": "T03_outside_text_fabrication",
-    "note": "critic_failure_tag_off_vocabulary:T03_outside_text_fabrication; The extracted value claims 'Department of Housing and Urban Development' as the lead agency, but no such designation appears in the cited pages (1\u20133). The pages show this is a City of San Jose Community Development Block Grant EIS, and while HUD is implicated by the CDBG program context, the cited pages do not name HUD as the lead agency. The document appears to be prepared by the City of San Jose; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "off_vocabulary_failure_tag": null,
+    "note": "Pages 1\u20133 (and 4\u20135) contain no substring identifying the Department of Housing and Urban Development as a lead agency. The document is a City of San Jose Community Development Block Grant EIS; HUD is implicated by the CDBG program context but is never named on the cited pages as the lead agency. The extracted value is unverifiable from the cited evidence. Additionally, the document appears to be p; evidence_quote_null_consistent_with_RE_EXTRACT; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
         1,
@@ -1055,7 +1113,7 @@
             "neighborhood": null,
             "city": "San Jose",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
@@ -1070,13 +1128,55 @@
           ]
         },
         {
+          "name": "Backesto Park",
+          "admin_hierarchy": {
+            "poi": "Backesto Park",
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": null,
+            "state": "CA",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "Page 8. Second paragraph under Backesto Park discussion",
+              "source_pages": [
+                "5"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Olinder neighborhood",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": "Olinder",
+            "city": "San Jose",
+            "county": null,
+            "state": "CA",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "Santa Clara County Archeological Site #230 is located in the vicinity of the Olinder neighborhood",
+              "source_pages": [
+                "6"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
           "name": "Alviso",
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
-            "city": "San Jose",
+            "city": "Alviso",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
@@ -1091,54 +1191,13 @@
           ]
         },
         {
-          "name": "Olinder neighborhood",
-          "admin_hierarchy": {
-            "poi": null,
-            "neighborhood": "Olinder",
-            "city": "San Jose",
-            "county": null,
-            "state": "California",
-            "country": null
-          },
-          "role": "primary",
-          "evidence": [
-            {
-              "quote": "Santa Clara County Archeological Site #230 is located in the vicinity of the Olinder neighborhood.",
-              "source_pages": [
-                "6"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "Backesto Park",
-          "admin_hierarchy": {
-            "poi": "Backesto Park",
-            "neighborhood": null,
-            "city": "San Jose",
-            "county": null,
-            "state": "California",
-            "country": null
-          },
-          "role": "primary",
-          "evidence": [
-            {
-              "quote": "The recommended improvements to Backesto Park include the construction of a shelter-type recreation building",
-              "source_pages": [],
-              "quote_verified": false,
-              "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
-            }
-          ]
-        },
-        {
           "name": "Alma Neighborhood Center",
           "admin_hierarchy": {
             "poi": "Alma Neighborhood Center",
             "neighborhood": null,
             "city": "San Jose",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
@@ -1153,13 +1212,34 @@
           ]
         },
         {
+          "name": "Alma CNRA",
+          "admin_hierarchy": {
+            "poi": "Alma CNRA",
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": null,
+            "state": "CA",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "Discussion under Alma CNRA to read",
+              "source_pages": [
+                "5"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
           "name": "Plata Arroyo Park",
           "admin_hierarchy": {
             "poi": "Plata Arroyo Park",
             "neighborhood": null,
             "city": "San Jose",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
@@ -1176,11 +1256,11 @@
         {
           "name": "Gardner CNRA",
           "admin_hierarchy": {
-            "poi": null,
-            "neighborhood": "Gardner",
+            "poi": "Gardner CNRA",
+            "neighborhood": null,
             "city": "San Jose",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
@@ -1197,40 +1277,19 @@
         {
           "name": "Alviso CNRA",
           "admin_hierarchy": {
-            "poi": null,
-            "neighborhood": "Alviso",
-            "city": "San Jose",
+            "poi": "Alviso CNRA",
+            "neighborhood": null,
+            "city": "Alviso",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
           "evidence": [
             {
-              "quote": "Consultation with a qualified archaeologist should precede all excavations for sewer lines and building foundations in the Alviso/CNRA",
+              "quote": "construction of street and sewer improvements taking place in the Gardner and Alviso CNRA's",
               "source_pages": [
-                "15"
-              ],
-              "quote_verified": true
-            }
-          ]
-        },
-        {
-          "name": "Alma CNRA",
-          "admin_hierarchy": {
-            "poi": null,
-            "neighborhood": "Alma",
-            "city": "San Jose",
-            "county": null,
-            "state": "California",
-            "country": null
-          },
-          "role": "primary",
-          "evidence": [
-            {
-              "quote": "Page 98, D. Flora and Fauna, Alma CNRA",
-              "source_pages": [
-                "27"
+                "24"
               ],
               "quote_verified": true
             }
@@ -1243,7 +1302,7 @@
             "neighborhood": "Alum Rock",
             "city": "San Jose",
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "primary",
@@ -1264,7 +1323,7 @@
             "neighborhood": null,
             "city": null,
             "county": "San Diego",
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "reference",
@@ -1285,15 +1344,36 @@
             "neighborhood": null,
             "city": null,
             "county": null,
-            "state": "California",
+            "state": "CA",
             "country": null
           },
           "role": "reference",
           "evidence": [
             {
-              "quote": "the Bay Area has been designated as a nonattainment area for CO, and O.",
+              "quote": "since the Bay Area has been designated as a nonattainment area for CO, and O.",
               "source_pages": [
                 "12"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Santa Clara Valley",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": "CA",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "The major excess area is the Santa Clara Valley, centered on San Jose and extending to Sunnyvale.",
+              "source_pages": [
+                "18"
               ],
               "quote_verified": true
             }
@@ -1303,16 +1383,16 @@
       "is_multi_site": true,
       "geocoded": [
         {
-          "lat": 37.357471,
-          "lon": -121.906084,
+          "lat": 37.348605,
+          "lon": -121.904328,
           "bbox": [
-            -121.906134,
-            37.357421,
-            -121.906034,
-            37.357521
+            -121.905814,
+            37.34791,
+            -121.902891,
+            37.349313
           ],
           "source": "nominatim",
-          "confidence": 0.664,
+          "confidence": 0.45,
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
@@ -1322,11 +1402,11 @@
             "country": "United States"
           },
           "level": "poi",
-          "query": "City of San Jose, San Jose, California",
-          "matched_name": "Diocese of San Jos\u00e9 Chancery Office, 1150, North 1st Street, Japantown, San Jose, Santa Clara County, California, 95112, United States",
+          "query": "City of San Jose, San Jose, CA",
+          "matched_name": "City of San Jos\u00e9 Employee Parking Lot, Guadalupe Parkway, Civic Center, Japantown, San Jose, Santa Clara County, California, 95110, United States",
           "bbox_synthetic": false,
-          "importance": 0.429,
-          "confident": true,
+          "importance": 0.0,
+          "confident": false,
           "stack": "reduced",
           "accepted_level": "poi",
           "acceptance_reason": "poi_city_matches_document_city",
@@ -1334,16 +1414,16 @@
           "role": "primary"
         },
         {
-          "lat": 37.426051,
-          "lon": -121.975237,
+          "lat": 37.352483,
+          "lon": -121.884607,
           "bbox": [
-            -122.046227,
-            37.411756,
-            -121.923585,
-            37.469148
+            -121.886017,
+            37.350828,
+            -121.882818,
+            37.353651
           ],
           "source": "nominatim",
-          "confidence": 0.601,
+          "confidence": 0.572,
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
@@ -1353,15 +1433,15 @@
             "country": "United States"
           },
           "level": "poi",
-          "query": "Alviso, San Jose, California",
-          "matched_name": "Alviso, San Jose, Santa Clara County, California, 95002, United States",
+          "query": "Backesto Park, San Jose, CA",
+          "matched_name": "Backesto Park, 520, Luna Park, San Jose, Santa Clara County, California, 95113, United States",
           "bbox_synthetic": false,
-          "importance": 0.303,
-          "confident": true,
+          "importance": 0.243,
+          "confident": false,
           "stack": "reduced",
           "accepted_level": "poi",
           "acceptance_reason": "poi_city_matches_document_city",
-          "site_name": "Alviso",
+          "site_name": "Backesto Park",
           "role": "primary"
         },
         {
@@ -1384,7 +1464,7 @@
             "country": "United States"
           },
           "level": "neighborhood",
-          "query": "Olinder, San Jose, California",
+          "query": "Olinder, San Jose, CA",
           "matched_name": "Selma Olinder Park, Little Portugal, San Jose, Santa Clara County, California, United States",
           "bbox_synthetic": false,
           "importance": 0.08,
@@ -1397,66 +1477,105 @@
           "role": "primary"
         },
         {
-          "lat": 37.352483,
-          "lon": -121.884607,
+          "lat": 61.066692,
+          "lon": -107.991707,
           "bbox": [
-            -121.886017,
-            37.350828,
-            -121.882818,
-            37.353648
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
           ],
           "source": "nominatim",
-          "confidence": 0.572,
+          "confidence": 0.85,
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
-            "city": "San Jose",
-            "county": "Santa Clara County",
-            "state": "California",
-            "country": "United States"
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
           },
-          "level": "poi",
-          "query": "Backesto Park, San Jose, California",
-          "matched_name": "Backesto Park, Luna Park, San Jose, Santa Clara County, California, United States",
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
           "bbox_synthetic": false,
-          "importance": 0.243,
-          "confident": false,
+          "importance": 0.908,
+          "confident": true,
           "stack": "reduced",
-          "accepted_level": "poi",
-          "acceptance_reason": "poi_city_matches_document_city",
-          "site_name": "Backesto Park",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ],
+          "site_name": "Alviso",
           "role": "primary"
         },
         {
-          "lat": 37.336166,
-          "lon": -121.890591,
+          "lat": 61.066692,
+          "lon": -107.991707,
           "bbox": [
-            -122.046227,
-            37.12316,
-            -121.585844,
-            37.469148
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
           ],
           "source": "nominatim",
-          "confidence": 0.791,
+          "confidence": 0.85,
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
-            "city": "San Jose",
-            "county": "Santa Clara County",
-            "state": "California",
-            "country": "United States"
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
           },
-          "level": "city",
-          "query": "San Jose, California",
-          "matched_name": "San Jose, Santa Clara County, California, United States",
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
           "bbox_synthetic": false,
-          "importance": 0.681,
+          "importance": 0.908,
           "confident": true,
           "stack": "reduced",
-          "accepted_level": "city",
-          "acceptance_reason": "bbox_contained_in_state",
-          "failed_containment_checks": [],
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ],
           "site_name": "Alma Neighborhood Center",
+          "role": "primary"
+        },
+        {
+          "lat": 61.066692,
+          "lon": -107.991707,
+          "bbox": [
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
+          },
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
+          "bbox_synthetic": false,
+          "importance": 0.908,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ],
+          "site_name": "Alma CNRA",
           "role": "primary"
         },
         {
@@ -1479,7 +1598,7 @@
             "country": "United States"
           },
           "level": "poi",
-          "query": "Plata Arroyo Park, San Jose, California",
+          "query": "Plata Arroyo Park, San Jose, CA",
           "matched_name": "Plata Arroyo Park, Little Portugal, San Jose, Santa Clara County, California, 95116, United States",
           "bbox_synthetic": false,
           "importance": 0.08,
@@ -1491,99 +1610,71 @@
           "role": "primary"
         },
         {
-          "lat": 37.303341,
-          "lon": -121.922272,
+          "lat": 61.066692,
+          "lon": -107.991707,
           "bbox": [
-            -121.932272,
-            37.293341,
-            -121.912272,
-            37.313341
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
           ],
           "source": "nominatim",
-          "confidence": 0.49,
+          "confidence": 0.85,
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
-            "city": "San Jose",
-            "county": "Santa Clara County",
-            "state": "California",
-            "country": "United States"
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
           },
-          "level": "neighborhood",
-          "query": "Gardner, San Jose, California",
-          "matched_name": "Gardner, Dry Creek, San Jose, Santa Clara County, California, 95128, United States",
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
           "bbox_synthetic": false,
-          "importance": 0.08,
-          "confident": false,
+          "importance": 0.908,
+          "confident": true,
           "stack": "reduced",
-          "accepted_level": "neighborhood",
-          "acceptance_reason": "bbox_contained_in_city",
-          "failed_containment_checks": [],
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ],
           "site_name": "Gardner CNRA",
           "role": "primary"
         },
         {
-          "lat": 37.426051,
-          "lon": -121.975237,
+          "lat": 61.066692,
+          "lon": -107.991707,
           "bbox": [
-            -122.046227,
-            37.411756,
-            -121.923585,
-            37.469148
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
           ],
           "source": "nominatim",
-          "confidence": 0.601,
+          "confidence": 0.85,
           "admin_hierarchy": {
             "poi": null,
             "neighborhood": null,
-            "city": "San Jose",
-            "county": "Santa Clara County",
-            "state": "California",
-            "country": "United States"
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
           },
-          "level": "neighborhood",
-          "query": "Alviso, San Jose, California",
-          "matched_name": "Alviso, San Jose, Santa Clara County, California, 95002, United States",
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
           "bbox_synthetic": false,
-          "importance": 0.303,
+          "importance": 0.908,
           "confident": true,
           "stack": "reduced",
-          "accepted_level": "neighborhood",
-          "acceptance_reason": "bbox_contained_in_city",
-          "failed_containment_checks": [],
-          "site_name": "Alviso CNRA",
-          "role": "primary"
-        },
-        {
-          "lat": 37.314638,
-          "lon": -121.876511,
-          "bbox": [
-            -121.876627,
-            37.314559,
-            -121.876396,
-            37.314717
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
           ],
-          "source": "nominatim",
-          "confidence": 0.477,
-          "admin_hierarchy": {
-            "poi": null,
-            "neighborhood": null,
-            "city": "San Jose",
-            "county": "Santa Clara County",
-            "state": "California",
-            "country": "United States"
-          },
-          "level": "neighborhood",
-          "query": "Alma, San Jose, California",
-          "matched_name": "West Alma Avenue, San Jose, Santa Clara County, California, 95172, United States",
-          "bbox_synthetic": false,
-          "importance": 0.053,
-          "confident": false,
-          "stack": "reduced",
-          "accepted_level": "neighborhood",
-          "acceptance_reason": "bbox_contained_in_city",
-          "failed_containment_checks": [],
-          "site_name": "Alma CNRA",
+          "site_name": "Alviso CNRA",
           "role": "primary"
         },
         {
@@ -1606,7 +1697,7 @@
             "country": "United States"
           },
           "level": "neighborhood",
-          "query": "Alum Rock, San Jose, California",
+          "query": "Alum Rock, San Jose, CA",
           "matched_name": "Alum Rock, San Jose, Santa Clara County, California, United States",
           "bbox_synthetic": false,
           "importance": 0.417,
@@ -1620,37 +1711,36 @@
         }
       ],
       "scope": "site",
-      "textual_location": "Santa Clara County",
+      "textual_location": "Bay Area",
       "corridor": false
     },
-    "evidence_quote": "COMMUNITY DEVELOPMENT BLOCK GRANT THREE YEAR PLAN JULY 1978 - JUNE 1981\n\nJune 1, 1978\nCITY OF SAN JOSE 801 NO. 1ST STREET SAN JOSE, CA 95110",
+    "evidence_quote": "These minor impacts would occur during construction of street and sewer improvements taking place in the Gardner and Alviso CNRA's.",
     "source_pages": [
       1,
       5,
       6,
       7,
       12,
-      15,
+      18,
       21,
-      24,
-      27
+      24
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
+      "Q2": "no",
+      "Q3": "no",
       "Q4": "yes",
       "Q5": "no",
-      "Q6a": "n/a",
+      "Q6a": "no",
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "yes",
-      "Q9": "yes",
+      "Q9": "no",
       "Q10": "yes",
-      "Q11": "yes"
+      "Q11": "no"
     },
-    "composite": 0.6,
+    "composite": 0.65,
     "applied_tau": null,
     "gated_to_human": true,
     "gate_reason": "reduced_geocoder_stack",
@@ -1658,30 +1748,32 @@
     "bucket": "location",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "PASS_WITH_NOTE",
+    "critic_verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "gate_reasons": [
       "reduced_geocoder_stack",
+      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.7,
+      "s_quote": 1.0,
+      "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 0.916667,
+      "s_citation": 1.0,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "mixed",
+    "quote_verdict": "yes",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 1,
+      "matched_page": 24,
       "normalized_match_span": [
-        1,
-        88,
-        222
+        24,
+        2445,
+        2575
       ],
       "pages_searched": [
         1,
@@ -1698,9 +1790,9 @@
         12,
         13,
         14,
-        15,
         16,
         17,
+        18,
         19,
         20,
         21,
@@ -1708,24 +1800,21 @@
         23,
         24,
         25,
-        26,
-        27,
-        28,
-        29
+        26
       ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "1978",
-        "1981",
-        "1",
-        "1978",
-        "801",
-        "1",
-        "95110"
-      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": false,
@@ -1736,10 +1825,21 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The geocode for 'Alma Neighborhood Center' resolved only to the city of San Jose (city-level, bbox spanning the entire city) rather than to the specific facility. The matched_name is 'San Jose, Santa Clara County, California' \u2014 this is too coarse for a named facility. All other geocodes appear appropriately specific (neighborhood or POI level). The Backesto Park evidence quote was flagged as unver",
+    "note": "Multiple sites geocoded to coordinates in Canada (lat 61.07, lon -107.99) matched as 'Canada' \u2014 this affects Alviso, Alma Neighborhood Center, Alma CNRA, Gardner CNRA, and Alviso CNRA. These are all sites within San Jose/Alviso, CA, but the geocoder resolved them to Canada, which plainly fails Q11 (admin_hierarchy does not match the document and the resolved point does not fall inside the stated c",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": null,
+      "replaced": false,
+      "error": null,
+      "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+    },
     "evidence_meta": {
       "cited_pages": [
         1,
@@ -1747,10 +1847,9 @@
         6,
         7,
         12,
-        15,
+        18,
         21,
-        24,
-        27
+        24
       ],
       "pages_included": [
         1,
@@ -1778,170 +1877,27 @@
         23,
         24,
         25,
-        26,
-        27,
-        28,
-        29
+        26
       ],
       "pages_omitted": [],
       "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 43704
+      "n_chars": 39407
     }
   },
   "summary.affected_community": {
-    "extracted_value": "The seven target neighborhoods sit in four of San Jose's fourteen planning areas: the Central Area (the oldest part of the city), the Alum Rock Planning Area east of downtown, the Alviso community about eight miles northeast of downtown, and the Willow Glen Planning Area south of Central. Residents are disproportionately elderly, lower-income, and Spanish-speaking \u2014 for example, Alma has a median income of $6,016 and 45.5% ethnic minority households, Mayfair Area B is 88% ethnic minority with a median income of $5,961, and Alviso is 73.4% ethnic minority with 65% Spanish-speaking residents and older single-family homes. The Housing Assistance Plan estimated that 30,452 lower-income households needed housing assistance in January 1978, growing to about 36,239 over the following three years. Specific groups served include Asian residents in Northside through the Nihonmachi Community Services Program, elderly residents at the John XXIII Senior Center and Alum Rock Senior Citizens Center, and students and elderly people in the Campus area near San Jose State University.",
-    "evidence_quote": "The target areas covered by the neighborhood revitalization program are located in four of the fourteen planning areas into which the City of San Jose is divided",
+    "extracted_value": "The program targets residents of seven low-income San Jose neighborhoods \u2014 Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder \u2014 located in the Central, Alum Rock, Alviso, and Willow Glen planning areas. Residents are disproportionately elderly, low-income, or Spanish-speaking: ethnic minority households make up 88% of Mayfair, 73.4% of Alviso, and 64.4% of Northside, and 1975 median household incomes ran as low as $4,931 in Campus compared to a city median of about $17,233. As of January 1978 an estimated 30,452 lower-income San Jose households needed housing assistance, with an additional 5,387 expected over the following three years. Alviso \u2014 a concentrated Hispanic community of older single-family homes located eight miles northeast of downtown San Jose \u2014 faces particular risk: local flooding occurred in 1955, 1958, 1963, and 1968, and the area's aging dike system was built for salt pond retention rather than urban flood protection.",
+    "evidence_quote": "30,452 lower-income households needing housing assistance in January, 1978",
     "source_pages": [
+      22,
+      24,
       48,
       50,
       51,
-      70,
-      108,
-      110,
-      114
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
-      "Q4": "no",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes",
-      "Q9": "n/a"
-    },
-    "composite": 0.4,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T02_numeric_hallucination",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 0.833333,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 48,
-      "normalized_match_span": [
-        48,
-        1306,
-        1467
-      ],
-      "pages_searched": [
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        53,
-        68,
-        69,
-        70,
-        71,
-        72,
-        106,
-        107,
-        108,
-        109,
-        110,
-        111,
-        112,
-        113,
-        114,
-        115,
-        116
-      ],
-      "numeric_ok": null,
-      "quote_numbers": [],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The value states Alviso has '65% Spanish-speaking residents' \u2014 but the document (p.108) attributes the 65% Spanish-speaking figure to the Alviso population as a whole in a quoted General Plan passage, which is supported. However, the value also states the HAP 'estimated that 30,452 lower-income households needed housing assistance in January 1978.' Page 50 supports this. The value also says Mayfai",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        48,
-        50,
-        51,
-        70,
-        108,
-        110,
-        114
-      ],
-      "pages_included": [
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        53,
-        68,
-        69,
-        70,
-        71,
-        72,
-        106,
-        107,
-        108,
-        109,
-        110,
-        111,
-        112,
-        113,
-        114,
-        115,
-        116
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 48410
-    }
-  },
-  "summary.alternatives_overview": {
-    "extracted_value": "The Environmental Impact Statement (EIS) discusses specific project proposals rejected by the Steering Committee or City Council (such as an Alviso skateboard park, a Mayfair amphitheater, and a Campus John XXIII parking/housing site), four single-category alternatives that would put all Community Development Block Grant (CDBG) funds into just one activity \u2014 housing rehabilitation, park acquisition and improvement, street improvements, or social services \u2014 and a no-project alternative. Each single-category alternative would avoid some negative impacts of the proposed plan but would leave other neighborhood-blight problems unaddressed; the social services alternative would produce essentially no negative environmental impacts. The no-project alternative would avoid all construction impacts but forgo the plan's benefits and leave the city with serious financial obligations from its partially completed redevelopment projects, including San Antonio Plaza.",
-    "evidence_quote": "PROJECTS REJECTED BY STEERING COMMITTEE OR PROJECTS REJECTED BY CITY COUNCIL",
-    "source_pages": [
-      157,
-      158,
-      159,
-      161
+      109,
+      111,
+      114,
+      150
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -1953,13 +1909,13 @@
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
-      "Q8": "n/a",
-      "Q9": "yes"
+      "Q8": "yes",
+      "Q9": "n/a"
     },
     "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
@@ -1967,6 +1923,7 @@
     "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -1975,18 +1932,184 @@
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
     "quote_verdict": "yes",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 157,
+      "matched_page": 50,
       "normalized_match_span": [
-        157,
-        755,
-        831
+        50,
+        2491,
+        2564
+      ],
+      "pages_searched": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "30452",
+        "1978"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 10,
+      "n_located": 10,
+      "n_exact_page": 10,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All claims verify: seven CNRAs named (Alma, Alviso, Campus, Gardner, Mayfair, Northside, Olinder) in four planning areas (Central, Alum Rock, Alviso, Willow Glen) on p.48; demographic figures verify (Mayfair 88% p.114, Alviso 73.4% p.111, Northside 64.4% p.115, Campus median income $4,931 p.111, citywide $17,233 p.109); 30,452 households and 5,387 additional figures verify on pp.50-51; Alviso Hisp",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        22,
+        24,
+        48,
+        50,
+        51,
+        109,
+        111,
+        114,
+        150
+      ],
+      "pages_included": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 60432
+    }
+  },
+  "summary.alternatives_overview": {
+    "extracted_value": "The document evaluates four single-focus alternative spending plans \u2014 housing rehabilitation only, park acquisition and improvement only, street improvements only, and social services only \u2014 along with a no-project option in which no federal money would be spent. Each single-focus alternative avoids some construction-related harms but, in the document's assessment, fails to reach the whole problem of neighborhood blight. Under the no-project alternative, the near-term trend would be further deterioration of the target neighborhoods.",
+    "evidence_quote": "fails to reach the whole problem of neighborhood blight",
+    "source_pages": [
+      157,
+      159,
+      161
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.75,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 159,
+      "normalized_match_span": [
+        159,
+        608,
+        663
       ],
       "pages_searched": [
         155,
@@ -2004,6 +2127,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 4,
+      "n_located": 3,
+      "n_exact_page": 3,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -2014,14 +2145,25 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The value accurately summarizes the three categories of alternatives (rejected specific projects, four single-category alternatives, and no-project). Examples (Alviso skateboard park p.157, Mayfair amphitheater p.157, Campus John XXIII p.158) are all present. Social services having no significant negative impacts is supported on p.161. No-project financial obligation and San Antonio Plaza \u2014 San An",
+    "note": "All four single-focus alternatives (housing rehabilitation, park acquisition/improvement, street improvements, social services) and the no-project alternative are supported on pp. 158-161. The 'fails to reach the whole problem of neighborhood blight' phrasing is verbatim from p. 159. The 'near-term trend' of 'further deterioration' is supported on p. 161 ('near term trend appears to be one of furt; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
         157,
-        158,
         159,
         161
       ],
@@ -2043,548 +2185,21 @@
     }
   },
   "summary.environmental_impact": {
-    "extracted_value": "Most impacts are short-term construction effects: temporary increases in airborne dust (particulates) from demolition, trenching, and paving, and construction noise averaging 84 to 88 dBA at 50 feet from the loudest equipment. Mitigation includes performing dust-producing activities during the wetter months of November through April, and adding double-pane windows, weatherstripping, and insulation during rehab, which can yield up to a 30% long-term energy savings. Significant site-specific hazards include seismic risk \u2014 the Silver Creek Fault zone underlies all of developed Alviso and about half of Northside, and the maximum credible earthquake would produce ground acceleration of 0.3g to 0.35g \u2014 plus high liquefaction potential on alluvial soils in all seven target neighborhoods, and 100-year flood risk covering 100% of Alviso and Campus and 80% of Olinder. Alviso has flooded from creek overflows in 1955, 1958, 1963, and 1968, and its protective dikes were built for salt-pond retention rather than urban flood protection. Two siting concerns are noted: prolonging the life of the Olinder Library in a flood zone and constructing the Alma Neighborhood Center in an area of high liquefaction potential. Air quality is poor \u2014 the Bay Area is a federal non-attainment area for carbon monoxide and oxidants \u2014 and Mayfair has elevated carbon monoxide from Route 680. The saltmarsh north of Alviso is habitat for two endangered species, the California Clapper Rail and the Saltmarsh Harvest Mouse. Archaeologically sensitive areas in Gardner, Olinder, Mayfair, Northside, and Alviso require monitoring during trenching, and the project is expected to have no permanent impact on traffic while sewer upgrades should improve groundwater quality.",
-    "evidence_quote": "these operations will generate average noise levels of 84 to 88 dBA at 50 feet from the noisiest equipment",
+    "extracted_value": "Most impacts are short-term and tied to construction: housing rehabilitation, demolitions, trenching for sewers, and street paving will temporarily raise airborne dust (total suspended particulates), and street work will generate average noise levels of 84\u201388 dBA at 50 feet from the loudest equipment. Installing 250 wheelchair curb ramps will require jackhammers (80\u201397 dBA at 50 feet), though each site will only be disturbed for a few hours. The Santa Clara Valley is already a federal non-attainment area for carbon monoxide and ozone (meaning it regularly exceeds federal health-based limits), with the hydrocarbon standard 'exceeded almost every day in the Bay Area by a factor of ten or more.' Flood risk is severe in Alviso, which lies 100% within the 100-year floodplain, and in Olinder, where 80% of the neighborhood sits in the Coyote Creek floodplain with potential flood depths of three to four feet; the Alma Neighborhood Center, Alum Rock Senior Center, and Olinder Library are in flood-prone areas and will require flood insurance. San Jose is within 15 miles of three major fault zones, and the potentially active Silver Creek Fault could cause 'extensive damage and loss of life' if it ruptured; historic land subsidence has reached 13 feet downtown. Up to 20 structures may be demolished and roughly 160 households temporarily displaced, concentrated in Mayfair and Gardner, and the Gardner, Olinder, parts of Mayfair, Northside, and Alviso neighborhoods are archaeologically sensitive. The Alviso area also supports two endangered species \u2014 the California Clapper Rail and the Saltmarsh Harvest Mouse \u2014 within a nearby National Wildlife Refuge. On the positive side, upgraded wiring and debris removal will reduce fire hazards, and energy-efficiency improvements made during rehabilitation could cut home energy use by up to 30 percent.",
+    "evidence_quote": "San Jose lies within 15 miles of all three major fault zones of the San Francisco Bay Region",
     "source_pages": [
-      18,
-      22,
-      24,
-      33,
+      76,
       77,
-      78,
+      80,
       82,
-      135,
+      95,
+      130,
       142,
-      145,
+      144,
       148,
-      152,
-      153,
-      155,
-      156
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
-      "Q4": "no",
-      "Q5": "n/a",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes",
-      "Q9": "no",
-      "Q10": "yes"
-    },
-    "composite": 0.4,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T02_numeric_hallucination",
-    "bucket": "summary_numeric",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 0.944444,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 148,
-      "normalized_match_span": [
-        148,
-        2364,
-        2470
-      ],
-      "pages_searched": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26,
-        31,
-        32,
-        33,
-        34,
-        35,
-        75,
-        76,
-        77,
-        78,
-        79,
-        80,
-        81,
-        82,
-        83,
-        84,
-        133,
-        134,
-        135,
-        136,
-        137,
-        140,
-        141,
-        142,
-        143,
-        144,
-        145,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        152,
-        153,
-        154,
-        155,
-        156,
-        157,
-        158
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "84",
-        "88",
-        "50"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 3
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The extracted value states '100-year flood risk covering 100% of Alviso and Campus and 80% of Olinder.' The cited Silver Creek Fault Zone table on page 134 shows Alviso 100%, Northside 80%, Olinder 100%, Campus 0% \u2014 those percentages refer to fault zone coverage, not flood risk. The value attaches the fault-zone percentages to the wrong hazard (flood risk) and to the wrong CNRAs (Campus is 0% in f",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        18,
-        22,
-        24,
-        33,
-        77,
-        78,
-        82,
-        135,
-        142,
-        145,
-        148,
-        152,
-        153,
-        155,
-        156
-      ],
-      "pages_included": [
-        17,
-        18,
-        19,
-        21,
-        22,
-        23,
-        24,
-        25,
-        32,
-        33,
-        34,
-        76,
-        77,
-        78,
-        79,
-        81,
-        82,
-        83,
-        134,
-        135,
-        136,
-        141,
-        142,
-        143,
-        144,
-        145,
-        146,
-        147,
-        148,
-        149,
-        151,
-        152,
-        153,
-        155,
-        156,
-        157
-      ],
-      "pages_omitted": [
-        16,
-        20,
-        26,
-        31,
-        35,
-        75,
-        80,
-        84,
-        133,
-        137,
-        140,
-        150,
-        154,
-        158
-      ],
-      "window_mode": "clustered",
-      "truncated": true,
-      "n_chars": 79590
-    }
-  },
-  "summary.overview": {
-    "extracted_value": "This Final Environmental Impact Statement evaluates the City of San Jose's second three-year Community Development Block Grant (CDBG) plan, a federally funded neighborhood improvement program running July 1978 to June 1981 that pays for housing rehabilitation loans and grants, street and sewer work, parks, and community centers in seven designated target neighborhoods \u2014 Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder. These neighborhoods contain the city's oldest, most deteriorated housing and are home to disproportionately low-income, elderly, and Spanish-speaking residents, including a Housing Assistance Plan estimate of 30,452 lower-income households needing housing help as of January 1978. The Environmental Impact Statement (EIS) considers rejected project proposals plus four single-category alternatives (all funds to housing rehabilitation, parks, streets, or social services) and a no-project alternative that would forgo the plan's benefits and jeopardize the partially completed San Antonio Plaza Redevelopment Project. Environmental effects are mostly short-term construction impacts \u2014 dust, noise of 84\u201388 dBA at 50 feet from the loudest equipment, possible disturbance of archaeological sites, and siting concerns such as expanding the Olinder Library in a flood zone and building the Alma Neighborhood Center on soils with high liquefaction potential \u2014 with generally positive long-term effects on housing quality, sewers, and groundwater. Public involvement included three City Council public hearings, a Steering Committee that reviewed 39 citizen funding proposals over nine meetings, and formal comment letters from the State Historic Preservation Officer, San Jose Parks and Recreation, and Environmental Protection Agency (EPA) Region IX, which rated the draft 'LO-2' (Lack of Objections on impact, Insufficient Information on the statement).",
-    "evidence_quote": "The city's various partially completed redevelopment projects would represent a serious financial obligation to the city if it were unable to receive CDBG funds.",
-    "source_pages": [
-      1,
-      11,
-      48,
-      50,
-      142,
-      148,
-      155,
-      156,
-      157,
-      161
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "no",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes"
-    },
-    "composite": 0.4,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T03_outside_text_fabrication",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "sonnet",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 0.933333,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 161,
-      "normalized_match_span": [
-        161,
-        2633,
-        2793
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        9,
-        10,
-        11,
-        12,
-        13,
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        140,
-        141,
-        142,
-        143,
-        144,
-        146,
-        147,
-        148,
-        149,
-        150,
-        153,
-        154,
-        155,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161,
-        162,
-        163
-      ],
-      "numeric_ok": null,
-      "quote_numbers": [],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The extracted value names 'San Antonio Plaza Redevelopment Project' as the partially completed project that would be jeopardized by the no-project alternative. Page 161 refers only to 'the city's various partially completed redevelopment projects' with no specific project named. 'San Antonio Plaza' does not appear in any cited page. Additionally, the expansion of 'LO-2' as 'Lack of Objections on i",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        1,
-        11,
-        48,
-        50,
-        142,
-        148,
-        155,
-        156,
-        157,
-        161
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        9,
-        10,
-        11,
-        12,
-        13,
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        140,
-        141,
-        142,
-        143,
-        144,
-        146,
-        147,
-        148,
-        149,
-        150,
-        153,
-        154,
-        155,
-        156,
-        157,
-        158,
-        159,
-        160,
-        161,
-        162,
-        163
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 61012
-    }
-  },
-  "summary.project_description": {
-    "extracted_value": "The document is the Final Environmental Impact Statement for the City of San Jose's Community Development Block Grant (CDBG) Three-Year Plan for July 1978 through June 1981 \u2014 the second three-year cycle of federally funded neighborhood improvements authorized by the Housing and Community Development Acts of 1974 and 1977. The plan concentrates activities in seven designated Concentrated Neighborhood Revitalization Areas (target neighborhoods for coordinated upgrading): Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder. Typical activities include housing rehabilitation loans and grants, street reconstruction (curbs, gutters, storm and sanitary sewer lines, lights, resurfacing), construction of new parks and community centers such as the Alma Neighborhood Center, expansion of the Olinder (Carnegie) Library, and citywide projects including roughly 250 curb ramps for handicapped access and support for the San Antonio Plaza Redevelopment Project.",
-    "evidence_quote": "A program is proposed in each of the seven Concentrated Neighborhood Revitalization Areas designated by the City Council on December 12, 1977.",
-    "source_pages": [
-      1,
-      47,
-      48,
-      50,
-      148,
+      149,
+      151,
       152
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "yes",
-      "Q9": "yes"
-    },
-    "composite": 0.4,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T03_outside_text_fabrication",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 0.777778,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 50,
-      "normalized_match_span": [
-        50,
-        1389,
-        1529
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        45,
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        152,
-        153,
-        154
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "12",
-        "1977"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The value lists the seven CNRAs as 'Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder.' The cited pages confirm the count (seven CNRAs) and name Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder in various listings (e.g., p.147 noise table lists all seven). However, page 148 also mentions 'Meadowfair Park (Evergreen)' suggesting Evergreen may be among CNRAs, and page 152 ",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        1,
-        47,
-        48,
-        50,
-        148,
-        152
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        45,
-        46,
-        47,
-        48,
-        49,
-        50,
-        51,
-        52,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        152,
-        153,
-        154
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 36395
-    }
-  },
-  "summary.public_response": {
-    "extracted_value": "The city held three public hearings on the Community Development Block Grant (CDBG) program, and the CDBG Steering Committee reviewed 39 citizen funding proposals across nine meetings before adopting the three-year plan; at the November 2, 1977 hearing, 25 speakers from 12 neighborhoods described specific problems including sewage backing up into houses and dangerous sidewalk differentials. At a December 19, 1977 Steering Committee meeting, members pushed back on using CDBG funds for the Redevelopment Agency's San Antonio Plaza project and questioned the need for another community center at Backesto Park. Four formal comment letters/memos were received on the Draft EIR/Environmental Impact Statement (EIS) from the State Historic Preservation Officer, the San Jose Parks and Recreation Director, a correction on the Olinder Library location, and Environmental Protection Agency (EPA) Region IX. EPA classified the draft as Category LO-2 \u2014 'Lack of Objections' on environmental impact but 'Insufficient Information' on the statement \u2014 and asked for more detail on air quality, traffic capacity on Highways 101, 17, and 280, dike improvements, and flooding. The State Historic Preservation Officer flagged Santa Clara County Archaeological Site #230 near Olinder and the adjacent Alviso National Register Historic District, and asked that the twenty structures slated for demolition be assessed. The Planning Commission approved the Final EIR on April 5, 1978 by a 6-0 vote, finding no significant effect on the environment.",
-    "evidence_quote": "At the November 2 hearing, twenty-five speakers representing twelve separate neighborhoods spoke.",
-    "source_pages": [
-      6,
-      11,
-      12,
-      14,
-      29,
-      50,
-      169,
-      172
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -2596,21 +2211,221 @@
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
-      "Q8": "n/a",
+      "Q8": "yes",
       "Q9": "yes",
       "Q10": "yes"
     },
-    "composite": 1.0,
+    "composite": 0.75,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
-    "bucket": "summary_narrative",
+    "bucket": "summary_numeric",
     "artifact_stage": "v1",
     "judge_model": "opus",
     "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.8125,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 77,
+      "normalized_match_span": [
+        77,
+        18,
+        110
+      ],
+      "pages_searched": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        93,
+        94,
+        95,
+        96,
+        97,
+        128,
+        129,
+        130,
+        131,
+        132,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "15"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 16,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All major claims verified: 84-88 dBA at 50 feet (p.148), 80-97 dBA jackhammers (p.148-149), hydrocarbon standard 'exceeded almost every day in the Bay Area by a factor of ten or more' (p.95), Alviso 100% and Olinder 80% in 100-year floodplain (p.80), three to four feet flood depths in Olinder (p.80), Alma Neighborhood Center/Alum Rock Senior Center/Olinder Library flood-prone (p.142), 15 miles of ; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        76,
+        77,
+        80,
+        82,
+        95,
+        130,
+        142,
+        144,
+        148,
+        149,
+        151,
+        152
+      ],
+      "pages_included": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        93,
+        94,
+        95,
+        96,
+        97,
+        129,
+        130,
+        131,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "pages_omitted": [
+        128,
+        132,
+        140,
+        154
+      ],
+      "window_mode": "clustered",
+      "truncated": true,
+      "n_chars": 79568
+    }
+  },
+  "summary.overview": {
+    "extracted_value": "The City of San Jose applied for federal Community Development Block Grant (CDBG) money \u2014 a federal program that provides cities funding for neighborhood improvement \u2014 to pay for a three-year program of housing rehabilitation loans and grants, street and sewer upgrades, and park and community center improvements from July 1978 through June 1981. The work targets seven designated low-income neighborhoods \u2014 Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder \u2014 where residents are disproportionately elderly, low-income, Spanish-speaking, or otherwise economically disadvantaged, and where roughly 30,452 lower-income households needed housing assistance as of January 1978. The document evaluates four single-focus alternatives (housing rehabilitation only, park acquisition only, street improvements only, and social services only) plus a no-project option. Most environmental impacts are short-term and localized: temporary construction dust and noise (84\u201388 dBA at 50 feet from street work), displacement of roughly 160 households, and up to 20 demolitions, set against serious ongoing flood risk in Alviso (100% within the 100-year floodplain) and Olinder, earthquake risk from three nearby fault zones, and potential disturbance of archaeological sites. Public response included three City Council hearings, a citizen Steering Committee that reviewed 39 proposals, an Environmental Protection Agency (EPA) rating of 'LO-2' asking for more air quality and flooding detail, and State Historic Preservation Officer concerns about 20 structures slated for demolition.",
+    "evidence_quote": "Public works projects, rebuilding of streets, curbs, sidewalks and storm and sanitary sewage lines will involve temporary construction related noise impacts. According to EPA (1971), these operations will generate average noise levels of 84 to 88 dBA at 50 feet from the noisiest equipment.",
+    "source_pages": [
+      6,
+      11,
+      47,
+      50,
+      77,
+      80,
+      130,
+      148,
+      150,
+      157
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -2619,7 +2434,333 @@
       "s_source": null,
       "s_citation": 1.0,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 148,
+      "normalized_match_span": [
+        148,
+        2188,
+        2470
+      ],
+      "pages_searched": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        128,
+        129,
+        130,
+        131,
+        132,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        155,
+        156,
+        157,
+        158,
+        159
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1971",
+        "84",
+        "88",
+        "50"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 14,
+      "n_exact_page": 14,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All key claims verify against cited pages: the three-year CDBG program July 1978\u2013June 1981 (p.47), seven CNRAs including all named neighborhoods (p.50), 30,452 lower-income households needing housing assistance as of January 1978 (p.50), 84\u201388 dBA at 50 feet for street work (p.148), ~160 household temporary relocations and up to 20 demolitions (p.130), 100% of Alviso within 100-year floodplain (p.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        6,
+        11,
+        47,
+        50,
+        77,
+        80,
+        130,
+        148,
+        150,
+        157
+      ],
+      "pages_included": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        128,
+        129,
+        130,
+        131,
+        132,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        156,
+        157,
+        158
+      ],
+      "pages_omitted": [
+        155,
+        159
+      ],
+      "window_mode": "clustered",
+      "truncated": true,
+      "n_chars": 78454
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The City of San Jose applied for federal Community Development Block Grant (CDBG) money \u2014 a federal program that provides cities funding for neighborhood improvement \u2014 to fund a three-year program of neighborhood improvements from July 1978 through June 1981, covering the fourth, fifth, and sixth years of CDBG funding. The work includes housing rehabilitation loans and grants, street and sewer upgrades (curbs, gutters, storm drains), new or improved parks and community centers, and citywide services such as a Housing Service Center and facilities for people with disabilities. Projects are concentrated in seven designated 'Comprehensive Neighborhood Revitalization Areas' \u2014 specific neighborhoods targeted for coordinated, block-by-block improvement \u2014 including Alma, Alviso, Campus, Gardner, Mayfair, Northside, and Olinder.",
+    "evidence_quote": "The Committee's recommendation included a three-year program for the fourth, fifth and sixth years of CDBG funding",
+    "source_pages": [
+      47,
+      50
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.857143,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 50,
+      "normalized_match_span": [
+        50,
+        882,
+        995
+      ],
+      "pages_searched": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 7,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The value accurately summarizes the three-year CDBG program (July 1978-June 1981, covering 4th/5th/6th years), the seven CNRAs including Alma/Alviso/Campus/Gardner/Mayfair/Northside/Olinder (Alma verified on p.51; the others are identified in the document as CNRAs though only Alma appears in the provided excerpt \u2014 the 'seven' count is supported on p.50). CDBG is expanded on first use. The project ; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        47,
+        50
+      ],
+      "pages_included": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 12061
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "Four written comments were received on the draft EIS. The U.S. EPA Region IX rated it Category LO-2, meaning EPA had no objection but found the statement contained insufficient information. The California State Historic Preservation Officer asked that the 20 structures scheduled for demolition be assessed for architectural, historical, or engineering significance before work proceeded. The city's own Parks and Recreation Department requested that two paragraphs in the alternatives chapter be deleted because they drew unsupported conclusions about park development impacts. Public participation also included three City Council hearings (with the January 24 hearing resulting in formal adoption of the CDBG plan), at least two annual hearings on the program, an eleven-member citizen Steering Committee that held nine meetings to review 39 citizen proposals, and a November 2, 1977 hearing at which 25 speakers from 12 neighborhoods testified about crumbling streets, sewage backing up into houses, and missing street lights. The Steering Committee questioned whether CDBG money earmarked for the Redevelopment Agency's San Antonio Plaza project should be redirected to other uses. The Planning Commission voted 6-0 to approve the final EIS and find no significant environmental effect.",
+    "evidence_quote": "At the November 2 hearing, twenty-five speakers representing twelve separate neighborhoods spoke.",
+    "source_pages": [
+      5,
+      6,
+      11,
+      29,
+      50,
+      166,
+      169,
+      172
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 0.65,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
     },
     "quote_verdict": "yes",
     "quote_check": {
@@ -2633,6 +2774,7 @@
         707
       ],
       "pages_searched": [
+        3,
         4,
         5,
         6,
@@ -2643,9 +2785,6 @@
         11,
         12,
         13,
-        14,
-        15,
-        16,
         27,
         28,
         29,
@@ -2656,6 +2795,9 @@
         50,
         51,
         52,
+        164,
+        165,
+        166,
         167,
         168,
         169,
@@ -2672,6 +2814,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 12,
+      "n_exact_page": 12,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -2682,22 +2832,35 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All claims verified against cited pages. Public hearings on p.50, Steering Committee/39 proposals/9 meetings on p.50, November 2 hearing details on p.169, December 19 meeting/San Antonio Plaza/Backesto on pp.171-172, four comment letters on p.4, EPA LO-2 classification and requests on pp.11-14, SHPO comments on p.6, Planning Commission 6-0 approval on pp.28-29. Acronyms (CDBG, EIR, EIS, EPA) are e",
+    "note": "The value states the Steering Committee reviewed 39 citizen proposals, but page 50 says the Committee reviewed 'thirty-nine (39) citizen proposals' \u2014 that figure matches. However, the value also states '25 speakers from 12 neighborhoods' which matches page 169. A more serious problem: the value says 'Four written comments were received on the draft EIS,' but the List of Comments on page 4 identifi; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
+        5,
         6,
         11,
-        12,
-        14,
         29,
         50,
+        166,
         169,
         172
       ],
       "pages_included": [
+        3,
         4,
         5,
         6,
@@ -2708,9 +2871,6 @@
         11,
         12,
         13,
-        14,
-        15,
-        16,
         27,
         28,
         29,
@@ -2721,6 +2881,9 @@
         50,
         51,
         52,
+        164,
+        165,
+        166,
         167,
         168,
         169,
@@ -2733,49 +2896,81 @@
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 48373
+      "n_chars": 47089
     }
   },
   "summary_of_interest": {
     "extracted_value": [
       {
-        "claim": "The dikes protecting the Alviso neighborhood \u2014 which sits partly below river level due to up to 13 feet of historical land subsidence \u2014 were originally built to contain salt evaporation ponds, not to protect an urban population, and Alviso has already flooded four times (1955, 1958, 1963, 1968) without any of those events reaching the 100-year flood level the dikes are notionally rated against.",
+        "claim": "The town of Alviso sits entirely within the 100-year floodplain because its dikes were built to retain salt ponds rather than protect an urban area, and a high tide combined with three-foot wave action could breach the levees roughly every two years \u2014 yet no CDBG money is allocated to fix them, and Army Corps repairs are not expected until the mid-1980s at the earliest.",
         "salience_criterion": "unusual_impact",
-        "page": 22,
-        "evidence_quote": "The system of dikes, which presently protects the northern portion of the Alviso area and the town of Alviso, was built for salt pond retention and was not constructed to standards generally acceptable for the protection of life and property in an urban environment.",
-        "why_notable": "The Environmental Impact Statement (EIS) documents that an entire residential neighborhood targeted for federally funded rehabilitation depends on infrastructure that was not engineered to protect people, an atypical baseline hazard for a housing rehab program.",
+        "page": 24,
+        "evidence_quote": "if, at the point of the highest high tide level, which is likely to be reached every 2 years, an additional 3 foot wave action would break the levees and inundate all lands below an elevation of ten (10) feet mean sea level",
+        "why_notable": "The EIS documents a severe, recurring flood hazard to an inhabited neighborhood that the funded program explicitly declines to address, leaving a known life-safety risk unmitigated for the foreseeable future.",
         "evidence": [
           {
-            "quote": "The system of dikes, which presently protects the northern portion of the Alviso area and the town of Alviso, was built for salt pond retention and was not constructed to standards generally acceptable for the protection of life and property in an urban environment.",
+            "quote": "if, at the point of the highest high tide level, which is likely to be reached every 2 years, an additional 3 foot wave action would break the levees and inundate all lands below an elevation of ten (10) feet mean sea level",
             "source_pages": [
-              "22"
+              "24"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "The Silver Creek Fault zone runs directly under 100% of developed Alviso and roughly half of the Northside target area, but because it is classified only as 'potentially active' rather than 'active,' California's Alquist-Priolo fault-zoning law does not apply and no setback restrictions govern Community Development Block Grant (CDBG) construction there.",
-        "salience_criterion": "contested",
-        "page": 135,
-        "evidence_quote": "Since the only fault directly affecting structures in CNRA's is classified as potentially active, (Silver Creek Fault), this state law does not apply.",
-        "why_notable": "The document flags a regulatory gap in which a fault the Environmental Impact Statement (EIS) itself describes as underlying most of two target neighborhoods falls outside the state's principal earthquake siting statute.",
+        "claim": "San Jose's historic groundwater pumping has caused up to 13 feet of land subsidence in the downtown area, dropping parts of the Alviso neighborhood below the level of the Guadalupe River and worsening the flood risk the CDBG program cannot fix.",
+        "salience_criterion": "large_magnitude",
+        "page": 76,
+        "evidence_quote": "The maximum recorded lowering of 13 feet occurred in downtown San Jose.",
+        "why_notable": "A 13-foot ground-surface drop is an extraordinary cumulative impact that reframes the flood analysis \u2014 the hazard is not natural topography but a human-caused subsidence legacy the project inherits.",
         "evidence": [
           {
-            "quote": "Since the only fault directly affecting structures in CNRA's is classified as potentially active, (Silver Creek Fault), this state law does not apply.",
+            "quote": "The maximum recorded lowering of 13 feet occurred in downtown San Jose.",
             "source_pages": [
-              "135"
+              "76"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "claim": "Steering Committee members openly resisted using Community Development Block Grant (CDBG) funds to support the city's own Redevelopment Agency's San Antonio Plaza project, telling the agency to cut investment or find other funding \u2014 yet the Environmental Impact Statement (EIS)'s no-project alternative argues that walking away would leave the city with 'a serious financial obligation' from that same partially completed redevelopment.",
+        "claim": "The EIS reports that the Bay Area's hydrocarbon air quality standard is exceeded almost every day by a factor of ten or more, a baseline violation far beyond typical non-attainment framing.",
+        "salience_criterion": "large_magnitude",
+        "page": 95,
+        "evidence_quote": "the HC standard is exceeded almost every day in the Bay Area by a factor of ten or more",
+        "why_notable": "A tenfold daily exceedance of a federal health-based pollutant limit is a striking admission of regional air quality failure that places the project's own small emissions in stark context.",
+        "evidence": [
+          {
+            "quote": "the HC standard is exceeded almost every day in the Bay Area by a factor of ten or more",
+            "source_pages": [
+              "95"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "San Jose's own Parks and Recreation Director formally objected to the EIS's analysis of park impacts, calling its conclusions 'spurious' and successfully getting two paragraphs deleted from the alternatives section.",
         "salience_criterion": "contested",
+        "page": 5,
+        "evidence_quote": "This discussion draws spurious conclusions related to the potential impacts of park development which vary with park size, location, community attitudes and a variety of other factors.",
+        "why_notable": "An internal city department publicly repudiating the environmental analysis of its own city's EIS \u2014 and winning the edit \u2014 is an unusual intra-agency dispute recorded in the record.",
+        "evidence": [
+          {
+            "quote": "This discussion draws spurious conclusions related to the potential impacts of park development which vary with park size, location, community attitudes and a variety of other factors.",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The citizen Steering Committee challenged the city's choice to spend CDBG money on the Redevelopment Agency's San Antonio Plaza project, suggesting the Agency reduce project area investments or seek alternative funding instead.",
+        "salience_criterion": "community_pushback",
         "page": 172,
         "evidence_quote": "Steering Committee members suggested that the Agency either reduce some project area investments and/or seek alternative funding sources, thereby reducing the need for Block Grant money.",
-        "why_notable": "The record shows the citizen advisory body and the city administration in visible tension over whether block-grant money for low-income neighborhoods should backstop a downtown redevelopment project.",
+        "why_notable": "Citizen reviewers explicitly contested a specific line item in the city's spending plan and pushed to divert Block Grant money away from downtown redevelopment toward neighborhood needs.",
         "evidence": [
           {
             "quote": "Steering Committee members suggested that the Agency either reduce some project area investments and/or seek alternative funding sources, thereby reducing the need for Block Grant money.",
@@ -2787,73 +2982,41 @@
         ]
       },
       {
-        "claim": "Environmental Protection Agency (EPA) Region IX rated the Draft Environmental Impact Statement (EIS) 'LO-2' \u2014 Lack of Objections on impact but Insufficient Information on the statement itself \u2014 and specifically demanded more analysis of how the program would affect Highways 101, 17, and 280, which EPA said were already carrying traffic beyond their capacity.",
-        "salience_criterion": "contested",
-        "page": 12,
-        "evidence_quote": "Highways 101, 17, and 280 are currently experiencing traffic volumes beyond road capacity. How will this project affect traffic flows/congestion on these roads?",
-        "why_notable": "A federal reviewing agency formally judged the draft analytically incomplete on regional transportation, air quality, dikes, and flooding \u2014 a substantive challenge to the document's adequacy.",
+        "claim": "The Alviso project area borders a National Wildlife Refuge supporting two federally endangered species \u2014 the California Clapper Rail and the Saltmarsh Harvest Mouse \u2014 making a routine urban neighborhood-improvement program an endangered-species-adjacent action.",
+        "salience_criterion": "unusual_impact",
+        "page": 82,
+        "evidence_quote": "The two most important species here are California Clapper Rail and the Saltmarsh Harvest House (Red-bellied Harvest Mouse) because they are endangered species.",
+        "why_notable": "Endangered-species proximity is atypical for a housing-rehabilitation and street-repair CDBG program and places tidal-marsh wildlife in the frame of an inner-city block grant review.",
         "evidence": [
           {
-            "quote": "Highways 101, 17, and 280 are currently experiencing traffic volumes beyond road capacity. How will this project affect traffic flows/congestion on these roads?",
+            "quote": "The two most important species here are California Clapper Rail and the Saltmarsh Harvest House (Red-bellied Harvest Mouse) because they are endangered species.",
             "source_pages": [
-              "12"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "The city plans to deal with houses too far gone to repair by literally moving city-owned replacement dwellings \u2014 auctioned off from the airport clearance area \u2014 onto the cleared lots, rather than building new structures.",
-        "salience_criterion": "novel_alternative",
-        "page": 130,
-        "evidence_quote": "Reuse of the sites of demolitions is limited to residential, primarily with \"move-ons\" of existing dwelling units.",
-        "why_notable": "House-relocation as the default replacement strategy for demolished units is an atypical rehousing mechanism and is codified in the appendix procedure as the standard path for permanent relocation.",
-        "evidence": [
-          {
-            "quote": "Reuse of the sites of demolitions is limited to residential, primarily with \"move-ons\" of existing dwelling units.",
-            "source_pages": [
-              "130"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "The Parks and Recreation Director asked the city to strike an entire passage of the Draft EIR discussing park-development impacts, calling its conclusions 'spurious,' and separately demanded deletion of a sentence claiming an EIR had already been prepared for Plata Arroyo Park.",
-        "salience_criterion": "contested",
-        "page": 5,
-        "evidence_quote": "This discussion draws spurious conclusions related to the potential impacts of park development which vary with park size, location, community attitudes and a variety of other factors.",
-        "why_notable": "A city department publicly repudiated portions of its own city's Draft EIR as analytically unsound, and the Final EIR incorporated those deletions.",
-        "evidence": [
-          {
-            "quote": "This discussion draws spurious conclusions related to the potential impacts of park development which vary with park size, location, community attitudes and a variety of other factors.",
-            "source_pages": [
-              "5"
+              "82"
             ],
             "quote_verified": true
           }
         ]
       }
     ],
-    "evidence_quote": "The system of dikes, which presently protects the northern portion of the Alviso area and the town of Alviso, was built for salt pond retention and was not constructed to standards generally acceptable for the protection of life and property in an urban environment.",
+    "evidence_quote": "if, at the point of the highest high tide level, which is likely to be reached every 2 years, an additional 3 foot wave action would break the levees and inundate all lands below an elevation of ten (10) feet mean sea level",
     "source_pages": [
       5,
-      12,
-      22,
-      130,
-      135,
+      24,
+      76,
+      82,
+      95,
       172
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "no",
-      "Q3": "yes",
-      "Q4": "no",
+      "Q3": "no",
+      "Q4": "yes",
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
-      "Q7a": "partial",
+      "Q7a": "yes",
       "Q7b": "no",
       "Q7c": "n/a",
       "Q7d": "yes"
@@ -2886,11 +3049,11 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 22,
+      "matched_page": 24,
       "normalized_match_span": [
-        22,
-        1772,
-        2034
+        24,
+        1541,
+        1759
       ],
       "pages_searched": [
         3,
@@ -2898,37 +3061,49 @@
         5,
         6,
         7,
-        10,
-        11,
-        12,
-        13,
-        14,
-        20,
-        21,
         22,
         23,
         24,
-        128,
-        129,
-        130,
-        131,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
+        25,
+        26,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80,
+        81,
+        82,
+        83,
+        84,
+        93,
+        94,
+        95,
+        96,
+        97,
         170,
         171,
         172,
         173,
         174
       ],
-      "numeric_ok": null,
-      "quote_numbers": [],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "2",
+        "3",
+        "10"
+      ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -2939,17 +3114,29 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Multiple entries contain fabricated or unsupported specifics. Entry 1: The claim asserts Alviso 'sits partly below river level due to up to 13 feet of historical land subsidence' \u2014 the '13 feet' subsidence figure does not appear on page 22 (nor on cited pages). The four flood dates (1955, 1958, 1963, 1968) appear on page 24, not page 22. Entry 2: The claim states the Silver Creek Fault runs under ",
+    "note": "Entry 4 claims the Parks and Recreation Director 'successfully got two paragraphs deleted from the alternatives section.' The cited page 5 shows the Director REQUESTED the deletion ('Delete last two paragraphs on page 105...'), but the document does not establish that the request was granted/successful. The claim that he 'won the edit' is not supported by page 5. Additionally, the CDBG acronym is ; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
         5,
-        12,
-        22,
-        130,
-        135,
+        24,
+        76,
+        82,
+        95,
         172
       ],
       "pages_included": [
@@ -2958,26 +3145,26 @@
         5,
         6,
         7,
-        10,
-        11,
-        12,
-        13,
-        14,
-        20,
-        21,
         22,
         23,
         24,
-        128,
-        129,
-        130,
-        131,
-        132,
-        133,
-        134,
-        135,
-        136,
-        137,
+        25,
+        26,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80,
+        81,
+        82,
+        83,
+        84,
+        93,
+        94,
+        95,
+        96,
+        97,
         170,
         171,
         172,
@@ -2987,32 +3174,33 @@
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 49968
+      "n_chars": 62663
     }
   },
   "themes": {
     "extracted_value": {
       "themes": [
         "Urban Development",
-        "Governance and Institutional Control"
+        "Place Based Development Conflicts",
+        "Water Systems"
       ],
       "subthemes": [
         "Housing, Planning, and Built Environment",
         "Urban Expansion and Land Use Change",
-        "Environmental Regulation and Policy",
-        "Institutional Power and Resource Management"
+        "Community Resistance and Activism",
+        "Water Infrastructure and Management",
+        "Water Scarcity and Environmental Change"
       ]
     },
-    "evidence_quote": "three-year housing and Community Development Plan for the City of San Jose. The plan has been developed for local implementation with federal funding pursuant to the Housing and Community Development Act of 1977",
+    "evidence_quote": null,
     "source_pages": [
-      1,
       47,
-      48
+      50
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
+      "Q2": "no",
       "Q3": "n/a",
       "Q4": "n/a",
       "Q5": "no",
@@ -3020,59 +3208,35 @@
       "Q6b": "n/a",
       "Q7": "yes",
       "Q8": "yes",
-      "Q9": "yes"
+      "Q9": "no"
     },
-    "composite": 1.0,
+    "composite": 0.3,
     "applied_tau": null,
     "gated_to_human": true,
     "gate_reason": "bucket_degenerate_severe",
-    "failure_tag": null,
+    "failure_tag": "T03_outside_text_fabrication",
     "bucket": "alternatives+themes",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "PASS",
+    "critic_verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "gate_reasons": [
       "bucket_degenerate_severe",
+      "critic_verdict",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
-      "s_critic": 1.0,
+      "s_quote": null,
+      "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": null,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "yes",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 47,
-      "normalized_match_span": [
-        47,
-        112,
-        322
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        45,
-        46,
-        47,
-        48,
-        49,
-        50
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "1977"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
+    "quote_verdict": null,
+    "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -3083,36 +3247,46 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": null,
+    "note": "The theme 'Water Systems' and its subthemes 'Water Infrastructure and Management' and 'Water Scarcity and Environmental Change' are entirely absent from pages 47 and 50 (and from all evidence pages 45\u201352). The document is a housing and community development block grant EIS for San Jose; water systems are not discussed. These themes appear to be plausible NEPA fabrications not grounded in the cited; evidence_quote_null_consistent_with_RE_EXTRACT; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
-        1,
         47,
-        48
+        50
       ],
       "pages_included": [
-        1,
-        2,
-        3,
         45,
         46,
         47,
         48,
         49,
-        50
+        50,
+        51,
+        52
       ],
       "pages_omitted": [],
-      "window_mode": "clustered",
+      "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 10605
+      "n_chars": 12061
     }
   },
   "title": {
     "extracted_value": "San Jose community development block grant 3-year plan, July 1978-June 1981 : environmental impact statement.",
-    "evidence_quote": "Foreword to the Final Environmental Impact Statement for the City of San Jose's Community Development Block Grant Three Year Plan July 1978 - June 1981",
+    "evidence_quote": "COMMUNITY DEVELOPMENT BLOCK GRANT\nTHREE YEAR PLAN JULY 1978 - JUNE 1981",
     "source_pages": [
       1,
       2,
@@ -3154,11 +3328,11 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 3,
+      "matched_page": 1,
       "normalized_match_span": [
-        3,
-        0,
-        149
+        1,
+        88,
+        157
       ],
       "pages_searched": [
         1,
@@ -3175,6 +3349,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -3185,7 +3361,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": null,
+    "note": "The extracted title accurately reflects cover page content: 'CITY OF SAN JOSE', 'COMMUNITY DEVELOPMENT BLOCK GRANT', 'THREE YEAR PLAN JULY 1978 - JUNE 1981', and the EIS designation is confirmed on page 3: 'Final Environmental Impact Statement for the City of San Jose's Community Development Block Grant Three Year Plan July 1978 - June 1981'.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -3277,6 +3453,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -3287,7 +3465,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The cover page (page 1) clearly shows 'June 1, 1978' as the document date, and the plan title references 'JULY 1978 - JUNE 1981'. The year 1978 is unambiguous and consistent with internal dating throughout the document.",
+    "note": "The date 'June 1, 1978' appears on page 1 as a cover/transmittal date. The year 1978 is unambiguously supported. No OCR misread risk \u2014 the digits are clear and consistent across multiple occurrences on pages 1 and 3.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -3313,7 +3491,13 @@
   "_meta": {
     "doc_id": "p1074_35556038062691",
     "artifact_stage": "v1",
-    "generated_at": "2026-08-10T19:26:40+00:00",
+    "generated_at": "2026-11-24T16:26:47+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
     "plan_ref": "MCAL_PLAN 3.12",
     "schema_keys": [
       "extracted_value",
@@ -3348,8 +3532,8 @@
     "gate_rate": 0.8,
     "gate_reasons": {
       "none": 3,
-      "critic_verdict": 6,
-      "composite_below_tau": 2,
+      "critic_verdict": 2,
+      "bucket_saturated": 6,
       "bucket_degenerate_severe": 3,
       "reduced_geocoder_stack": 1
     },
@@ -3369,6 +3553,7 @@
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": false,
         "N_wrong_docs": 3
       },
       "summary_narrative": {
@@ -3376,13 +3561,14 @@
         "n_gated": 5,
         "n_passed": 0,
         "gate_reasons": {
-          "critic_verdict": 3,
-          "composite_below_tau": 2
+          "bucket_saturated": 4,
+          "critic_verdict": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 5
       },
       "summary_numeric": {
@@ -3390,12 +3576,13 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "critic_verdict": 1
+          "bucket_saturated": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 3
       },
       "summary_of_interest": {
@@ -3409,6 +3596,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 0
       },
       "alternatives+themes": {
@@ -3422,6 +3610,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 1
       },
       "location": {
@@ -3435,6 +3624,7 @@
         "gate_all_to_human": true,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       },
       "key_people": {
@@ -3442,12 +3632,13 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "critic_verdict": 1
+          "bucket_saturated": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       }
     },
@@ -3456,25 +3647,25 @@
         "n_fields": 4,
         "n_human_review": 1,
         "n_null_tag": 1,
-        "n_off_vocabulary": 1,
+        "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0
       },
       "summary_narrative": {
         "n_fields": 5,
-        "n_human_review": 5,
-        "n_null_tag": 2,
-        "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
-      },
-      "summary_numeric": {
-        "n_fields": 1,
         "n_human_review": 1,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 4
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
       },
       "summary_of_interest": {
         "n_fields": 1,
@@ -3502,12 +3693,28 @@
       },
       "key_people": {
         "n_fields": 1,
-        "n_human_review": 1,
+        "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 1
       }
+    },
+    "summary_coverage": {
+      "n_chunks": 5,
+      "n_chunks_summarized": 5,
+      "n_chunks_available": 5,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 126,
+      "n_located": 120,
+      "n_exact_page": 120,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
     },
     "summary_of_interest": {
       "present": true,
@@ -3515,11 +3722,11 @@
       "non_empty": true,
       "n_entries": 6,
       "salience_criterion_counts": {
-        "contested": 4,
-        "unusual_impact": 1,
-        "large_magnitude": 0,
-        "novel_alternative": 1,
-        "community_pushback": 0,
+        "contested": 1,
+        "unusual_impact": 2,
+        "large_magnitude": 2,
+        "novel_alternative": 0,
+        "community_pushback": 1,
         "precedent": 0,
         "cross_jurisdictional": 0
       },
@@ -3527,18 +3734,18 @@
       "n_t17_manufactured_salience": 0,
       "n_t18_duplicates_summary": 0,
       "overlap_with_standard_summary": {
-        "jaccard": 0.1817,
-        "n_soi_tokens": 235,
-        "n_summary_tokens": 409,
+        "jaccard": 0.1574,
+        "n_soi_tokens": 203,
+        "n_summary_tokens": 400,
         "per_entry_jaccard": [
-          0.0568,
-          0.0628,
-          0.0631,
-          0.0561,
-          0.016,
-          0.0254
+          0.0651,
+          0.0477,
+          0.031,
+          0.0213,
+          0.048,
+          0.0553
         ],
-        "max_entry_jaccard": 0.0631,
+        "max_entry_jaccard": 0.0651,
         "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
       },
       "nonempty_rate_ceiling": 0.6,
@@ -3547,20 +3754,137 @@
     "critic": {
       "n_fields": 15,
       "verdicts": {
-        "PASS": 6,
-        "RE_EXTRACT": 8,
+        "PASS": 8,
+        "RE_EXTRACT": 6,
         "PASS_WITH_NOTE": 1
       },
       "overrides": {},
-      "n_quote_checked": 13,
-      "n_quote_verified": 13,
+      "n_quote_checked": 12,
+      "n_quote_verified": 12,
       "evidence_quote_verifiable_rate": 1.0,
-      "n_off_vocabulary_tags": 1,
+      "n_off_vocabulary_tags": 0,
       "n_null_tag_human_review": 0,
-      "n_schema_violations": 2,
-      "n_evidence_truncated": 1
+      "n_schema_violations": 0,
+      "n_evidence_truncated": 2
     },
-    "re_extract": {}
+    "re_extract": {
+      "lead_agency": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.project_description": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.alternatives_overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.environmental_impact": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.public_response": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary_of_interest": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "alternatives": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "themes": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "location": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": null,
+        "replaced": false,
+        "error": null,
+        "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+      }
+    }
   },
   "_null_tag_monitor": {
     "threshold": 0.15,
@@ -3571,80 +3895,80 @@
       "summary_narrative",
       "summary_numeric"
     ],
-    "n_docs_rolling": 12,
+    "n_docs_rolling": 33,
     "per_bucket": {
       "M1": {
-        "n_fields": 48,
-        "n_human_review": 6,
-        "n_null_tag": 3,
-        "n_off_vocabulary": 3,
+        "n_fields": 132,
+        "n_human_review": 10,
+        "n_null_tag": 5,
+        "n_off_vocabulary": 4,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0,
         "null_tag_rate": 0.5,
         "exceeds_threshold": true
       },
       "summary_narrative": {
-        "n_fields": 60,
-        "n_human_review": 58,
-        "n_null_tag": 24,
+        "n_fields": 165,
+        "n_human_review": 86,
+        "n_null_tag": 25,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 2,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.4138,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 75,
+        "null_tag_rate": 0.2907,
         "exceeds_threshold": true
       },
       "summary_numeric": {
-        "n_fields": 12,
-        "n_human_review": 12,
+        "n_fields": 33,
+        "n_human_review": 22,
         "n_null_tag": 5,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.4167,
+        "n_excluded_pre_judgement": 11,
+        "null_tag_rate": 0.2273,
         "exceeds_threshold": true
       },
       "summary_of_interest": {
-        "n_fields": 12,
+        "n_fields": 33,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 12,
+        "n_excluded_policy": 2,
+        "n_excluded_pre_judgement": 31,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "alternatives+themes": {
-        "n_fields": 24,
+        "n_fields": 66,
         "n_human_review": 0,
         "n_null_tag": 0,
-        "n_off_vocabulary": 0,
+        "n_off_vocabulary": 1,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 24,
+        "n_excluded_pre_judgement": 66,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "location": {
-        "n_fields": 12,
+        "n_fields": 33,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 12,
+        "n_excluded_pre_judgement": 33,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "key_people": {
-        "n_fields": 12,
-        "n_human_review": 11,
+        "n_fields": 33,
+        "n_human_review": 16,
         "n_null_tag": 7,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 1,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.6364,
+        "n_excluded_policy": 2,
+        "n_excluded_pre_judgement": 15,
+        "null_tag_rate": 0.4375,
         "exceeds_threshold": true
       }
     },
-    "path": "/Users/gracegormley/Desktop/EIS Job/spring_pipeline/May25/mcal/artifacts/null_tag_monitor.json",
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
     "halt_condition": false
   }
 }

@@ -1,0 +1,860 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS covers nine discrete prototype demonstration sites (Indianapolis, Jersey City, Kalamazoo, Macon, Memphis, Sacramento, St. Louis, Seattle, and King County) selected through a national competition and analyzed individually as specific development locations.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Indianapolis, Indiana",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Indianapolis",
+          "county": null,
+          "state": "Indiana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This site is located on the periphery of the city near the Indianpolis Speedway.",
+            "source_pages": [
+              "27"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 39.825988,
+          "lon": -86.18581,
+          "bbox": [
+            -86.186524,
+            39.825277,
+            -86.184385,
+            39.826765
+          ],
+          "source": "nominatim",
+          "confidence": 0.694,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Indianapolis",
+            "county": "Marion County",
+            "state": "Indiana",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Indianapolis, Indiana, Indianapolis, Indiana",
+          "matched_name": "Indianapolis Museum of Art, 4000, Michigan Road, Shooters Hill, Indianapolis, Washington Township, Marion County, Indiana, 46208, United States",
+          "bbox_synthetic": false,
+          "importance": 0.488,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "poi_city_matches_document_city"
+        },
+        "geocode_note": "POI accepted on city agreement.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Jersey City, New Jersey",
+        "admin_hierarchy": {
+          "poi": "St. John's Urban Renewal Project Area",
+          "neighborhood": null,
+          "city": "Jersey City",
+          "county": null,
+          "state": "New Jersey",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This 6.35 acre inner-city site is located at the intersection of Newark Avenue and John F. Kennedy Boulevard, one block from the heart of the downtown area.",
+            "source_pages": [
+              "27"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 40.721568,
+          "lon": -74.047455,
+          "bbox": [
+            -74.116687,
+            40.661622,
+            -74.020639,
+            40.768938
+          ],
+          "source": "nominatim",
+          "confidence": 0.753,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Jersey City",
+            "county": "Hudson County",
+            "state": "New Jersey",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Jersey City, New Jersey",
+          "matched_name": "Jersey City, Hudson County, New Jersey, United States",
+          "bbox_synthetic": false,
+          "importance": 0.606,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Kalamazoo, Michigan",
+        "admin_hierarchy": {
+          "poi": "Spring Valley Regional park",
+          "neighborhood": null,
+          "city": "Kalamazoo",
+          "county": null,
+          "state": "Michigan",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This is a 33.8 acre suburban site located on a plateau overlooking a lake in Spring Valley Regional park within the Kalamazoo city limits.",
+            "source_pages": [
+              "28"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 42.291707,
+          "lon": -85.587229,
+          "bbox": [
+            -85.662708,
+            42.215564,
+            -85.530778,
+            42.332752
+          ],
+          "source": "nominatim",
+          "confidence": 0.744,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Kalamazoo",
+            "county": "Kalamazoo County",
+            "state": "Michigan",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Kalamazoo, Michigan",
+          "matched_name": "Kalamazoo, Kalamazoo County, Michigan, United States",
+          "bbox_synthetic": false,
+          "importance": 0.587,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Macon, Georgia",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Macon",
+          "county": null,
+          "state": "Georgia",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Formerly an attractive estate with a 6 acre lake located four miles from the center city, this 50 acre site is in a rapidly developing area of Macon.",
+            "source_pages": [
+              "28"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 32.809158,
+          "lon": -83.735039,
+          "bbox": [
+            -83.750235,
+            32.800213,
+            -83.726966,
+            32.817749
+          ],
+          "source": "nominatim",
+          "confidence": 0.636,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Macon",
+            "county": "Bibb County",
+            "state": "Georgia",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Macon, Georgia, Macon, Georgia",
+          "matched_name": "Middle Georgia State University, 100, University Parkway, Macon, Bibb County, Georgia, 31206, United States",
+          "bbox_synthetic": false,
+          "importance": 0.371,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "poi_city_matches_document_city"
+        },
+        "geocode_note": "POI accepted on city agreement.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Memphis, Tennessee",
+        "admin_hierarchy": {
+          "poi": "Court Avenue Urban Renewal Area",
+          "neighborhood": null,
+          "city": "Memphis",
+          "county": null,
+          "state": "Tennessee",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This 15.9 acre site is located in the Court Avenue Urban Renewal Area in downtown Memphis, midway between the central business district and the University of Tennessee Medical Center.",
+            "source_pages": [
+              "29"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 35.146026,
+          "lon": -90.051779,
+          "bbox": [
+            -90.308366,
+            34.994153,
+            -89.637089,
+            35.263879
+          ],
+          "source": "nominatim",
+          "confidence": 0.791,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Memphis",
+            "county": "Shelby County",
+            "state": "Tennessee",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Memphis, Tennessee",
+          "matched_name": "Memphis, Shelby County, West Tennessee, Tennessee, United States",
+          "bbox_synthetic": false,
+          "importance": 0.682,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Sacramento, California",
+        "admin_hierarchy": {
+          "poi": "former California State Fairgrounds",
+          "neighborhood": null,
+          "city": "Sacramento",
+          "county": null,
+          "state": "California",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This 44 acre site occupies the eastern portion of the 200 acre former California State Fairgrounds.",
+            "source_pages": [
+              "29"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 38.581061,
+          "lon": -121.493895,
+          "bbox": [
+            -121.56012,
+            38.437714,
+            -121.36274,
+            38.685506
+          ],
+          "source": "nominatim",
+          "confidence": 0.789,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Sacramento",
+            "county": "Sacramento County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Sacramento, California",
+          "matched_name": "Sacramento, Sacramento County, California, United States",
+          "bbox_synthetic": false,
+          "importance": 0.679,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "St. Louis, Missouri",
+        "admin_hierarchy": {
+          "poi": "Mill Creek Urban Renewal Area",
+          "neighborhood": null,
+          "city": "St. Louis",
+          "county": null,
+          "state": "Missouri",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This site occupies two neighboring parcels of 7.6 acres and 7.9 acres in the Mill Creek Urban Renewal Area in downtown St. Louis.",
+            "source_pages": [
+              "30"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 38.625406,
+          "lon": -90.190009,
+          "bbox": [
+            -90.320652,
+            38.531859,
+            -90.164194,
+            38.774302
+          ],
+          "source": "nominatim",
+          "confidence": 0.808,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Saint Louis",
+            "county": null,
+            "state": "Missouri",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "St. Louis, Missouri",
+          "matched_name": "Saint Louis, Missouri, United States",
+          "bbox_synthetic": false,
+          "importance": 0.715,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Seattle, Washington",
+        "admin_hierarchy": {
+          "poi": "Yesler-Atlantic Neighborhood Improvement Project Area",
+          "neighborhood": "Yesler-Atlantic",
+          "city": "Seattle",
+          "county": null,
+          "state": "Washington",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "This 1.8 acre site is situated in the Yesler-Atlantic Neighborhood Improvement Project Area, in the downtown section of Seattle.",
+            "source_pages": [
+              "30"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 38.895098,
+          "lon": -77.036385,
+          "bbox": [
+            -77.119795,
+            38.79163,
+            -76.909366,
+            38.995968
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Washington",
+            "county": null,
+            "state": "District of Columbia",
+            "country": "United States"
+          },
+          "level": "state",
+          "query": "Washington",
+          "matched_name": "Washington, District of Columbia, United States",
+          "bbox_synthetic": false,
+          "importance": 0.815,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ]
+        },
+        "geocode_note": "No finer level passed bbox containment (city_not_in_state); accepted state.",
+        "levels_tried": [
+          "poi",
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "King County, Washington",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "King County",
+          "state": "Washington",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The King County site is adjacent to a utility line right-of-way, and the site planner, working with county officials, developed a plan to use this eighty-foot-wide easement in a planned county trail network and recreation area.",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 47.47153,
+          "lon": -122.23368,
+          "bbox": [
+            -122.23373,
+            47.47148,
+            -122.23363,
+            47.471579
+          ],
+          "source": "nominatim",
+          "confidence": 0.45,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Renton",
+            "county": "King County",
+            "state": "Washington",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "King County, Washington, King County, Washington",
+          "matched_name": "King County, Oakesdale Avenue Southwest, Renton, King County, Washington, 98057, United States",
+          "bbox_synthetic": false,
+          "importance": 0.0,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "bbox_contained_in_county",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted poi; bbox contained in county.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 39.825988,
+        "lon": -86.18581,
+        "bbox": [
+          -86.186524,
+          39.825277,
+          -86.184385,
+          39.826765
+        ],
+        "source": "nominatim",
+        "confidence": 0.694,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Indianapolis",
+          "county": "Marion County",
+          "state": "Indiana",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Indianapolis, Indiana, Indianapolis, Indiana",
+        "matched_name": "Indianapolis Museum of Art, 4000, Michigan Road, Shooters Hill, Indianapolis, Washington Township, Marion County, Indiana, 46208, United States",
+        "bbox_synthetic": false,
+        "importance": 0.488,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "poi_city_matches_document_city",
+        "site_name": "Indianapolis, Indiana",
+        "role": "primary"
+      },
+      {
+        "lat": 40.721568,
+        "lon": -74.047455,
+        "bbox": [
+          -74.116687,
+          40.661622,
+          -74.020639,
+          40.768938
+        ],
+        "source": "nominatim",
+        "confidence": 0.753,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Jersey City",
+          "county": "Hudson County",
+          "state": "New Jersey",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Jersey City, New Jersey",
+        "matched_name": "Jersey City, Hudson County, New Jersey, United States",
+        "bbox_synthetic": false,
+        "importance": 0.606,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Jersey City, New Jersey",
+        "role": "primary"
+      },
+      {
+        "lat": 42.291707,
+        "lon": -85.587229,
+        "bbox": [
+          -85.662708,
+          42.215564,
+          -85.530778,
+          42.332752
+        ],
+        "source": "nominatim",
+        "confidence": 0.744,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Kalamazoo",
+          "county": "Kalamazoo County",
+          "state": "Michigan",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Kalamazoo, Michigan",
+        "matched_name": "Kalamazoo, Kalamazoo County, Michigan, United States",
+        "bbox_synthetic": false,
+        "importance": 0.587,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Kalamazoo, Michigan",
+        "role": "primary"
+      },
+      {
+        "lat": 32.809158,
+        "lon": -83.735039,
+        "bbox": [
+          -83.750235,
+          32.800213,
+          -83.726966,
+          32.817749
+        ],
+        "source": "nominatim",
+        "confidence": 0.636,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Macon",
+          "county": "Bibb County",
+          "state": "Georgia",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Macon, Georgia, Macon, Georgia",
+        "matched_name": "Middle Georgia State University, 100, University Parkway, Macon, Bibb County, Georgia, 31206, United States",
+        "bbox_synthetic": false,
+        "importance": 0.371,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "poi_city_matches_document_city",
+        "site_name": "Macon, Georgia",
+        "role": "primary"
+      },
+      {
+        "lat": 35.146026,
+        "lon": -90.051779,
+        "bbox": [
+          -90.308366,
+          34.994153,
+          -89.637089,
+          35.263879
+        ],
+        "source": "nominatim",
+        "confidence": 0.791,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Memphis",
+          "county": "Shelby County",
+          "state": "Tennessee",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Memphis, Tennessee",
+        "matched_name": "Memphis, Shelby County, West Tennessee, Tennessee, United States",
+        "bbox_synthetic": false,
+        "importance": 0.682,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Memphis, Tennessee",
+        "role": "primary"
+      },
+      {
+        "lat": 38.581061,
+        "lon": -121.493895,
+        "bbox": [
+          -121.56012,
+          38.437714,
+          -121.36274,
+          38.685506
+        ],
+        "source": "nominatim",
+        "confidence": 0.789,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Sacramento",
+          "county": "Sacramento County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Sacramento, California",
+        "matched_name": "Sacramento, Sacramento County, California, United States",
+        "bbox_synthetic": false,
+        "importance": 0.679,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Sacramento, California",
+        "role": "primary"
+      },
+      {
+        "lat": 38.625406,
+        "lon": -90.190009,
+        "bbox": [
+          -90.320652,
+          38.531859,
+          -90.164194,
+          38.774302
+        ],
+        "source": "nominatim",
+        "confidence": 0.808,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Saint Louis",
+          "county": null,
+          "state": "Missouri",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "St. Louis, Missouri",
+        "matched_name": "Saint Louis, Missouri, United States",
+        "bbox_synthetic": false,
+        "importance": 0.715,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "St. Louis, Missouri",
+        "role": "primary"
+      },
+      {
+        "lat": 38.895098,
+        "lon": -77.036385,
+        "bbox": [
+          -77.119795,
+          38.79163,
+          -76.909366,
+          38.995968
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Washington",
+          "county": null,
+          "state": "District of Columbia",
+          "country": "United States"
+        },
+        "level": "state",
+        "query": "Washington",
+        "matched_name": "Washington, District of Columbia, United States",
+        "bbox_synthetic": false,
+        "importance": 0.815,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "state",
+        "acceptance_reason": "no_level_passed_containment",
+        "failed_containment_checks": [
+          "city_not_in_state"
+        ],
+        "site_name": "Seattle, Washington",
+        "role": "primary"
+      },
+      {
+        "lat": 47.47153,
+        "lon": -122.23368,
+        "bbox": [
+          -122.23373,
+          47.47148,
+          -122.23363,
+          47.471579
+        ],
+        "source": "nominatim",
+        "confidence": 0.45,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Renton",
+          "county": "King County",
+          "state": "Washington",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "King County, Washington, King County, Washington",
+        "matched_name": "King County, Oakesdale Avenue Southwest, Renton, King County, Washington, 98057, United States",
+        "bbox_synthetic": false,
+        "importance": 0.0,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "bbox_contained_in_county",
+        "failed_containment_checks": [],
+        "site_name": "King County, Washington",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Indianapolis, Indiana; Jersey City, New Jersey; Kalamazoo, Michigan; Macon, Georgia; Memphis, Tennessee; Sacramento, California; St. Louis, Missouri; Seattle, Washington; King County, Washington",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [
+      "T07_geocode_wrong_specificity"
+    ],
+    "human_review": false,
+    "notes": [
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 28,
+        "nominatim": 28
+      },
+      "hits": {
+        "nominatim": 21
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.75
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": null,
+      "llm_corridor_endpoints": {
+        "from": null,
+        "to": null,
+        "via": null
+      },
+      "n_sites": 9,
+      "n_primary": 9
+    }
+  }
+}

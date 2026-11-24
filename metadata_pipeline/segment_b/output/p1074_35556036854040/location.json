@@ -1,0 +1,689 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS analyzes specific coal lease Tracts II and III totaling approximately 30,876 acres in Big Horn County, Montana, within the Crow Ceded Area\u2014discrete, named parcels with defined acreage and location.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "Tract II",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The proposed leases involve stripmining of coal reserves located in Tracts II and III, Crow Indian Ceded Area, Big Horn County, Montana.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 45.460855,
+          "lon": -107.51529,
+          "bbox": [
+            -108.699846,
+            44.993717,
+            -106.263609,
+            46.043808
+          ],
+          "source": "nominatim",
+          "confidence": 0.706,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Big Horn County",
+            "state": "Montana",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Big Horn County, Montana",
+          "matched_name": "Big Horn County, Montana, United States",
+          "bbox_synthetic": false,
+          "importance": 0.513,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Tract III",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The proposed leases involve stripmining of coal reserves located in Tracts II and III, Crow Indian Ceded Area, Big Horn County, Montana.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 45.460855,
+          "lon": -107.51529,
+          "bbox": [
+            -108.699846,
+            44.993717,
+            -106.263609,
+            46.043808
+          ],
+          "source": "nominatim",
+          "confidence": 0.706,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Big Horn County",
+            "state": "Montana",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Big Horn County, Montana",
+          "matched_name": "Big Horn County, Montana, United States",
+          "bbox_synthetic": false,
+          "importance": 0.513,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Absaloka Mine",
+        "admin_hierarchy": {
+          "poi": "Absaloka Mine",
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Westmoreland Resources operates the Absaloka Mine on Tract III.",
+            "source_pages": [
+              "25"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "No cascade hop resolved any level of 'Absaloka Mine'.",
+        "levels_tried": [
+          "poi"
+        ]
+      },
+      {
+        "name": "Crow Ceded Area",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "a leasehold totalling approximately 30,876 acres within the Crow Ceded Area",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 45.460855,
+          "lon": -107.51529,
+          "bbox": [
+            -108.699846,
+            44.993717,
+            -106.263609,
+            46.043808
+          ],
+          "source": "nominatim",
+          "confidence": 0.706,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Big Horn County",
+            "state": "Montana",
+            "country": "United States"
+          },
+          "level": "county",
+          "query": "Big Horn County, Montana",
+          "matched_name": "Big Horn County, Montana, United States",
+          "bbox_synthetic": false,
+          "importance": 0.513,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "county",
+          "acceptance_reason": "bbox_contained_in_state",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted county; bbox contained in state.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Sarpy Creek",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "A 36 mile railroad spur line was built along Sarpy Creek to connect the mine site with the main Burlington Northern line near Sanders, Montana.",
+            "source_pages": [
+              "25"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 45.810994,
+          "lon": -107.122509,
+          "bbox": [
+            -107.124635,
+            45.801151,
+            -107.120205,
+            45.821812
+          ],
+          "source": "nominatim",
+          "confidence": 0.477,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Big Horn County",
+            "state": "Montana",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Sarpy Creek, Big Horn County, Montana",
+          "matched_name": "Sarpy Creek Road, Big Horn County, Montana, United States",
+          "bbox_synthetic": false,
+          "importance": 0.053,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "bbox_contained_in_county",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted poi; bbox contained in county.",
+        "levels_tried": [
+          "poi",
+          "county",
+          "state"
+        ]
+      },
+      {
+        "name": "Sanders, Montana",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Sanders",
+          "county": null,
+          "state": "Montana",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "A 36 mile railroad spur line was built along Sarpy Creek to connect the mine site with the main Burlington Northern line near Sanders, Montana.",
+            "source_pages": [
+              "25"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Hardin",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Hardin",
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "municipal services in Hardin and Lodge Grass will be strained.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 30.304964,
+          "lon": -94.403904,
+          "bbox": [
+            -94.732697,
+            30.097078,
+            -94.068839,
+            30.527724
+          ],
+          "source": "nominatim",
+          "confidence": 0.747,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Hardin County",
+            "state": "Texas",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Hardin",
+          "matched_name": "Hardin County, Texas, United States",
+          "bbox_synthetic": false,
+          "importance": 0.594,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "no_coarser_level_available",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city without a containment check (no coarser level).",
+        "levels_tried": [
+          "city"
+        ]
+      },
+      {
+        "name": "Lodge Grass",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Lodge Grass",
+          "county": null,
+          "state": null,
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "municipal services in Hardin and Lodge Grass will be strained.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 45.314624,
+          "lon": -107.36367,
+          "bbox": [
+            -107.373347,
+            45.310755,
+            -107.361345,
+            45.318295
+          ],
+          "source": "nominatim",
+          "confidence": 0.633,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Lodge Grass",
+            "county": "Big Horn County",
+            "state": "Montana",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Lodge Grass",
+          "matched_name": "Lodge Grass, Big Horn County, Montana, 59050, United States",
+          "bbox_synthetic": false,
+          "importance": 0.367,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "city",
+          "acceptance_reason": "no_coarser_level_available",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted city without a containment check (no coarser level).",
+        "levels_tried": [
+          "city"
+        ]
+      },
+      {
+        "name": "Crow Indian Reservation",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "Montana",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "facilities to be located on the Crow Indian Reservation or within 50 miles of the exterior boundaries of the diminished Crow Indian Reservation",
+            "source_pages": [
+              "22"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Minneapolis/St. Paul area",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "Minnesota",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "coal being shipped from the Tract III, Sarpy Creek mine by rail to the Minneapolis/St. Paul area of Minnesota.",
+            "source_pages": [
+              "25"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 45.460855,
+        "lon": -107.51529,
+        "bbox": [
+          -108.699846,
+          44.993717,
+          -106.263609,
+          46.043808
+        ],
+        "source": "nominatim",
+        "confidence": 0.706,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Big Horn County, Montana",
+        "matched_name": "Big Horn County, Montana, United States",
+        "bbox_synthetic": false,
+        "importance": 0.513,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Tract II",
+        "role": "primary"
+      },
+      {
+        "lat": 45.460855,
+        "lon": -107.51529,
+        "bbox": [
+          -108.699846,
+          44.993717,
+          -106.263609,
+          46.043808
+        ],
+        "source": "nominatim",
+        "confidence": 0.706,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Big Horn County, Montana",
+        "matched_name": "Big Horn County, Montana, United States",
+        "bbox_synthetic": false,
+        "importance": 0.513,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Tract III",
+        "role": "primary"
+      },
+      {
+        "lat": 45.460855,
+        "lon": -107.51529,
+        "bbox": [
+          -108.699846,
+          44.993717,
+          -106.263609,
+          46.043808
+        ],
+        "source": "nominatim",
+        "confidence": 0.706,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": "United States"
+        },
+        "level": "county",
+        "query": "Big Horn County, Montana",
+        "matched_name": "Big Horn County, Montana, United States",
+        "bbox_synthetic": false,
+        "importance": 0.513,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "county",
+        "acceptance_reason": "bbox_contained_in_state",
+        "failed_containment_checks": [],
+        "site_name": "Crow Ceded Area",
+        "role": "primary"
+      },
+      {
+        "lat": 45.810994,
+        "lon": -107.122509,
+        "bbox": [
+          -107.124635,
+          45.801151,
+          -107.120205,
+          45.821812
+        ],
+        "source": "nominatim",
+        "confidence": 0.477,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Sarpy Creek, Big Horn County, Montana",
+        "matched_name": "Sarpy Creek Road, Big Horn County, Montana, United States",
+        "bbox_synthetic": false,
+        "importance": 0.053,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "bbox_contained_in_county",
+        "failed_containment_checks": [],
+        "site_name": "Sarpy Creek",
+        "role": "primary"
+      },
+      {
+        "lat": 30.304964,
+        "lon": -94.403904,
+        "bbox": [
+          -94.732697,
+          30.097078,
+          -94.068839,
+          30.527724
+        ],
+        "source": "nominatim",
+        "confidence": 0.747,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "Hardin County",
+          "state": "Texas",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Hardin",
+        "matched_name": "Hardin County, Texas, United States",
+        "bbox_synthetic": false,
+        "importance": 0.594,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "no_coarser_level_available",
+        "failed_containment_checks": [],
+        "site_name": "Hardin",
+        "role": "primary"
+      },
+      {
+        "lat": 45.314624,
+        "lon": -107.36367,
+        "bbox": [
+          -107.373347,
+          45.310755,
+          -107.361345,
+          45.318295
+        ],
+        "source": "nominatim",
+        "confidence": 0.633,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Lodge Grass",
+          "county": "Big Horn County",
+          "state": "Montana",
+          "country": "United States"
+        },
+        "level": "city",
+        "query": "Lodge Grass",
+        "matched_name": "Lodge Grass, Big Horn County, Montana, 59050, United States",
+        "bbox_synthetic": false,
+        "importance": 0.367,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "city",
+        "acceptance_reason": "no_coarser_level_available",
+        "failed_containment_checks": [],
+        "site_name": "Lodge Grass",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Crow Ceded Area, southeastern Montana",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [
+      "T06_geocode_missing",
+      "T09_multi_site_partial_geocode"
+    ],
+    "human_review": false,
+    "notes": [
+      "3 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "6/7 primary sites geocoded.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 15,
+        "nominatim": 15
+      },
+      "hits": {
+        "nominatim": 11
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.733
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": "Crow Ceded Area, southeastern Montana",
+      "llm_corridor_endpoints": {
+        "from": "Sarpy Creek mine, Tract III",
+        "to": "Minneapolis/St. Paul area of Minnesota",
+        "via": "Burlington Northern line near Sanders, Montana"
+      },
+      "n_sites": 10,
+      "n_primary": 7
+    }
+  }
+}

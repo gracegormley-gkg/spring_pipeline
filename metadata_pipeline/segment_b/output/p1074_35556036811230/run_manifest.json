@@ -1,0 +1,2908 @@
+{
+  "alternatives": {
+    "extracted_value": [
+      {
+        "name": "Elevation Alternatives",
+        "description": "Various alternatives related to the vertical alignment or grade of the proposed transit system.",
+        "evidence": [
+          {
+            "quote": "3.7 - Elevation Alternatives",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "3.7 - Elevation Alternatives",
+    "source_pages": [
+      12
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "no",
+      "Q7": "no",
+      "Q8": "no",
+      "Q9": "no",
+      "Q10": "yes"
+    },
+    "composite": 0.65,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "critic_verdict",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 12,
+      "normalized_match_span": [
+        12,
+        740,
+        765
+      ],
+      "pages_searched": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "3.7"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 1,
+      "n_located": 1,
+      "n_exact_page": 1,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Q8 fails: The extracted value contains only one entry \u2014 'Elevation Alternatives' \u2014 which is a subsection heading (3.7) within Chapter 3 ('Identification and Description of Project Alternatives'), not itself a discrete action alternative the document evaluates. The table of contents on page 12 reveals that Chapter 3 contains multiple distinct alternatives the document evaluates: Non-Rail-Based Alte; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        12
+      ],
+      "pages_included": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 4838
+    }
+  },
+  "eis_type": {
+    "extracted_value": "Draft",
+    "evidence_quote": "DRAFT ENVIRONMENTAL IMPACT STATEMENT\nBuffalo Light Rail Rapid Transit Project",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        0,
+        77
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5083
+    }
+  },
+  "key_people": {
+    "extracted_value": {
+      "agency_preparers": [
+        {
+          "name": "Peter Benjamin",
+          "role": "Director Office of Program Analysis",
+          "organization": "Urban Mass Transportation Administration",
+          "bucket": "agency_preparers",
+          "evidence": [
+            {
+              "quote": "Peter Benjamin, Director Office of Program Analysis Urban Mass Transportation Administration Washington, D.C. 20590",
+              "source_pages": [
+                "3"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "cooperating_agencies": [],
+      "consulted_entities": [],
+      "public_commenters": [],
+      "comment_response_present": false
+    },
+    "evidence_quote": "Peter Benjamin, Director Office of Program Analysis Urban Mass Transportation Administration Washington, D.C. 20590",
+    "source_pages": [
+      3
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "n/a",
+      "Q8": "n/a",
+      "Q9": "n/a",
+      "Q10": "no",
+      "Q11": "n/a"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "key_people",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
+      "normalized_match_span": [
+        3,
+        1757,
+        1869
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "20590"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 1,
+      "n_located": 1,
+      "n_exact_page": 1,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Peter Benjamin is identified on page 3 as 'Director Office of Program Analysis, Urban Mass Transportation Administration' \u2014 a named government role. The extracted value matches the cited text exactly. Cooperating agencies, consulted entities, and public commenters are all empty, which is appropriate: page 3 notes the EIS was jointly prepared by UMTA and NFTA, but NFTA is described as a co-preparer",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5083
+    }
+  },
+  "lead_agency": {
+    "extracted_value": [
+      "Urban Mass Transportation Administration"
+    ],
+    "evidence_quote": "jointly prepared by the Urban Mass Transportation Administration (UMTA) and the Niagara Frontier Transportation Authority (NFTA)",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS_WITH_NOTE",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "no"
+    },
+    "composite": 0.85,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": "T05_commenter_mislabeled_as_cooperator",
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS_WITH_NOTE",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.7,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
+      "normalized_match_span": [
+        3,
+        58,
+        182
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Page 3 states the EIS was 'jointly prepared by the Urban Mass Transportation Administration (UMTA) and the Niagara Frontier Transportation Authority (NFTA).' NFTA is designated a joint lead, not a cooperating agency. The extracted value lists only UMTA as the lead agency, omitting NFTA which the document designates as a co-lead. This is a case of under-extraction rather than mislabeling a cooperat",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5083
+    }
+  },
+  "location": {
+    "extracted_value": {
+      "places": [
+        {
+          "name": "Main Street, Buffalo",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": "Erie County",
+            "state": "New York",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "a 6.4-mile Light Rail Rapid Transit (LRRT) System along Main Street in the Buffalo-Amherst Corridor, New York",
+              "source_pages": [
+                "5"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "South Campus of the State University of New York at Buffalo",
+          "admin_hierarchy": {
+            "poi": "State University of New York at Buffalo",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": "Erie County",
+            "state": "New York",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "the South Campus of the State University of New York at Buffalo and Tupper Street",
+              "source_pages": [
+                "5"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Buffalo's Memorial Auditorium",
+          "admin_hierarchy": {
+            "poi": "Memorial Auditorium",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": null,
+            "state": "New York",
+            "country": null
+          },
+          "role": "primary",
+          "evidence": [
+            {
+              "quote": "at-grade for 1.2 miles from Tupper Street to Buffalo's Memorial Auditorium",
+              "source_pages": [
+                "5"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "South Yard site",
+          "admin_hierarchy": {
+            "poi": "South Service Yard",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": null,
+            "state": "New York",
+            "country": null
+          },
+          "role": "alternative",
+          "evidence": [
+            {
+              "quote": "If the South Yard site is selected for the service and storage facility, 2.1 acres of vacant public land and 7.7 acres of private land would be taken",
+              "source_pages": [
+                "6"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Ellicott Yard site",
+          "admin_hierarchy": {
+            "poi": "Ellicott Service Yard",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": null,
+            "state": "New York",
+            "country": null
+          },
+          "role": "alternative",
+          "evidence": [
+            {
+              "quote": "If the Ellicott Yard site is chosen, 3.4 acres of vacant public land and 13.7 acres of private land would be taken",
+              "source_pages": [
+                "6"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Terminal Yard site",
+          "admin_hierarchy": {
+            "poi": "Delaware, Lackawanna & Western Railroad depot property",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": null,
+            "state": "New York",
+            "country": null
+          },
+          "role": "alternative",
+          "evidence": [
+            {
+              "quote": "If the Terminal Yard site is selected and a new spur constructed to maintain rail service to businesses across South Park Avenue from the yard, 8.3 acres of public land (encompassing the Delaware, Lackawanna & Western Railroad depot property) and 2.6 acres of private land would be taken",
+              "source_pages": [
+                "6"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Greater Buffalo International Airport",
+          "admin_hierarchy": {
+            "poi": "Greater Buffalo International Airport",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": null,
+            "state": "New York",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "NFTA Spoil Disposal at Greater Buffalo International Airport",
+              "source_pages": [
+                "18"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Buffalo Harbor",
+          "admin_hierarchy": {
+            "poi": "Buffalo Harbor",
+            "neighborhood": null,
+            "city": "Buffalo",
+            "county": null,
+            "state": "New York",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "NFTA Spoil Disposal Site at Buffalo Harbor",
+              "source_pages": [
+                "18"
+              ],
+              "quote_verified": true
+            }
+          ]
+        },
+        {
+          "name": "Town of Amherst",
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": "Erie County",
+            "state": "New York",
+            "country": null
+          },
+          "role": "reference",
+          "evidence": [
+            {
+              "quote": "Supervisor, Town of Amherst",
+              "source_pages": [
+                "9"
+              ],
+              "quote_verified": true
+            }
+          ]
+        }
+      ],
+      "is_multi_site": true,
+      "geocoded": [
+        {
+          "lat": 34.239168,
+          "lon": -118.459308,
+          "bbox": [
+            -118.461015,
+            34.239139,
+            -118.457602,
+            34.239183
+          ],
+          "source": "nominatim",
+          "confidence": 0.477,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "Los Angeles",
+            "county": "Los Angeles County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "city",
+          "query": "Tupper Street",
+          "matched_name": "Tupper Street, North Hills East Neighborhood Council District, Los Angeles, Los Angeles County, California, 91343, United States",
+          "bbox_synthetic": false,
+          "importance": 0.053,
+          "confident": false,
+          "stack": "reduced",
+          "point_role": "endpoint_a",
+          "container_checked": true,
+          "container": "New York",
+          "container_ok": false,
+          "corridor": true,
+          "site_name": "Tupper Street"
+        }
+      ],
+      "scope": "corridor",
+      "textual_location": "Buffalo-Amherst Corridor",
+      "corridor": true
+    },
+    "evidence_quote": "a 6.4-mile Light Rail Rapid Transit (LRRT) System along Main Street in the Buffalo-Amherst Corridor, New York",
+    "source_pages": [
+      5,
+      6,
+      9,
+      18
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "no",
+      "Q10": "yes",
+      "Q11": "no"
+    },
+    "composite": 0.65,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "reduced_geocoder_stack",
+    "failure_tag": "T07_geocode_wrong_specificity",
+    "bucket": "location",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "reduced_geocoder_stack",
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 5,
+      "normalized_match_span": [
+        5,
+        345,
+        451
+      ],
+      "pages_searched": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "6.4"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 9,
+      "n_exact_page": 9,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": false,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 6
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The geocoded entry resolves to Los Angeles, California (lat 34.239168, lon -118.459308) \u2014 a Tupper Street in North Hills East, Los Angeles \u2014 which is entirely wrong. The document clearly situates the project in Buffalo, New York (Erie County). The geocoder's own container_ok flag is false, confirming the mismatch. Additionally, all other named sites (South Yard, Ellicott Yard, Terminal Yard, Memor",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": null,
+      "replaced": false,
+      "error": null,
+      "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        5,
+        6,
+        9,
+        18
+      ],
+      "pages_included": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 19574
+    }
+  },
+  "summary.affected_community": {
+    "extracted_value": "The project runs through the Metro Corridor \u2014 Main Street and its surrounding neighborhoods between downtown Buffalo and SUNY Buffalo's South Campus \u2014 passing through Ellicott, Masten, Elmwood, Parkside, and the University area. In 1970, the Ellicott and Masten sub-areas had the lowest incomes in the city (nearly 60 percent of Ellicott families earned under $6,000), the highest rate of transit dependency (98 percent had no car), the highest proportion of residents under 18, and unemployment above 35 percent; Elmwood had over a third of its population over age 60. Black residents made up close to half the corridor's population in 1970, nearly 90 percent in Ellicott and Masten. More than 30,000 Buffalo residents were identified as having disabilities relevant to public transit. Noise-sensitive institutions near the line include Buffalo General Hospital, Roswell Park Memorial Institute (about 1,500 feet east of the rail line in Masten), Sisters Hospital, St. Mary's School for the Deaf, Canisius College, and St. Paul's Episcopal Cathedral; Shea's Buffalo Theater, the Prudential Building, and St. Paul's Cathedral are on the National Register of Historic Places. Businesses to be displaced at the proposed South Yard site include a trailer supply and repair shop, a ship chandler, a die-casting plant, a boiler works, and warehouses.",
+    "evidence_quote": "In 1970, they had the lowest incomes in the City, the highest rate of transit dependency (98 percent of the population was without cars according to Ref. 5), the highest proportion of the population under 18 years, and the highest unemployment rates in the City in 1975 (greater than 35 percent according to Ref. 15).",
+    "source_pages": [
+      26,
+      34,
+      52,
+      54,
+      135,
+      207,
+      219
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 0.6,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": "T04_undefined_acronym",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS_WITH_NOTE",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.7,
+      "s_source": null,
+      "s_citation": 0.909091,
+      "s_shard": null,
+      "s_acronym": 0.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 207,
+      "normalized_match_span": [
+        207,
+        437,
+        743
+      ],
+      "pages_searched": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        133,
+        134,
+        135,
+        136,
+        137,
+        205,
+        206,
+        207,
+        208,
+        209,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1970",
+        "98",
+        "5",
+        "18",
+        "1975",
+        "35",
+        "15"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 11,
+      "n_located": 10,
+      "n_exact_page": 10,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The acronym 'SUNY' (SUNY Buffalo) is used without expansion on first use in the value. The document itself uses 'State University of New York at Buffalo (SUNYAB)' on page 26. Minor framing notes: the value says Ellicott/Masten had 'the lowest incomes in the city' which matches p.207; the 60 percent under $6,000 figure for Ellicott is supported by p.55 (58.0%, roughly 'nearly 60 percent'). The 30,0",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        26,
+        34,
+        52,
+        54,
+        135,
+        207,
+        219
+      ],
+      "pages_included": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        32,
+        33,
+        34,
+        35,
+        36,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        133,
+        134,
+        135,
+        136,
+        137,
+        205,
+        206,
+        207,
+        208,
+        209,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 45554
+    }
+  },
+  "summary.alternatives_overview": {
+    "extracted_value": "Planners evaluated more than 20 alternatives across four technology types before selecting the Minimum LRRT System. The 'No Action' baseline was an Improved Bus System ($5.8 million capital cost) that would simply keep bus service up to par with population growth. An Advanced Bus System using reserved lanes and busways was evaluated at $75.2 million. A Bus Subway option was dropped because it would cost over $180 million more to build than the benchmark 11-mile Heavy Rail Transit line. Heavy Rail Transit alternatives \u2014 fully grade-separated (separated from street traffic) in subway or elevated structures \u2014 ran from an 11-mile line to shorter versions reaching the SUNY Buffalo South Campus, with capital costs from $261 million to $518 million. Nine Light Rail Transit combinations were analyzed, ranging from a 29-mile Maximum LRT System to the 6.4-mile Main Street trunk, with costs from $246 million to $267 million. Three service-yard sites \u2014 South, Ellicott, and Terminal \u2014 were compared, with the Ellicott Yard adding $80,000 in annual operating costs due to longer connecting track and conflicts with revenue-service trains. A fully underground version of the LRRT was technically feasible but would cost $33 million (13 percent) more than the proposed design. A two-stage screening process ranked the Minimum LRRT System first overall.",
+    "evidence_quote": "The cost for this fully underground LRRT system (including feeder buses) is estimated at $278 million compared to $245 million for the proposed LRRT system, a $33 million 13-percent) increase.",
+    "source_pages": [
+      7,
+      87,
+      90,
+      102,
+      110,
+      111,
+      120,
+      188
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.846154,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 120,
+      "normalized_match_span": [
+        120,
+        309,
+        493
+      ],
+      "pages_searched": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        100,
+        101,
+        102,
+        103,
+        104,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        118,
+        119,
+        120,
+        121,
+        122,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "278million",
+        "245million",
+        "33million",
+        "13"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple problems. (1) The value claims 'more than 20 alternatives across four technology types' \u2014 unsupported; the document lists bus-based, commuter rail, HRT, LRT, LRRT (five types) and specific counts don't total '20+' as framed. (2) Heavy Rail Transit capital cost range '$261 million to $518 million' \u2014 the $261M appears on p.113 for Reduced HRT, but the $518M upper bound is not supported in t; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        7,
+        87,
+        90,
+        102,
+        110,
+        111,
+        120,
+        188
+      ],
+      "pages_included": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        100,
+        101,
+        102,
+        103,
+        104,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        118,
+        119,
+        120,
+        121,
+        122,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 58084
+    }
+  },
+  "summary.environmental_impact": {
+    "extracted_value": "Compared to the bus-only alternative, the rail system is projected to save roughly 2.3 million gallons of gasoline per year \u2014 about 4.7 percent of annual corridor demand \u2014 with net energy savings of about 2 percent after accounting for construction and electricity generation. Air quality would improve modestly, with reductions in carbon monoxide (6.3 percent), hydrocarbons (4.1 percent), and particulates (4.4 percent), but small increases in nitrogen oxides (5.3 percent) and sulfur oxides (1.3 percent) from feeder buses. The project would bring an estimated 2,500 fewer cars per day into the CBD in 1995, a 15 percent reduction from existing counts, and generate $14.3 million in direct user savings (in 1974 dollars). Construction would excavate 910,000 cubic yards of material to disposal sites at Greater Buffalo International Airport and the Port of Buffalo (the latter within a mile of the Times Beach wildlife area and the Tifft Farm Nature Preserve), and would demolish between 2 and 42 structures depending on the service yard chosen. Seven businesses, one four-unit residence, and parts of 13 vacant parcels would be taken along the trunk line. Overhead power lines would alter views along Main Street, and special floating-slab track construction would be required near the WKBW-TV studio, with vibration-isolating mounting likely needed near St. Paul's Cathedral to keep ground-borne rumble inside buildings acceptable. Construction would bring temporary dust, exhaust, noise, and traffic disruption.",
+    "evidence_quote": "projected direct energy savings amount to 4.7 percent of the annual demand that would exist with the benchmark system; net energy savings are on the order of 2 percent",
+    "source_pages": [
+      6,
+      7,
+      158,
+      165,
+      193,
+      209,
+      215,
+      216,
+      226,
+      227,
+      268
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "no",
+      "Q9": "no",
+      "Q10": "n/a"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
+    "bucket": "summary_numeric",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.916667,
+      "s_shard": null,
+      "s_acronym": 0.5
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 158,
+      "normalized_match_span": [
+        158,
+        1778,
+        1944
+      ],
+      "pages_searched": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        156,
+        157,
+        158,
+        159,
+        160,
+        163,
+        164,
+        165,
+        166,
+        167,
+        191,
+        192,
+        193,
+        194,
+        195,
+        207,
+        208,
+        209,
+        210,
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "4.7",
+        "2"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Multiple numeric/attribution problems: (1) The value claims air quality reductions of CO 6.3%, HC 4.1%, particulates 4.4%, and increases NOx 5.3%, SOx 1.3% \u2014 none of these percentages appear on the cited pages (p.163 discusses pollutants qualitatively; no such table of percentages is quoted). (2) The value states 'demolish between 2 and 42 structures depending on the service yard chosen' \u2014 p.226 g; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        6,
+        7,
+        158,
+        165,
+        193,
+        209,
+        215,
+        216,
+        226,
+        227,
+        268
+      ],
+      "pages_included": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        156,
+        157,
+        158,
+        159,
+        160,
+        163,
+        164,
+        165,
+        166,
+        167,
+        191,
+        192,
+        193,
+        194,
+        195,
+        207,
+        208,
+        209,
+        210,
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        266,
+        267,
+        268,
+        269,
+        270
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 68684
+    }
+  },
+  "summary.overview": {
+    "extracted_value": "The Niagara Frontier Transportation Authority wants to build a 6.4-mile light-rail transit line called Metrorail (or Light Rail Rapid Transit (LRRT)) along Main Street in Buffalo, New York, running from downtown's Memorial Auditorium north to the State University of New York at Buffalo's South Campus, with 5.2 miles underground and 1.2 miles at street level, at a total cost of $336.25 million (of which $269 million is a requested federal grant). The line passes through Buffalo neighborhoods including Ellicott, Masten, Elmwood, and Parkside \u2014 areas with high proportions of transit-dependent, elderly, low-income, and Black residents \u2014 and past institutions like Buffalo General Hospital, Canisius College, St. Mary's School for the Deaf, and St. Paul's Cathedral. Planners compared the proposed line against a 'No Action' baseline of upgrading the existing bus system and evaluated more than 20 other alternatives including heavy rail, light rail, bus subways, and busways; the Minimum LRRT System ranked first on cost, service, and community benefit measures. The project would cut about 2,500 cars from the downtown each day by 1995, save roughly 2.3 million gallons of gasoline per year, and reduce most air pollutants, but would permanently demolish structures (from 2 to 22 depending on the chosen service yard site), displace 7 businesses and 4 residential units, and cause temporary construction-period noise, dust, and traffic disruption. Public response to the project has been largely favorable through 18 community forums, 58 workshops, and formal hearings in 1972, 1974, and 1976, with endorsements from the Mayor of Buffalo, the Erie County Executive, a 50-member citizens' committee, and the entire New York congressional delegation.",
+    "evidence_quote": "The total project cost is estimated at $336,250,000. The requested Federal grant is $269,000,000.",
+    "source_pages": [
+      5,
+      6,
+      7,
+      82,
+      83,
+      111,
+      122,
+      158,
+      216,
+      219,
+      226
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "no",
+      "Q8": "yes"
+    },
+    "composite": 0.75,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 0.928571,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 5,
+      "normalized_match_span": [
+        5,
+        1461,
+        1554
+      ],
+      "pages_searched": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        109,
+        110,
+        111,
+        112,
+        113,
+        120,
+        121,
+        122,
+        123,
+        124,
+        156,
+        157,
+        158,
+        159,
+        160,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "336250000",
+        "269000000"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "All key claims verify against cited pages. The 6.4-mile length, 5.2-mile subway, 1.2-mile at-grade, $336.25M total cost, $269M federal grant are on p.5. The Minimum LRRT ranking first is on p.111. The 2,500 cars/day figure is on p.216. The 2.3 million gallons savings is on p.159 (table shows 2.3 million gallons direct energy savings). Structures demolished ranging from 2 to 22 depending on yard si",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        5,
+        6,
+        7,
+        82,
+        83,
+        111,
+        122,
+        158,
+        216,
+        219,
+        226
+      ],
+      "pages_included": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        109,
+        110,
+        111,
+        112,
+        113,
+        120,
+        121,
+        122,
+        123,
+        124,
+        156,
+        157,
+        158,
+        159,
+        160,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 56675
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The Niagara Frontier Transportation Authority (NFTA) applied for a $269 million federal grant toward a $336.25 million project to build a 6.4-mile Light Rail Rapid Transit line running along Main Street in Buffalo, New York, between the State University of New York at Buffalo's South Campus and downtown Memorial Auditorium. Of the 6.4 miles, 5.2 miles would run underground (a mix of shallow cut-and-cover tunnel and deeper bored rock tunnel) and 1.2 miles at street level. The project would convert a roughly 3,080-foot stretch of Main Street between Tupper and Church Streets into a pedestrian-only mall and buy 47 electric rail vehicles powered by overhead catenary (power supply wires suspended above the track). Construction would employ about 1,600 workers over four years, with 260 workers running and maintaining the system afterward.",
+    "evidence_quote": "6.4-mile Light Rail Rapid Transit (LRRT) System along Main Street",
+    "source_pages": [
+      5,
+      146
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "no",
+      "Q3": "yes",
+      "Q4": "no",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "n/a"
+    },
+    "composite": 0.4,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T03_outside_text_fabrication",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "RE_EXTRACT",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.3,
+      "s_source": null,
+      "s_citation": 0.666667,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 5,
+      "normalized_match_span": [
+        5,
+        347,
+        410
+      ],
+      "pages_searched": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        144,
+        145,
+        146,
+        147,
+        148
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "6.4"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 9,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The value states construction would employ 'about 1,600 workers over four years, with 260 workers running and maintaining the system afterward.' Neither the 1,600 construction workers / four years figure nor the 260 operating workers figure appears in the cited pages (5, 146). Additionally, the value states the subway is '5.2 miles' that 'would run underground (a mix of shallow cut-and-cover tunne; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        5,
+        146
+      ],
+      "pages_included": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        144,
+        145,
+        146,
+        147,
+        148
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 12211
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "Public engagement on the Buffalo rail project has been extensive and largely favorable since 1969. The Niagara Frontier Transportation Authority (NFTA) held 18 community forums and public hearings (attended by 2,120 people), 58 community workshops (890 attendees), and 184 citizen and professional group meetings (8,094 attendees). Early community opposition to elevated (aerial) rail structures forced a redesign that placed more of the line underground; by the July 1974 public hearing and the August 1976 hearing on the capital grant application, comment was almost entirely favorable. In July 1975, the New York State Transportation Commissioner appointed a 50-member citizens' committee to support the project, and in February 1976 the entire New York congressional delegation united to press for its approval. For this Draft Environmental Impact Statement, Urban Mass Transportation Administration (UMTA) opened a 45-day public comment period starting June 3, 1977 (with a 15-day extension on request) and scheduled a public hearing for July 14, 1977. The Buffalo Landmark and Preservation Board and the New York State Historic Preservation Officer both reviewed the project and found no problems for historic structures. Community concerns highlighted in the document include public safety near stations (crimes against persons in the Central Business District (CBD) and Ellicott neighborhoods ran 3 to 7 times the city average in 1975) and construction-period disruption to residents, especially children, the elderly, and people with disabilities.",
+    "evidence_quote": "In July 1975, the New York State Transportation Commissioner appointed a 50-member citizen's committee to support local efforts directed toward a favorable decision on the Buffalo-Amherst rail rapid transit project.",
+    "source_pages": [
+      3,
+      81,
+      82,
+      83,
+      175,
+      176,
+      219
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": null,
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 1.0
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 83,
+      "normalized_match_span": [
+        83,
+        471,
+        684
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1975",
+        "50"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 13,
+      "n_exact_page": 13,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Claims verified against cited pages: NFTA meeting counts and attendance (p.82), community opposition to aerial structures prompting redesign with more subway (p.81), July 1974 and August 1976 favorable hearings (pp.81,83), July 1975 50-member citizens' committee and February 1976 Congressional delegation (p.83), 45-day comment period starting June 3, 1977 with 15-day extension and July 14 hearing ",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        81,
+        82,
+        83,
+        175,
+        176,
+        219
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 39465
+    }
+  },
+  "summary_of_interest": {
+    "extracted_value": [
+      {
+        "claim": "Early community rejection of elevated/aerial rail structures forced planners to redesign the alignment and place far more of the line underground than originally proposed.",
+        "salience_criterion": "community_pushback",
+        "page": 81,
+        "evidence_quote": "Community opposition to certain portions of the proposed alignment and significant lengths of aerial structure necessitated a re-evaluation of the project",
+        "why_notable": "The cited page shows public objection directly reshaped the project's engineering \u2014 specifically eliminating aerial construction on Main Street \u2014 rather than merely producing mitigation measures.",
+        "evidence": [
+          {
+            "quote": "Community opposition to certain portions of the proposed alignment and significant lengths of aerial structure necessitated a re-evaluation of the project",
+            "source_pages": [
+              "81"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The corridor the line serves is extraordinarily transit-dependent: 98 percent of residents in the Ellicott and Masten sub-areas had no car, and those neighborhoods were nearly 90 percent Black with unemployment above 35 percent.",
+        "salience_criterion": "unusual_impact",
+        "page": 207,
+        "evidence_quote": "In 1970, they had the lowest incomes in the City, the highest rate of transit dependency (98 percent of the population was without cars according to Ref. 5), the highest proportion of the population under 18 years, and the highest unemployment rates in the City in 1975 (greater than 35 percent according to Ref. 15).",
+        "why_notable": "A near-total absence of car ownership combined with concentrated poverty and racial segregation makes the equity stakes of this transit decision unusually sharp compared with typical rail EISs.",
+        "evidence": [
+          {
+            "quote": "In 1970, they had the lowest incomes in the City, the highest rate of transit dependency (98 percent of the population was without cars according to Ref. 5), the highest proportion of the population under 18 years, and the highest unemployment rates in the City in 1975 (greater than 35 percent according to Ref. 15).",
+            "source_pages": [
+              "207"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The document frames station-area crime as a design concern because crimes against persons in adjacent neighborhoods ran 3 to 7 times the citywide average, and recommends concentrated police enforcement in the early years to build a reputation for safety.",
+        "salience_criterion": "unusual_impact",
+        "page": 175,
+        "evidence_quote": "In 1975, crimes against persons in the CBD and Ellicott sub-areas were 3-7 times that of the City mean; they were 1.5 to 3 times the City mean in the Masten and Elmwood sub-areas",
+        "why_notable": "Treating neighborhood crime rates as an environmental-review factor requiring police deployment as mitigation is an atypical scope for an environmental impact statement (EIS).",
+        "evidence": [
+          {
+            "quote": "In 1975, crimes against persons in the CBD and Ellicott sub-areas were 3-7 times that of the City mean; they were 1.5 to 3 times the City mean in the Masten and Elmwood sub-areas",
+            "source_pages": [
+              "175"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "A Bus Subway alternative was dropped because it would have cost over $180 million more than the benchmark heavy rail option while delivering no commensurate benefit.",
+        "salience_criterion": "novel_alternative",
+        "page": 90,
+        "evidence_quote": "A preliminary cost analysis shows the Bus Subway alternative to cost over $180 million more to construct than the benchmark 11-mile HRT system",
+        "why_notable": "A tunneled bus system is an unusual alternative to formally screen in a rail environmental impact statement (EIS), and the $180 million cost differential is a striking rejection rationale.",
+        "evidence": [
+          {
+            "quote": "A preliminary cost analysis shows the Bus Subway alternative to cost over $180 million more to construct than the benchmark 11-mile HRT system",
+            "source_pages": [
+              "90"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The choice of service-yard site produces a dramatically different displacement footprint \u2014 from as few as 2 structures razed to as many as 42 \u2014 and the decision was deferred past the Draft environmental impact statement (EIS) stage.",
+        "salience_criterion": "contested",
+        "page": 226,
+        "evidence_quote": "If the South Yard is selected for rail car service and storage, 2.1 acres of public land and 7.7 acres of private land would be cleared, and 42 structures razed. If the Ellicott Yard is selected, 3.4 acres of public land and 13.7 acres of private land would be cleared, and two large warehouses razed.",
+        "why_notable": "Leaving a 40-structure demolition range unresolved at the Draft environmental impact statement (EIS) stage means the document cannot definitively characterize its own displacement impact.",
+        "evidence": [
+          {
+            "quote": "If the South Yard is selected for rail car service and storage, 2.1 acres of public land and 7.7 acres of private land would be cleared, and 42 structures razed. If the Ellicott Yard is selected, 3.4 acres of public land and 13.7 acres of private land would be cleared, and two large warehouses razed.",
+            "source_pages": [
+              "226"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "Rock and soil excavated from the tunnels would be disposed within one mile of the Times Beach dredge containment area and the Tifft Farm Nature Preserve.",
+        "salience_criterion": "unusual_impact",
+        "page": 165,
+        "evidence_quote": "This site is located within a mile of two areas recognized as valuable wildlife habitat: the Times Beach diked containment area for dredged material and the Tifft Farm Nature Preserve",
+        "why_notable": "Routing 910,000 cubic yards of tunnel spoil to a disposal site adjacent to a designated wildlife preserve introduces an ecological risk unusual for an urban subway project.",
+        "evidence": [
+          {
+            "quote": "This site is located within a mile of two areas recognized as valuable wildlife habitat: the Times Beach diked containment area for dredged material and the Tifft Farm Nature Preserve",
+            "source_pages": [
+              "165"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "evidence_quote": "Community opposition to certain portions of the proposed alignment and significant lengths of aerial structure necessitated a re-evaluation of the project",
+    "source_pages": [
+      81,
+      90,
+      165,
+      175,
+      207,
+      226
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "yes",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7a": "yes",
+      "Q7b": "no",
+      "Q7c": "n/a",
+      "Q7d": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "summary_of_interest",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 81,
+      "normalized_match_span": [
+        81,
+        1050,
+        1204
+      ],
+      "pages_searched": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        88,
+        89,
+        90,
+        91,
+        92,
+        163,
+        164,
+        165,
+        166,
+        167,
+        173,
+        174,
+        175,
+        176,
+        177,
+        205,
+        206,
+        207,
+        208,
+        209,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 0
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": null,
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        81,
+        90,
+        165,
+        175,
+        207,
+        226
+      ],
+      "pages_included": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        88,
+        89,
+        90,
+        91,
+        92,
+        163,
+        164,
+        165,
+        166,
+        167,
+        173,
+        174,
+        175,
+        176,
+        177,
+        205,
+        206,
+        207,
+        208,
+        209,
+        224,
+        225,
+        226,
+        227,
+        228
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 50390
+    }
+  },
+  "themes": {
+    "extracted_value": {
+      "themes": [
+        "Transportation Infrastructure",
+        "Urban Development"
+      ],
+      "subthemes": [
+        "Mobility Networks and Connectivity",
+        "Infrastructure Impacts on Landscapes",
+        "Urban Expansion and Land Use Change",
+        "Housing, Planning, and Built Environment"
+      ]
+    },
+    "evidence_quote": "construct and equip a 6.4-mile Light Rail Rapid Transit (LRRT) System along Main Street in the Buffalo-Amherst Corridor",
+    "source_pages": [
+      5
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": null,
+    "gated_to_human": true,
+    "gate_reason": "bucket_degenerate_severe",
+    "failure_tag": null,
+    "bucket": "alternatives+themes",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_degenerate_severe",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": null,
+      "s_critic": 1.0,
+      "s_source": null,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 5,
+      "normalized_match_span": [
+        5,
+        325,
+        442
+      ],
+      "pages_searched": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "6.4"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": true,
+      "degenerate": true,
+      "degenerate_severe": true,
+      "saturated": false,
+      "tau_deployed_infinite": true,
+      "N_wrong_docs": 1
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Page 5 directly supports Transportation Infrastructure via the LRRT system description, bus route realignment, and construction details. Urban Development is supported by the auto-free pedestrian mall development on Main Street. All subthemes map appropriately: Mobility Networks and Connectivity (transit system and feeder buses), Infrastructure Impacts on Landscapes (tunneling and construction met",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        5
+      ],
+      "pages_included": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 7734
+    }
+  },
+  "title": {
+    "extracted_value": "Buffalo light rail rapid transit project construction : environmental impact statement.",
+    "evidence_quote": "Buffalo Light Rail Rapid Transit Project",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "n/a",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 1.0,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        37,
+        77
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The extracted title includes 'construction' which does not appear as part of the title on the cover page (pages 1\u20132). The cover pages read 'Draft Environmental Impact Statement / Buffalo Light Rail Rapid Transit Project' without the word 'construction.' However, this appears to be catalogue metadata phrasing rather than a fabrication, and the core subject matter is accurately identified. The word ",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5083
+    }
+  },
+  "year": {
+    "extracted_value": 1977,
+    "evidence_quote": "JUNE 1977",
+    "source_pages": [
+      1,
+      2,
+      3
+    ],
+    "verdict": "PASS",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes",
+      "Q10": "yes"
+    },
+    "composite": 1.0,
+    "applied_tau": 0.5,
+    "gated_to_human": false,
+    "gate_reason": null,
+    "failure_tag": null,
+    "bucket": "M1",
+    "artifact_stage": "v1",
+    "judge_model": "sonnet",
+    "critic_verdict": "PASS",
+    "verdict_before_override": null,
+    "gate_reasons": [],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 1.0,
+      "s_source": 0.5,
+      "s_citation": null,
+      "s_shard": null,
+      "s_acronym": null
+    },
+    "quote_verdict": null,
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": null,
+      "matched_page": 1,
+      "normalized_match_span": [
+        1,
+        179,
+        188
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1977"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=n/a"
+    },
+    "quote_page_match": null,
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": false,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 3
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "Year 1977 is confirmed by 'JUNE 1977' on the cover page (page 1). The source_type 'cover' matches the evidence location. No higher-priority signature or transmittal date is present that would override this. No OCR misread ambiguity exists for '1977'.",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": null,
+    "evidence_meta": {
+      "cited_pages": [
+        1,
+        2,
+        3
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 5083
+    }
+  },
+  "_meta": {
+    "doc_id": "p1074_35556036811230",
+    "artifact_stage": "v1",
+    "generated_at": "2026-11-18T17:05:57+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
+    "plan_ref": "MCAL_PLAN 3.12",
+    "schema_keys": [
+      "extracted_value",
+      "evidence_quote",
+      "source_pages",
+      "verdict",
+      "rubric_answers",
+      "composite",
+      "applied_tau",
+      "gated_to_human",
+      "gate_reason",
+      "failure_tag",
+      "bucket",
+      "artifact_stage",
+      "judge_model"
+    ],
+    "n_fields": 15,
+    "reserved_keys": [
+      "_meta",
+      "_rollup",
+      "_null_tag_monitor"
+    ],
+    "reviewer_note": "Every field is present, gated or not, with its raw extraction (MCAL_PLAN 7 Q8). Grade `extracted_value` against `evidence_quote` and `source_pages`; `gate_reason` says why the field was routed to a human. `extracted_value: []` on summary_of_interest is a legitimate 'this document is routine'; `null` plus a gate_reason is a generation failure."
+  },
+  "_rollup": {
+    "doc_id": "p1074_35556036811230",
+    "artifact_stage": "v1",
+    "geocoder_stack": "reduced",
+    "n_fields": 15,
+    "n_gated": 11,
+    "n_passed": 4,
+    "gate_rate": 0.7333,
+    "gate_reasons": {
+      "none": 4,
+      "bucket_saturated": 4,
+      "critic_verdict": 3,
+      "bucket_degenerate_severe": 3,
+      "reduced_geocoder_stack": 1
+    },
+    "verdicts": {
+      "PASS": 3,
+      "PASS_WITH_NOTE": 1,
+      "HUMAN_REVIEW": 11
+    },
+    "per_bucket": {
+      "M1": {
+        "n_fields": 4,
+        "n_gated": 0,
+        "n_passed": 4,
+        "gate_reasons": {},
+        "tau_deployed": 0.5,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": false,
+        "N_wrong_docs": 3
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_gated": 5,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 3,
+          "critic_verdict": 2
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 5
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "critic_verdict": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": true,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 3
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 0
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_gated": 2,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_degenerate_severe": 2
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": true,
+        "degenerate_severe": true,
+        "saturated": false,
+        "N_wrong_docs": 1
+      },
+      "location": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "reduced_geocoder_stack": 1
+        },
+        "tau_deployed": null,
+        "gate_all_to_human": true,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_gated": 1,
+        "n_passed": 0,
+        "gate_reasons": {
+          "bucket_saturated": 1
+        },
+        "tau_deployed": 1.0,
+        "gate_all_to_human": false,
+        "degenerate": false,
+        "degenerate_severe": false,
+        "saturated": true,
+        "N_wrong_docs": 6
+      }
+    },
+    "null_tag": {
+      "M1": {
+        "n_fields": 4,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      },
+      "summary_narrative": {
+        "n_fields": 5,
+        "n_human_review": 2,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 3
+      },
+      "summary_numeric": {
+        "n_fields": 1,
+        "n_human_review": 1,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0
+      },
+      "summary_of_interest": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "alternatives+themes": {
+        "n_fields": 2,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 2
+      },
+      "location": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      },
+      "key_people": {
+        "n_fields": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 1
+      }
+    },
+    "summary_coverage": {
+      "n_chunks": 6,
+      "n_chunks_summarized": 6,
+      "n_chunks_available": 6,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 89,
+      "n_located": 81,
+      "n_exact_page": 81,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
+    },
+    "summary_of_interest": {
+      "present": true,
+      "generation_failure": false,
+      "non_empty": true,
+      "n_entries": 6,
+      "salience_criterion_counts": {
+        "contested": 1,
+        "unusual_impact": 3,
+        "large_magnitude": 0,
+        "novel_alternative": 1,
+        "community_pushback": 1,
+        "precedent": 0,
+        "cross_jurisdictional": 0
+      },
+      "off_vocabulary_criteria": [],
+      "n_t17_manufactured_salience": 0,
+      "n_t18_duplicates_summary": 0,
+      "overlap_with_standard_summary": {
+        "jaccard": 0.1545,
+        "n_soi_tokens": 173,
+        "n_summary_tokens": 477,
+        "per_entry_jaccard": [
+          0.0345,
+          0.0405,
+          0.0342,
+          0.0267,
+          0.0242,
+          0.043
+        ],
+        "max_entry_jaccard": 0.043,
+        "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
+      },
+      "nonempty_rate_ceiling": 0.6,
+      "soi_useful": null
+    },
+    "critic": {
+      "n_fields": 15,
+      "verdicts": {
+        "PASS": 8,
+        "PASS_WITH_NOTE": 2,
+        "RE_EXTRACT": 5
+      },
+      "overrides": {},
+      "n_quote_checked": 15,
+      "n_quote_verified": 15,
+      "evidence_quote_verifiable_rate": 1.0,
+      "n_off_vocabulary_tags": 0,
+      "n_null_tag_human_review": 0,
+      "n_schema_violations": 0,
+      "n_evidence_truncated": 0
+    },
+    "re_extract": {
+      "summary.project_description": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.alternatives_overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.environmental_impact": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "alternatives": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "location": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": null,
+        "replaced": false,
+        "error": null,
+        "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+      }
+    }
+  },
+  "_null_tag_monitor": {
+    "threshold": 0.15,
+    "taxonomy_refresh_recommended": true,
+    "buckets_needing_refresh": [
+      "M1",
+      "key_people",
+      "summary_narrative",
+      "summary_numeric"
+    ],
+    "n_docs_rolling": 18,
+    "per_bucket": {
+      "M1": {
+        "n_fields": 72,
+        "n_human_review": 6,
+        "n_null_tag": 3,
+        "n_off_vocabulary": 3,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 0,
+        "null_tag_rate": 0.5,
+        "exceeds_threshold": true
+      },
+      "summary_narrative": {
+        "n_fields": 90,
+        "n_human_review": 67,
+        "n_null_tag": 25,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 19,
+        "null_tag_rate": 0.3731,
+        "exceeds_threshold": true
+      },
+      "summary_numeric": {
+        "n_fields": 18,
+        "n_human_review": 14,
+        "n_null_tag": 5,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 4,
+        "null_tag_rate": 0.3571,
+        "exceeds_threshold": true
+      },
+      "summary_of_interest": {
+        "n_fields": 18,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 17,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "alternatives+themes": {
+        "n_fields": 36,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 36,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "location": {
+        "n_fields": 18,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 0,
+        "n_excluded_pre_judgement": 18,
+        "null_tag_rate": null,
+        "exceeds_threshold": false
+      },
+      "key_people": {
+        "n_fields": 18,
+        "n_human_review": 14,
+        "n_null_tag": 7,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 3,
+        "null_tag_rate": 0.5,
+        "exceeds_threshold": true
+      }
+    },
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
+    "halt_condition": false
+  }
+}

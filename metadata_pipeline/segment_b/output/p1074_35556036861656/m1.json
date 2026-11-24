@@ -70,8 +70,8 @@
           "best_source": "body"
         }
       ],
-      "evidence_quote": "MC-37 (Sub-No. 26) \\frac{1}{2} COMMERCIAL ZONES AND TERMINAL AREAS Decided December 17, 1976",
-      "note": "disagrees_with_m1:1977; The cover page explicitly states the decision date of December 17, 1976, which is the publication year of this EIS."
+      "evidence_quote": "MC-37 (Sub-No. 26) \\frac{1}{2} COMMERCIAL ZONES AND TERMINAL AREAS Decided December 17, 1976 Upon investigation and consideration of views, arguments, and representations of the part",
+      "note": "disagrees_with_m1:1977; Cover page bears the decision date of December 17, 1976, which outranks all body mentions."
     },
     "m1_value": 1977,
     "source_type": "cover"
@@ -81,7 +81,11 @@
     "confidence": "medium",
     "sources": [
       "Sonnet (first 2 pages)"
-    ]
+    ],
+    "evidence": "Ex Parte No. MC-37 (Sub-No. 26) Commercial Zones and Terminal Areas, ICC proceeding decided December 17, 1976",
+    "regex_hits": [],
+    "regex_label": null,
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [

@@ -131,7 +131,7 @@
         }
       ],
       "evidence_quote": "ENTAL STATEMENT AMISTAD HYDROELECTRIC PLANT RIO GRANDE VAL VERDE COUNTY, TEXAS SEPTEMBER, 1976 9/76 \\mathcal{V}^{'}",
-      "note": "agrees_with_m1:1976; Cover page clearly states September 1976, confirmed by second cover page also dated September 1976."
+      "note": "agrees_with_m1:1976; Cover page explicitly states September 1976, corroborated by a second cover page also dated September 1976; all other years are population projections or data citations."
     },
     "m1_value": 1976,
     "source_type": "cover"
@@ -143,12 +143,21 @@
       "regex (first page)",
       "Sonnet (first 2 pages)"
     ],
-    "evidence": "DRAFT ENVIRONMENTAL STATEMENT"
+    "evidence": "DRAFT ENVIRONMENTAL STATEMENT",
+    "regex_hits": [
+      {
+        "label": "Draft",
+        "offset": 87,
+        "matched": "DRAFT ENVIRONMENTAL STATEMENT"
+      }
+    ],
+    "regex_label": "Draft",
+    "selection_rule": "earliest match in first page"
   },
   "lead_agency": {
     "value": [
-      "International Boundary and Water Commission United States and Mexico United States Section",
-      "United States Army Engineer District Fort Worth, Texas"
+      "International Boundary and Water Commission, United States Section",
+      "United States Army Engineer District, Fort Worth, Texas"
     ],
     "confidence": "medium",
     "sources": [

@@ -2,120 +2,106 @@
   "alternatives": {
     "extracted_value": [
       {
-        "name": "No Action",
-        "description": "This option would take no steps toward a new treaty, maintaining the existing Canal Zone arrangement. However, it would not preserve the status quo because Panamanian nationalist pressures would likely lead to unrest, sabotage, and deteriorating U.S.-Panamanian cooperation.",
+        "name": "Reduce Operating Costs",
+        "description": "Rather than raising tolls, the Panama Canal Company could seek further reductions in operating costs to avoid the need for a toll increase.",
         "evidence": [
           {
-            "quote": "This option would offer the best assurance of avoiding significant environmental degradation in the Canal Zone if it could be said with confidence that such a course of action would preserve the status quo ante.",
+            "quote": "reduce operating costs",
             "source_pages": [
-              "43"
+              "140"
             ],
             "quote_verified": true
           }
         ]
       },
       {
-        "name": "Postponement",
-        "description": "This option would delay treaty negotiations without fully rejecting them, satisfying neither pro-treaty Panamanians nor those demanding immediate possession of the Canal, ultimately producing instability similar to the No Action alternative.",
+        "name": "Recommend Amendment of Tolls Formula",
+        "description": "Congress could be asked to amend the statutory tolls formula to shift the financial burden of canal operations from users to the U.S. Treasury.",
         "evidence": [
           {
-            "quote": "Postponement would satisfy neither those Panamanians who support the Treaty, nor the Treaty's opponents, who want Panama to take possession of the Canal immediately.",
+            "quote": "recommend to Congress the amendment of the tolls formula",
             "source_pages": [
-              "43"
+              "140"
             ],
             "quote_verified": true
-          }
-        ]
-      },
-      {
-        "name": "Treaty Implementation, with Environmental Provisions",
-        "description": "This is the preferred alternative currently being pursued, providing for an orderly transition in Canal Zone management that addresses environmental issues through cooperative U.S.-Panamanian measures.",
-        "evidence": [
-          {
-            "quote": "This is the Alternative presently being pursued It provides for an orderly transition in the management of the Canal Zone, in the light of present\n\npolitical realities, which will also permit the U.S. Government to address the environmental issues in cooperation with the Government of Panama.",
-            "source_pages": [],
-            "quote_verified": false,
-            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
-          }
-        ]
-      },
-      {
-        "name": "A New Treaty",
-        "description": "This option would involve renegotiating or modifying the current draft treaty to include stronger environmental provisions, such as granting the Joint Environmental Commission greater authority, though no serious omissions in the current treaty's environmental protections have been identified.",
-        "evidence": [
-          {
-            "quote": "Another alternative would be changes in the present draft Treaty or a new Treaty with stronger environmental mental provisions, (e.g. giving the Joint Environmental\n\nCommission greater power).",
-            "source_pages": [],
-            "quote_verified": false,
-            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
           }
         ]
       }
     ],
-    "evidence_quote": "Another alternative would be changes in the present draft Treaty or a new Treaty with stronger environmental mental provisions, (e.g. giving the Joint Environmental",
+    "evidence_quote": "the only alternatives to the proposed action (i.e., increasing tolls to cover operating costs) are to (1) reduce operating costs, or (2) recommend to Congress the amendment of the tolls formula.",
     "source_pages": [
-      43
+      140
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "no",
-      "Q3": "yes",
+      "Q2": "yes",
+      "Q3": "n/a",
       "Q4": "yes",
       "Q5": "no",
       "Q6a": "n/a",
       "Q6b": "yes",
-      "Q7": "n/a",
+      "Q7": "no",
       "Q8": "yes",
-      "Q9": "yes",
+      "Q9": "no",
       "Q10": "yes"
     },
-    "composite": 0.4,
+    "composite": 0.85,
     "applied_tau": null,
     "gated_to_human": true,
     "gate_reason": "bucket_degenerate_severe",
-    "failure_tag": "T03_outside_text_fabrication",
+    "failure_tag": null,
     "bucket": "alternatives+themes",
     "artifact_stage": "v1",
     "judge_model": "sonnet",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "PASS_WITH_NOTE",
     "verdict_before_override": null,
     "gate_reasons": [
       "bucket_degenerate_severe",
-      "critic_verdict",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
+      "s_quote": 1.0,
+      "s_critic": 0.7,
       "s_source": null,
-      "s_citation": 0.5,
+      "s_citation": 1.0,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "mixed",
+    "quote_verdict": "yes",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 45,
+      "matched_page": 140,
       "normalized_match_span": [
-        45,
-        1540,
-        1700
+        140,
+        1949,
+        2132
       ],
       "pages_searched": [
-        41,
-        42,
-        43,
-        44,
-        45
+        138,
+        139,
+        140,
+        141,
+        142
       ],
-      "numeric_ok": null,
-      "quote_numbers": [],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "1",
+        "2"
+      ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 2,
+      "n_located": 2,
+      "n_exact_page": 2,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -126,25 +112,25 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The 'A New Treaty' description includes the claim that 'no serious omissions in the current treaty's environmental protections have been identified,' which does not appear on the cited page 43 or in the visible OCR of pages 41-45. Additionally, the evidence entries for 'Treaty Implementation' and 'A New Treaty' have empty source_pages arrays, and the full quote for 'Treaty Implementation' spans pa",
+    "note": "The no-action alternative is absent from the extracted list. The document frames this EIS as an environmental assessment (not a full EIS) and the 'alternatives' section explicitly enumerates only two alternatives to the proposed toll increase: (1) reduce operating costs, and (2) recommend amendment of the tolls formula. No 'no-action' alternative is discussed in the cited pages. The extraction fai",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        43
+        140
       ],
       "pages_included": [
-        41,
-        42,
-        43,
-        44,
-        45
+        138,
+        139,
+        140,
+        141,
+        142
       ],
       "pages_omitted": [],
       "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 7902
+      "n_chars": 13750
     }
   },
   "eis_type": {
@@ -211,6 +197,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -248,13 +236,13 @@
     "extracted_value": {
       "agency_preparers": [
         {
-          "name": "William Mansfield III",
-          "role": "Contact person for the prepared statement, Office of Environmental Affairs",
-          "organization": "Department of State",
+          "name": "William Mansfield, III",
+          "role": "Contact for prepared statement",
+          "organization": "Office of Environmental Affairs, Department of State",
           "bucket": "agency_preparers",
           "evidence": [
             {
-              "quote": "PREPARED BY: Department of State\n(Attention: Mr. William Mansfield, III\nOffice of Environmental Affairs\n(Room 7820)\nDepartment of State\nWashington, D. C. 20520)",
+              "quote": "Mr. William Mansfield, III\nOffice of Environmental Affairs\n(Room 7820)\nDepartment of State\nWashington, D. C. 20520",
               "source_pages": [
                 "3"
               ],
@@ -284,13 +272,13 @@
       "Q7": "n/a",
       "Q8": "n/a",
       "Q9": "n/a",
-      "Q10": "yes",
+      "Q10": "no",
       "Q11": "n/a"
     },
     "composite": 1.0,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
+    "gate_reason": "bucket_saturated",
     "failure_tag": null,
     "bucket": "key_people",
     "artifact_stage": "v1",
@@ -298,6 +286,7 @@
     "critic_verdict": "PASS",
     "verdict_before_override": null,
     "gate_reasons": [
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -334,6 +323,14 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 1,
+      "n_located": 1,
+      "n_exact_page": 1,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": false,
@@ -344,7 +341,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Document is dated August 1977, predating the modern 40 CFR \u00a71501.8 cooperating-agency schema (effective 1978), but cooperating_agencies is correctly left empty, so Q10 does not trigger HUMAN_REVIEW. The sole extracted entity (William Mansfield III) is identified with a government agency role (Office of Environmental Affairs, Department of State) and is directly supported by the cited page. All buc",
+    "note": "William Mansfield III is identified in an official capacity (Office of Environmental Affairs, Department of State) as the contact for the prepared statement \u2014 not a private individual. The cooperating_agencies bucket is correctly empty: the document lists agencies from which comments were requested (page 4), but no formal cooperating-agency designation under 40 CFR \u00a71501.8 appears in the cited pag",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -369,7 +366,7 @@
     "extracted_value": [
       "Department of State"
     ],
-    "evidence_quote": "DEPARTMENT OF STATE\nDRAFT ENVIRONMENTAL IMPACT STATEMENT\nFOR THE NEW PANAMA CANAL TREATY",
+    "evidence_quote": "PREPARED BY: Department of State",
     "source_pages": [
       1,
       2,
@@ -411,11 +408,11 @@
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 2,
+      "matched_page": 3,
       "normalized_match_span": [
-        2,
-        0,
-        88
+        3,
+        53,
+        84
       ],
       "pages_searched": [
         1,
@@ -429,6 +426,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -439,7 +438,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Page 2 and page 3 both clearly identify the Department of State as the preparing agency. No acronyms, figures, or scope qualifiers are at issue.",
+    "note": null,
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -501,6 +500,7 @@
     "gate_reasons": [
       "reduced_geocoder_stack",
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
@@ -513,6 +513,8 @@
     },
     "quote_verdict": "no",
     "quote_check": null,
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": false,
@@ -523,10 +525,21 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "No pages were cited and no evidence was provided. The scope is claimed as 'international' but there is no supporting text. Without any cited pages, the scope classification cannot be verified. RE_EXTRACT is warranted to obtain a properly cited extraction.; evidence_quote_null_consistent_with_RE_EXTRACT",
+    "note": "No pages were cited and no evidence was provided. The scope is asserted as 'international' but there is no documentary support for this classification. Without cited pages, it is impossible to verify whether the document is a sited project (site/corridor/regional), a national rulemaking, or genuinely international in scope. The extraction must be redone with proper page citations.; evidence_quote_null_consistent_with_RE_EXTRACT",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": null,
+      "replaced": false,
+      "error": null,
+      "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+    },
     "evidence_meta": {
       "cited_pages": [],
       "pages_included": [],
@@ -537,20 +550,14 @@
     }
   },
   "summary.affected_community": {
-    "extracted_value": "The treaty directly affects the roughly 13,000\u201314,000 employees of the Canal Company and Canal Zone Government \u2014 about 27% U.S. citizens and the remainder almost all Panamanian \u2014 plus their dependents housed at 19 sites in the Zone, and about 9,300 U.S. military personnel at seven bases. About 600 U.S. citizen and 2,800 non-U.S. citizen employees would lose their jobs in the first three years, and U.S. citizen employment would fall 20% in the first five years. About 1,500 Panamanian employees living in the Zone, many of West Indian descent, face particular social difficulties because they are resented by the broader Panamanian public. Panama's two main population centers \u2014 Panama City (518,000) and Colon (73,000) \u2014 sit at each end of the canal. The tolls action affects users of the canal on major trade routes (moving coal, petroleum, grains, ores, bananas, and other cargo) and, according to opponents, longshoremen and stevedores in U.S. East and Gulf Coast ports. The reforestation loan targets the rural poor of Panama's Pacific watershed, including thousands of Guaymi Indians in the western central cordillera and poor farmers in the Azuero Peninsula, living on roughly 12,000 square kilometers (about 16% of Panama) of degraded land, with about 5,000 direct beneficiaries.",
-    "evidence_quote": "13,483 employees of the Company and their dependents",
+    "extracted_value": "The treaty directly affects roughly 13,700 Canal Zone Company and Government employees \u2014 about 73 percent Panamanian nationals and 27 percent U.S. citizens \u2014 along with their dependents. Within the first three years, an estimated 600 U.S. citizen and 2,800 non-U.S. citizen employees face job cuts; another 2,050 would be transferred. Roughly 1,500 Panamanian employees of West Indian descent living in the Zone face an uncertain future. Panama City (population 518,000) and Colon (population 73,000) are also affected, as are scientific researchers at the Smithsonian Tropical Research Institute on Barro Colorado Island. The canal-widening program would destroy or bury historic and pre-Columbian archaeological sites along the Chagres River, including the construction-era settlements of Frijoles, Gorgona, Matach\u00edn, Tabernilla, and Chagrecito.",
+    "evidence_quote": "600 U.S. citizen employees and 2,800 non-U.S. citizen employees of the Canal Zone Company will be discontinued in the first three years",
     "source_pages": [
       13,
       20,
       26,
-      28,
-      55,
-      57,
-      143,
-      147,
-      171,
-      172,
-      174
+      27,
+      28
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -562,10 +569,10 @@
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
-      "Q8": "no",
-      "Q9": "yes"
+      "Q8": "yes",
+      "Q9": "n/a"
     },
-    "composite": 0.65,
+    "composite": 0.4,
     "applied_tau": 1.0,
     "gated_to_human": true,
     "gate_reason": "critic_verdict",
@@ -577,26 +584,27 @@
     "verdict_before_override": null,
     "gate_reasons": [
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": 0.5,
       "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": 0.857143,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
-    "quote_verdict": "yes",
+    "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 20,
+      "matched_page": 26,
       "normalized_match_span": [
-        20,
-        125,
-        177
+        26,
+        1732,
+        1865
       ],
       "pages_searched": [
         11,
@@ -615,39 +623,24 @@
         27,
         28,
         29,
-        30,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        141,
-        142,
-        143,
-        144,
-        145,
-        146,
-        147,
-        148,
-        149,
-        169,
-        170,
-        171,
-        172,
-        173,
-        174,
-        175,
-        176
+        30
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "13483"
+        "600",
+        "2800"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 7,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -658,23 +651,29 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Several numeric problems. (1) The extracted value says 'roughly 13,000\u201314,000 employees ... about 27% U.S. citizens and the remainder almost all Panamanian' -- but p.20 states the total Isthmian force was 13,721 (FY76) and 14,898 (FY75), and that approximately 73% is non-U.S. citizen and 27% U.S. citizen. So the citizenship split is applied to the FORCE, not conflated with dependents. The 13,483 f",
+    "note": "Multiple numeric problems: (1) The value says '2,050 would be transferred' but page 27 states '1,000 U.S. and 1,050 non-U.S. citizen employees will be transferred' \u2014 2,050 is a sum not stated as a combined figure in the source, and more importantly the value drops the U.S./non-U.S. breakdown. (2) The value claims the canal-widening program would destroy archaeological sites including 'Frijoles, Go; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
         13,
         20,
         26,
-        28,
-        55,
-        57,
-        143,
-        147,
-        171,
-        172,
-        174
+        27,
+        28
       ],
       "pages_included": [
         11,
@@ -682,68 +681,47 @@
         13,
         14,
         15,
+        16,
+        17,
         18,
         19,
         20,
         21,
         22,
+        23,
         24,
         25,
         26,
         27,
         28,
         29,
-        30,
-        53,
-        54,
-        55,
-        56,
-        57,
-        58,
-        142,
-        143,
-        144,
-        146,
-        147,
-        148,
-        170,
-        171,
-        172,
-        173,
-        174,
-        175
+        30
       ],
-      "pages_omitted": [
-        59,
-        141,
-        145,
-        149,
-        169,
-        176
-      ],
-      "window_mode": "clustered",
-      "truncated": true,
-      "n_chars": 78000
+      "pages_omitted": [],
+      "window_mode": "contiguous",
+      "truncated": false,
+      "n_chars": 39515
     }
   },
   "summary.alternatives_overview": {
-    "extracted_value": "For the treaty, the statement examines four alternatives: taking no action (rejected because Panamanian nationalist pressure would likely produce unrest and worse environmental enforcement), postponing further action (rejected as producing similar instability), implementing the proposed treaty with its environmental provisions (the alternative being pursued), and negotiating a new treaty with stronger environmental safeguards such as giving the Joint Environmental Commission (a joint U.S.\u2013Panama body to review environmental impacts) more power \u2014 judged unnecessary and unlikely to be accepted by Panama. Within the treaty package, additional options include a right to add a third lane of locks to expand canal capacity and a joint study of building a new sea-level canal. For the tolls increase, the assessment identifies only two alternatives to raising rates: reducing canal operating costs, or asking Congress to amend the tolls formula so the U.S. Treasury (rather than canal users) would bear more of the operating cost. Shippers' responses to higher tolls \u2014 larger ships, other transport modes, rerouting via the Suez Canal, the Cape of Good Hope, Cape Horn, or the U.S. 'minibridge' (ocean to the West Coast plus rail across the U.S.) \u2014 are also analyzed.",
-    "evidence_quote": "Another alternative would be changes in the present draft Treaty or a new Treaty with stronger environmental mental provisions, (e.g. giving the Joint Environmental Commission greater power).",
+    "extracted_value": "For the treaty, the State Department examined four alternatives: taking no action (rejected because Panamanian political unrest, illegal logging, and possible violence \u2014 echoing the 1964 riots \u2014 would likely worsen environmental conditions); postponement (rejected as similarly unstable); implementing the treaty as drafted with its built-in environmental safeguards including a Joint Environmental Commission (a body that would review treaty actions and recommend ways to prevent harm) and the USAID watershed loan (the preferred path); and negotiating a new treaty with stronger environmental provisions (judged unnecessary and politically infeasible). For the toll increase, three alternatives were identified: pay the higher fees, reduce the canal's operating costs, or ask Congress to amend the statute that requires tolls to fully cover operating costs \u2014 a formula the document describes as nearly 'ministerial.' Shippers responding to a 50% toll increase have five main options: rearrange sources and markets (about 5.5 million tons of diversion), reroute via Suez or the Cape of Good Hope (about 6.2 million tons), reroute around Cape Horn (about 165,000 tons of iron ore), switch to larger vessels or container/bulk carriers, or use the 'Far East minibridge' combining ocean shipping to a U.S. West Coast port with rail to the East Coast (about 264,000 tons).",
+    "evidence_quote": "This Statement examines the alternatives of taking no action on the proposed Treaty, postponing further action on the Treaty, implementing the Treaty's provisions (including those on environmental protection), and the possibility of a new treaty with stronger environmental safeguards.",
     "source_pages": [
       3,
       43,
+      44,
       46,
-      56,
       140,
       147,
-      155
+      150,
+      151
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "yes",
-      "Q4": "yes",
+      "Q2": "no",
+      "Q3": "no",
+      "Q4": "no",
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
@@ -751,37 +729,39 @@
       "Q8": "n/a",
       "Q9": "n/a"
     },
-    "composite": 0.75,
+    "composite": 0.4,
     "applied_tau": 1.0,
     "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
-    "failure_tag": null,
+    "gate_reason": "critic_verdict",
+    "failure_tag": "T02_numeric_hallucination",
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
     "judge_model": "opus",
-    "critic_verdict": "PASS",
+    "critic_verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "gate_reasons": [
+      "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
       "s_quote": 0.5,
-      "s_critic": 1.0,
+      "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 0.916667,
+      "s_citation": 0.833333,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 0.0
     },
     "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
-      "score": 92.75,
-      "coverage": 0.8,
-      "matched_page": 45,
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 3,
       "normalized_match_span": [
-        45,
-        1540,
-        1700
+        3,
+        1211,
+        1489
       ],
       "pages_searched": [
         1,
@@ -797,11 +777,6 @@
         46,
         47,
         48,
-        54,
-        55,
-        56,
-        57,
-        58,
         138,
         139,
         140,
@@ -812,17 +787,24 @@
         147,
         148,
         149,
-        153,
-        154,
-        155,
-        156,
-        157
+        150,
+        151,
+        152,
+        153
       ],
       "numeric_ok": null,
       "quote_numbers": [],
       "missing_numbers": [],
-      "reason": "partial_ratio=92.8 coverage=0.80"
+      "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 12,
+      "n_located": 10,
+      "n_exact_page": 10,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -833,19 +815,32 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All four treaty alternatives (no action, postponement, treaty implementation with environmental provisions, new treaty with stronger safeguards) are on pp. 43-46. Third lane and sea-level canal study on p. 56. Tolls alternatives (reduce operating costs, amend formula to shift burden to U.S. Treasury) on p. 140. Shipper responses (larger ships, other modes, Suez, Cape of Good Hope, Cape Horn, minib",
+    "note": "Multiple numeric discrepancies and fabricated details. (1) The value states 'about 5.5 million tons of diversion' for rearrangement of sources and markets, but Table 6/text on p.150 gives 5,474 thousand long tons (\u22485.5M) \u2014 this one is close but p.150 text actually says '5,474 long tons' (likely OCR, intent is thousands). (2) The value says Suez/Cape diversion is 'about 6.2 million tons' \u2014 Table 7 ; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
         3,
         43,
+        44,
         46,
-        56,
         140,
         147,
-        155
+        150,
+        151
       ],
       "pages_included": [
         1,
@@ -861,11 +856,6 @@
         46,
         47,
         48,
-        54,
-        55,
-        56,
-        57,
-        58,
         138,
         139,
         140,
@@ -876,56 +866,47 @@
         147,
         148,
         149,
-        153,
-        154,
-        155,
-        156,
-        157
+        150,
+        151,
+        152,
+        153
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 73412
+      "n_chars": 63576
     }
   },
   "summary.environmental_impact": {
-    "extracted_value": "The direct environmental effects of the treaty itself are described as limited \u2014 mainly job losses (about 600 U.S. and 2,800 non-U.S. Canal Company employees in the first three years) and up to a 10% annual diversion of canal traffic to other routes. The larger concern is indirect: most of the Canal Zone is 'an island of forest in the midst of a generally cleared countryside,' and if Panama cannot enforce protections, slash-and-burn squatting could silt the canal, threaten Panama City's drinking water from Madden Lake, and harm endangered species \u2014 8 U.S.-listed species occur on Barro Colorado Island (a 6,000-acre Smithsonian biological reserve) and in the Pipeline Road area, and these areas hold 5% of the world's and 20% of the Americas' endangered mammals. Other sensitive areas include the 3,500-acre Madden Forest Preserve, Farfan Marsh, and the Fort Sherman\u2013Achiote Road area. A rise in insect-borne disease, especially malaria, is flagged if sanitation is under-funded. Canal-widening dredging in the Chagres basin/Lake Gat\u00fan area would damage or bury pre-Columbian and Colonial archaeological sites (Frijoles will be completely covered by dump spoil), though the consultant judges most sites already so disturbed that the incremental loss is modest. The 50% cumulative tolls increase, by contrast, is projected to have no significant environmental impact: ship transits would drop less than 6.2% by 1985, only about 4,456,000 tons of cargo would move on longer routes (adding roughly 20,776 tons of fuel), and diversion to U.S. rail 'minibridge' would add about 1,099 short tons of pollutants against 205.2 million tons of total U.S. emissions in 1973. Attachments compile applicable pollution-control laws, including the Federal Water Pollution Control Act (which bars oil discharges in navigable waters), Canal Zone rules against dumping ballast or garbage in canal waters, and Panama's Decree No. 23 of 1967, which flatly bans hunting of listed species including white-tailed deer, tapir, quetzal, harpy eagle, manatee, and green sea turtle. The Panama reforestation loan responds to already-severe damage \u2014 erosion that in some areas 'has become irreversible' and threatens future urban water supplies, hydroelectric generation, irrigation, and 'even threatens the watershed area which feeds the canal.'",
-    "evidence_quote": "Thus 5% of all the endangered mammals in the world and 20% of those in the Americas occur in these areas.",
+    "extracted_value": "The most significant environmental risk is deforestation of Canal Zone forests transferred to Panamanian control \u2014 driven by slash-and-burn farming by squatters that exhausts soil within one to two years, causing erosion that could reduce water levels in Gatun and Madden Lakes enough to impair Canal operation and Panama City's drinking water supply. The tropical forests at risk include Barro Colorado Island (about 6,000 acres with 310 bird species and 65 mammal species), the 3,500-acre Madden Forest Preserve, and the Pipeline Road area, which shelters 216 bird species found nowhere outside the New World tropics. A failure to maintain malaria-control programs could increase insect-borne disease. The canal-widening dredging has already totally destroyed pre-Columbian sites at San Juan and Santa Cruz islands and irrevocably modified sites at Mamei, Gorgona, and de Lesseps Island; the construction-era town of Frijoles will be completely buried under dredge spoil. For the toll increase, the cumulative rise of up to 50% would divert about 11.5 million long tons of cargo by 1985 (a reduction of less than 6.2% in ship transits), producing only a minimal increase in air pollutants (approximately 1,099 short tons spread across the United States, compared to total 1973 nationwide emissions of 205.2 million tons), no significant change in oil pollution or noise, and additional fuel consumption of about 20,776 tons that is not regarded as significant.",
+    "evidence_quote": "An increase of approximately 1,099 short-tons in pollutant emissions over the span of the United States that would not be significant in environmental terms",
     "source_pages": [
-      3,
-      12,
       15,
-      16,
-      24,
-      26,
-      33,
+      17,
+      25,
+      48,
       50,
-      62,
-      80,
-      97,
-      98,
-      126,
+      72,
       139,
+      146,
       150,
-      157,
-      158,
-      171
+      157
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
       "Q1": "yes",
       "Q2": "no",
-      "Q3": "yes",
+      "Q3": "n/a",
       "Q4": "no",
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
       "Q7": "yes",
       "Q8": "no",
-      "Q9": "no",
+      "Q9": "yes",
       "Q10": "n/a"
     },
-    "composite": 0.65,
+    "composite": 0.4,
     "applied_tau": 1.0,
     "gated_to_human": true,
     "gate_reason": "critic_verdict",
@@ -937,85 +918,62 @@
     "verdict_before_override": null,
     "gate_reasons": [
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": 0.5,
       "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": 0.785714,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 1.0
     },
-    "quote_verdict": "yes",
+    "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 16,
+      "matched_page": 139,
       "normalized_match_span": [
-        16,
-        1490,
-        1592
+        139,
+        1672,
+        1828
       ],
       "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        10,
-        11,
-        12,
         13,
         14,
         15,
         16,
         17,
         18,
-        22,
+        19,
         23,
         24,
         25,
         26,
         27,
-        28,
-        31,
-        32,
-        33,
-        34,
-        35,
+        46,
+        47,
         48,
         49,
         50,
         51,
         52,
-        60,
-        61,
-        62,
-        63,
-        64,
-        78,
-        79,
-        80,
-        81,
-        82,
-        95,
-        96,
-        97,
-        98,
-        99,
-        100,
-        124,
-        125,
-        126,
-        127,
-        128,
+        70,
+        71,
+        72,
+        73,
+        74,
         137,
         138,
         139,
         140,
         141,
+        144,
+        145,
+        146,
+        147,
         148,
         149,
         150,
@@ -1025,22 +983,23 @@
         156,
         157,
         158,
-        159,
-        160,
-        169,
-        170,
-        171,
-        172,
-        173
+        159
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "5",
-        "20"
+        "1099"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 14,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1051,329 +1010,100 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "Multiple numeric misattributions. (1) The value states '4,456,000 tons of cargo would move on longer routes (adding roughly 20,776 tons of fuel)'. Page 158 does say '4,456,000 tons of cargo will be diverted to longer routes', but the 20,776 tons of fuel figure does not appear in the cited pages. (2) The value states 'up to a 10% annual diversion of canal traffic to other routes' \u2014 page 33 says 'th",
+    "note": "The value states additional fuel consumption of 'about 20,776 tons'. Page 156 attributes the '20,776 tons' figure to greater fuel consumption from the 4,456,000 tons diverted to longer voyages ('Diversion of the remaining 4,456,000 tons will result in longer voyages, and hence greater fuel consumption, estimated at some 20,776 tons'), but this is the extra fuel for the longer-route diversions only; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
-        3,
-        12,
         15,
-        16,
-        24,
-        26,
-        33,
+        17,
+        25,
+        48,
         50,
-        62,
-        80,
-        97,
-        98,
-        126,
+        72,
         139,
+        146,
         150,
-        157,
-        158,
-        171
+        157
       ],
       "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        11,
-        12,
         13,
         14,
         15,
         16,
         17,
+        18,
+        19,
         23,
         24,
         25,
         26,
         27,
-        32,
-        33,
-        34,
+        46,
+        47,
+        48,
         49,
         50,
         51,
         52,
-        60,
-        61,
-        62,
-        63,
-        78,
-        79,
-        80,
-        81,
-        96,
-        97,
-        98,
-        99,
-        125,
-        126,
-        127,
+        70,
+        71,
+        72,
+        73,
+        74,
+        137,
         138,
         139,
         140,
+        145,
+        146,
+        147,
+        149,
         150,
         151,
+        156,
         157,
-        158,
-        170,
-        171
+        158
       ],
       "pages_omitted": [
-        10,
-        18,
-        22,
-        28,
-        31,
-        35,
-        48,
-        64,
-        82,
-        95,
-        100,
-        124,
-        128,
-        137,
         141,
+        144,
         148,
-        149,
         152,
         155,
-        156,
-        159,
-        160,
-        169,
-        172,
-        173
+        159
       ],
       "window_mode": "clustered",
       "truncated": true,
-      "n_chars": 79869
+      "n_chars": 78177
     }
   },
   "summary.overview": {
-    "extracted_value": "This 1977 State Department environmental impact statement covers a package of related actions: a proposed new Panama Canal Treaty (with a companion neutrality treaty) under which the United States would gradually turn the Canal Zone \u2014 a strip of Panamanian territory five miles wide on either side of the canal \u2014 over to Panama by December 31, 1999, while continuing to operate and defend the 51-mile lock canal; a proposed roughly 19.5% across-the-board increase in canal tolls; and a proposed AID loan to help Panama protect the forested watershed the canal depends on. The people most directly affected are the roughly 13,000\u201314,000 Canal Company/Canal Zone Government employees (about 27% U.S. citizens and the rest almost all Panamanian) and their families, U.S. military personnel at seven bases in the Zone, users of the canal on major trade routes, U.S. Atlantic and Gulf port workers, and the rural poor of Panama's Pacific watershed including thousands of Guaymi Indians. Alternatives considered include taking no action, postponing the treaty, negotiating a treaty with stronger environmental provisions, and \u2014 for the tolls action \u2014 either cutting canal operating costs or asking Congress to shift the operating cost from canal users to the U.S. Treasury. Direct environmental effects of the treaty itself are described as limited, but the drafters flag two large indirect risks: deforestation of lands handed to Panama, which would silt the canal and threaten Panama City's drinking water from Madden Lake, and a possible rise in insect-borne disease, especially malaria, if sanitation is not adequately funded; the tolls increase, meanwhile, is projected to divert only a small share of cargo and to have no significant environmental impact. Public reaction reflected in the document includes deep Panamanian resentment of the 1903 arrangement (negotiations followed 1964 rioting in which 20 Panamanians and 4 Americans were killed), strong opposition to toll-driven cargo diversion from East and Gulf Coast port interests and the longshoremen's union, and comments solicited from federal agencies, the Government of Panama, and conservation groups including the Audubon Society, Sierra Club, and World Wildlife Fund.",
-    "evidence_quote": "The Canal enterprise employs 13,139 persons, of whom 27 percent are U.S. citizens. Almost all of the others are Panamanians.",
+    "extracted_value": "The U.S. Department of State evaluated whether to conclude a new Panama Canal Treaty with the Republic of Panama that would replace the 1903 Treaty and transfer full operation of the Canal to Panama by December 31, 1999, along with a related $20 million USAID loan for watershed forest management. The treaty directly affects about 13,700 Canal Zone employees (73 percent Panamanian, 27 percent U.S. citizens) and residents of Canal Zone communities, with roughly 3,400 jobs eliminated in the first three years. The document examines four main alternatives \u2014 no action, postponement, implementing the treaty as drafted (the preferred path, with a Joint Environmental Commission to review implementation), and negotiating stronger environmental safeguards \u2014 and separately evaluates alternatives to a proposed 50% cumulative toll increase. The most significant environmental risk is deforestation of Canal Zone forests through slash-and-burn farming, which could silt Gatun and Madden Lakes and impair both Canal operation and Panama City's drinking water; the toll increase itself was found to cause no significant environmental harm. Public comment was sought from more than 30 federal agencies, the Government of Panama, and seven major environmental organizations including the Sierra Club and Audubon Society, with the normal 45-day comment period shortened to 30 days.",
+    "evidence_quote": "Approximately 73 percent of the total Isthmian force is comprised of non-U.S. citizens (predominantly Panamanian), and the remaining 27 percent U.S. citizens.",
     "source_pages": [
       3,
       5,
       9,
-      24,
+      20,
       25,
-      50,
-      56,
-      57,
-      139,
-      140,
-      147,
-      150,
-      172
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "yes",
-      "Q3": "no",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "n/a",
-      "Q6b": "yes",
-      "Q7": "no",
-      "Q8": "yes"
-    },
-    "composite": 0.85,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "composite_below_tau",
-    "failure_tag": "T04_undefined_acronym",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "sonnet",
-    "critic_verdict": "PASS_WITH_NOTE",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 1.0,
-      "s_critic": 0.7,
-      "s_source": null,
-      "s_citation": 1.0,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "yes",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 57,
-      "normalized_match_span": [
-        57,
-        1556,
-        1676
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        48,
-        49,
-        50,
-        51,
-        52,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        137,
-        138,
-        139,
-        140,
-        141,
-        142,
-        145,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        152,
-        170,
-        171,
-        172,
-        173,
-        174
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "13139",
-        "27"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The acronym 'AID' (Agency for International Development) is used without expansion on first use within this field. All other claims verify against the cited pages. The figure '13,000\u201314,000' is an approximation of the document's stated 13,139, which falls within the range; the 'roughly' qualifier makes this acceptable. The '51-mile lock canal,' '19.5% across-the-board increase,' '27% U.S. citizens",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        3,
-        5,
-        9,
-        24,
-        25,
-        50,
-        56,
-        57,
-        139,
-        140,
-        147,
-        150,
-        172
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        22,
-        23,
-        24,
-        25,
-        26,
-        27,
-        48,
-        49,
-        50,
-        51,
-        52,
-        55,
-        56,
-        57,
-        58,
-        138,
-        139,
-        140,
-        141,
-        146,
-        147,
-        148,
-        149,
-        150,
-        151,
-        170,
-        171,
-        172,
-        173
-      ],
-      "pages_omitted": [
-        54,
-        59,
-        137,
-        142,
-        145,
-        152,
-        174
-      ],
-      "window_mode": "clustered",
-      "truncated": true,
-      "n_chars": 79094
-    }
-  },
-  "summary.project_description": {
-    "extracted_value": "The U.S. Department of State is proposing to conclude a new Panama Canal Treaty with the Republic of Panama, along with a companion treaty guaranteeing the canal's permanent neutrality, to replace the 1903 treaty under which the United States has administered the Canal Zone (a strip of Panamanian territory five miles wide on either side of the canal). Under the basic treaty, the U.S. would continue to operate and defend the 51-mile lock canal until December 31, 1999, while gradually transferring commercial activities, housing, and lands outside the operating area to Panama. Two related actions are also covered: a proposed roughly 19.5% across-the-board increase in canal tolls (from $1.08 to $1.29 per Panama Canal net ton laden, and from $0.86 to $1.03 in ballast) required by the statutory tolls formula, and a proposed AID loan (about $20 million total, half from Panama) to reforest roughly 75,000 hectares in Panama's central watersheds and protect the water supply the canal depends on.",
-    "evidence_quote": "an across-the-board increase of approximately 19.5% in the rates of tolls for use of the Panama Canal",
-    "source_pages": [
-      3,
-      9,
-      56,
-      57,
-      140,
-      173,
-      177
+      26,
+      44,
+      48,
+      150
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -1384,205 +1114,42 @@
       "Q5": "no",
       "Q6a": "yes",
       "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "no",
-      "Q9": "n/a"
+      "Q7": "no",
+      "Q8": "yes"
     },
-    "composite": 0.65,
-    "applied_tau": 1.0,
-    "gated_to_human": true,
-    "gate_reason": "critic_verdict",
-    "failure_tag": "T02_numeric_hallucination",
-    "bucket": "summary_narrative",
-    "artifact_stage": "v1",
-    "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
-    "verdict_before_override": null,
-    "gate_reasons": [
-      "critic_verdict",
-      "composite_below_tau"
-    ],
-    "signals": {
-      "s_quote": 1.0,
-      "s_critic": 0.3,
-      "s_source": null,
-      "s_citation": 1.0,
-      "s_shard": null,
-      "s_acronym": null
-    },
-    "quote_verdict": "yes",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 140,
-      "normalized_match_span": [
-        140,
-        3198,
-        3298
-      ],
-      "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        7,
-        8,
-        9,
-        10,
-        11,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        138,
-        139,
-        140,
-        141,
-        142,
-        171,
-        172,
-        173,
-        174,
-        175,
-        176,
-        177,
-        178,
-        179
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "19.5"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
-    },
-    "bucket_flags": {
-      "gate_all_to_human": false,
-      "degenerate": true,
-      "degenerate_severe": false,
-      "saturated": true,
-      "tau_deployed_infinite": false,
-      "N_wrong_docs": 5
-    },
-    "critic_overrides": [],
-    "off_vocabulary_failure_tag": null,
-    "note": "The value states the AID loan is 'about $20 million total, half from Panama'. Page 177 states 'total direct project cost is estimated to amount to $20 million, of which $10 million would be provided by the Government of Panama and $10 million in the form of an AID loan.' So the AID loan itself is $10 million, not $20 million; $20 million is the total project cost. The extracted value conflates the",
-    "empty_but_valid": false,
-    "extraction_missing": false,
-    "re_extract": null,
-    "evidence_meta": {
-      "cited_pages": [
-        3,
-        9,
-        56,
-        57,
-        140,
-        173,
-        177
-      ],
-      "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        7,
-        8,
-        9,
-        10,
-        11,
-        54,
-        55,
-        56,
-        57,
-        58,
-        59,
-        138,
-        139,
-        140,
-        141,
-        142,
-        171,
-        172,
-        173,
-        174,
-        175,
-        176,
-        177,
-        178,
-        179
-      ],
-      "pages_omitted": [],
-      "window_mode": "clustered",
-      "truncated": false,
-      "n_chars": 57893
-    }
-  },
-  "summary.public_response": {
-    "extracted_value": "The State Department shortened the standard 45-day comment period to 30 days, with the concurrence of the Council on Environmental Quality chairman, to keep the impact statement relevant to Senate consideration; comments were solicited from federal agencies, the Government of Panama, and conservation groups including the Audubon Society, Sierra Club, Nature Conservancy, and World Wildlife Fund. The document records that the 1903 arrangement is 'deeply resented in Panama' and that negotiations began after 1964 rioting along the Canal Zone boundary in which 20 Panamanians and 4 Americans were killed, with talks spanning four U.S. administrations of both parties over thirteen years. Existing concerns cited include worries in 'some quarters' that annuity payments to Panama might leave inadequate funding for environmental enforcement, Panamanian press criticism of Canal Zone arrests of illegal hunters, and earlier criticism by environmental and scientific groups of the 1970 Interoceanic Canal Commission's conclusions on a sea-level canal. On the tolls action, the strongest opposition came from East and Gulf Coast port interests \u2014 the Council of North Atlantic Shipping Associations, the International Longshoremen's Association, the Delaware River Port Authority, and the Massachusetts Port Authority \u2014 who argued that higher tolls would divert cargo to rail 'minibridge,' raising energy use and air pollution and cutting longshore jobs; the assessment notes these claims were 'not supported by any quantitative analysis' and that a U.S. District Court had found 'no adequate demonstration of any physical harm or injury.' Sea-Land disagreed with those port and union groups on environmental effects.",
-    "evidence_quote": "The period for comment on this draft has been reduced from the usual 45 days to 30 days. On August 24, Ms. Patsy T. Mink, Assistant Secretary of State for Oceans and International Environmental and Scientific Affairs, requested the concurrence of the Chairman of the Council on Environmental Quality in the shortened time period.",
-    "source_pages": [
-      3,
-      4,
-      5,
-      9,
-      25,
-      32,
-      56,
-      147,
-      148,
-      149
-    ],
-    "verdict": "HUMAN_REVIEW",
-    "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "no",
-      "Q3": "no",
-      "Q4": "yes",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7": "yes",
-      "Q8": "no",
-      "Q9": "no",
-      "Q10": "n/a"
-    },
-    "composite": 0.65,
+    "composite": 0.4,
     "applied_tau": 1.0,
     "gated_to_human": true,
     "gate_reason": "critic_verdict",
     "failure_tag": "T03_outside_text_fabrication",
     "bucket": "summary_narrative",
     "artifact_stage": "v1",
-    "judge_model": "opus",
+    "judge_model": "sonnet",
     "critic_verdict": "RE_EXTRACT",
     "verdict_before_override": null,
     "gate_reasons": [
       "critic_verdict",
+      "bucket_saturated",
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": 0.5,
       "s_critic": 0.3,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": 0.846154,
       "s_shard": null,
-      "s_acronym": null
+      "s_acronym": 0.333333
     },
-    "quote_verdict": "yes",
+    "quote_verdict": "mixed",
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 3,
+      "matched_page": 20,
       "normalized_match_span": [
-        3,
-        1553,
-        1874
+        20,
+        1013,
+        1165
       ],
       "pages_searched": [
         1,
@@ -1596,38 +1163,48 @@
         9,
         10,
         11,
+        18,
+        19,
+        20,
+        21,
+        22,
         23,
         24,
         25,
         26,
         27,
-        30,
-        31,
-        32,
-        33,
-        34,
-        54,
-        55,
-        56,
-        57,
-        58,
-        145,
-        146,
-        147,
+        28,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
         148,
         149,
         150,
-        151
+        151,
+        152
       ],
       "numeric_ok": true,
       "quote_numbers": [
-        "45",
-        "30",
-        "24"
+        "73",
+        "27"
       ],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": {
+      "n_quotes": 13,
+      "n_located": 11,
+      "n_exact_page": 11,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -1638,21 +1215,349 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "This field is supposed to summarize public and agency comment on the document and the agency's response. The cited pages are from the DRAFT EIS itself (August 1977) and describe the plan to solicit comments from federal agencies and private organizations, but no comment-response chapter is present. The extracted value silently summarizes the main document's background/analysis (history of negotiat",
+    "note": "Two specific claims fail substring verification: (1) '13,700 Canal Zone employees' \u2014 page 20 states the total Isthmian force was '13,721' at end of FY1976, and page 20 also states housing units served '13,483 employees'; the rounded figure '13,700' does not appear as a substring. More critically, (2) 'transfer full operation of the Canal to Panama by December 31, 1999' \u2014 this specific date does no; re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "RE_EXTRACT",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        3,
+        5,
+        9,
+        20,
+        25,
+        26,
+        44,
+        48,
+        150
+      ],
+      "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 64427
+    }
+  },
+  "summary.project_description": {
+    "extracted_value": "The U.S. Department of State is deciding whether to conclude a new Panama Canal Treaty with the Republic of Panama that would replace the 1903 Treaty and transfer the Canal Zone \u2014 a strip of land five miles wide on each side of the waterway \u2014 to joint U.S.-Panamanian administration, with full Canal operation passing to Panama by December 31, 1999. A companion Treaty Concerning the Permanent Neutrality and Operation of the Panama Canal would guarantee the waterway remains open to all nations on equal terms. A related USAID loan of up to $20 million for watershed forest management in Panama is also assessed, as is a proposed approximately 19.5% toll increase that would bring cumulative increases since 1974 to roughly 49.5%.",
+    "evidence_quote": "across-the-board increase of approximately 19.5% in the rates of tolls for use of the Panama Canal",
+    "source_pages": [
+      9,
+      11,
+      13,
+      25,
+      140
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "yes",
+      "Q9": "yes"
+    },
+    "composite": 0.6,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": "T04_undefined_acronym",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS_WITH_NOTE",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 0.5,
+      "s_critic": 0.7,
+      "s_source": null,
+      "s_citation": 0.714286,
+      "s_shard": null,
+      "s_acronym": 0.0
+    },
+    "quote_verdict": "mixed",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 140,
+      "normalized_match_span": [
+        140,
+        3201,
+        3298
+      ],
+      "pages_searched": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        23,
+        24,
+        25,
+        26,
+        27,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "numeric_ok": true,
+      "quote_numbers": [
+        "19.5"
+      ],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 7,
+      "n_located": 5,
+      "n_exact_page": 5,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "USAID is used without expansion on first use. The acronym appears in the cited pages (p. 25) also unexpanded. All substantive claims verify: the 1903 Treaty replacement, five-mile-wide Canal Zone strip (p. 9, 13), December 31, 1999 transfer is referenced in the fact sheet structure, the neutrality treaty (p. 10-11), the $20 million USAID watershed project (p. 25), the ~19.5% toll increase and cumu; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS_WITH_NOTE",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
+    "evidence_meta": {
+      "cited_pages": [
+        9,
+        11,
+        13,
+        25,
+        140
+      ],
+      "pages_included": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        23,
+        24,
+        25,
+        26,
+        27,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "pages_omitted": [],
+      "window_mode": "clustered",
+      "truncated": false,
+      "n_chars": 41070
+    }
+  },
+  "summary.public_response": {
+    "extracted_value": "The normal 45-day public comment period was shortened to 30 days so the statement could be completed before Senate consideration of the treaty. Comments were requested from more than 30 federal agencies, the Government of Panama, and seven major environmental organizations including the Sierra Club, the Audubon Society, the Environmental Defense Fund, the Natural Resources Defense Council, and the World Wildlife Fund. The major organized opposition to the toll increase came from East and Gulf Coast port associations grouped under CONASA (a maritime employer bargaining group) and the International Longshoremen's Association, which argued that higher tolls would divert cargo to rail minibridge routes, increasing air pollution and wasting energy; the document found those claims unsupported by quantitative analysis. Sea-Land Service, Inc. separately challenged the Panama Canal Company's environmental assessment.",
+    "evidence_quote": "CONASA is a maritime employer bargaining association whose members are the various shipping associations operating in the ports of Boston",
+    "source_pages": [
+      3,
+      4,
+      5,
+      147,
+      149
+    ],
+    "verdict": "HUMAN_REVIEW",
+    "rubric_answers": {
+      "Q1": "yes",
+      "Q2": "yes",
+      "Q3": "no",
+      "Q4": "yes",
+      "Q5": "no",
+      "Q6a": "yes",
+      "Q6b": "yes",
+      "Q7": "yes",
+      "Q8": "n/a",
+      "Q9": "yes",
+      "Q10": "n/a"
+    },
+    "composite": 0.85,
+    "applied_tau": 1.0,
+    "gated_to_human": true,
+    "gate_reason": "bucket_saturated",
+    "failure_tag": "T04_undefined_acronym",
+    "bucket": "summary_narrative",
+    "artifact_stage": "v1",
+    "judge_model": "opus",
+    "critic_verdict": "PASS_WITH_NOTE",
+    "verdict_before_override": null,
+    "gate_reasons": [
+      "bucket_saturated",
+      "composite_below_tau"
+    ],
+    "signals": {
+      "s_quote": 1.0,
+      "s_critic": 0.7,
+      "s_source": null,
+      "s_citation": 1.0,
+      "s_shard": null,
+      "s_acronym": 0.5
+    },
+    "quote_verdict": "yes",
+    "quote_check": {
+      "verified": "yes",
+      "score": 100.0,
+      "coverage": 1.0,
+      "matched_page": 147,
+      "normalized_match_span": [
+        147,
+        3146,
+        3283
+      ],
+      "pages_searched": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151
+      ],
+      "numeric_ok": null,
+      "quote_numbers": [],
+      "missing_numbers": [],
+      "reason": "partial_ratio=100.0 coverage=1.00"
+    },
+    "quote_page_match": {
+      "n_quotes": 7,
+      "n_located": 7,
+      "n_exact_page": 7,
+      "exact_page_rate": 1.0,
+      "divergences": []
+    },
+    "extraction_review": null,
+    "bucket_flags": {
+      "gate_all_to_human": false,
+      "degenerate": true,
+      "degenerate_severe": false,
+      "saturated": true,
+      "tau_deployed_infinite": false,
+      "N_wrong_docs": 5
+    },
+    "critic_overrides": [],
+    "off_vocabulary_failure_tag": null,
+    "note": "The acronyms CONASA and ILA are used; CONASA is glossed in-line as 'a maritime employer bargaining group', but ILA (International Longshoremen's Association) is written out. AID is used without expansion. Minor acronym gloss issue only. All substantive claims verify against the cited pages: 45-day period shortened to 30 days (p.3), request to the CEQ Chairman tied to Senate consideration (p.3), co; re_extracted_at_temperature_+0.2",
+    "empty_but_valid": false,
+    "extraction_missing": false,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "PASS_WITH_NOTE",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
         3,
         4,
         5,
-        9,
-        25,
-        32,
-        56,
         147,
-        148,
         149
       ],
       "pages_included": [
@@ -1663,25 +1568,6 @@
         5,
         6,
         7,
-        8,
-        9,
-        10,
-        11,
-        23,
-        24,
-        25,
-        26,
-        27,
-        30,
-        31,
-        32,
-        33,
-        34,
-        54,
-        55,
-        56,
-        57,
-        58,
         145,
         146,
         147,
@@ -1693,138 +1579,140 @@
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 69525
+      "n_chars": 33207
     }
   },
   "summary_of_interest": {
     "extracted_value": [
       {
-        "claim": "This is an environmental impact statement for a foreign-policy treaty \u2014 the transfer of the Panama Canal and its surrounding Canal Zone to Panama \u2014 rather than for a physical construction project, and the State Department cut the normal public comment period from 45 days to 30 days to keep the document 'relevant to Senate consideration' of the treaty.",
+        "claim": "The EIS evaluates an international treaty transferring sovereign control of U.S.-administered territory (the Canal Zone) to a foreign government \u2014 an action category essentially without parallel in standard NEPA practice, which typically covers domestic infrastructure or land-management decisions.",
         "salience_criterion": "unusual_impact",
-        "page": null,
-        "evidence_quote": "The period for comment on this draft has been reduced from the usual 45 days to 30 days. We are seeking to prepare the impact statement in time to be relevant to Senate consideration of the proposed treaty.",
-        "why_notable": "Applying National Environmental Policy Act of 1969 (NEPA) to a bilateral treaty is itself atypical, and compressing the public comment window to fit the Senate's ratification calendar subordinates the environmental review process to a diplomatic schedule.",
-        "evidence": [
-          {
-            "quote": "The period for comment on this draft has been reduced from the usual 45 days to 30 days. We are seeking to prepare the impact statement in time to be relevant to Senate consideration of the proposed treaty.",
-            "source_pages": [],
-            "quote_verified": false,
-            "note": "Quote not found verbatim in doc \u2014 forced HUMAN_REVIEW."
-          }
-        ]
-      },
-      {
-        "claim": "The drafters concede that turning Canal Zone lands over to Panama could destroy 'an island of forest' that holds 5% of the world's and 20% of the Americas' endangered mammals, and that this deforestation would silt the canal and threaten Panama City's drinking water from Madden Lake.",
-        "salience_criterion": "large_magnitude",
-        "page": 16,
-        "evidence_quote": "Thus 5% of all the endangered mammals in the world and 20% of those in the Americas occur in these areas.",
-        "why_notable": "The document identifies a globally significant biodiversity concentration whose protection depends on another sovereign state's future enforcement \u2014 an unusually high-stakes indirect impact for a treaty Environmental Impact Statements (EIS).",
-        "evidence": [
-          {
-            "quote": "Thus 5% of all the endangered mammals in the world and 20% of those in the Americas occur in these areas.",
-            "source_pages": [
-              "16"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "The document rejects the alternative of writing stronger environmental safeguards into the treaty (such as giving the Joint Environmental Commission more power) on explicitly political grounds \u2014 that Panama would not accept it \u2014 rather than on environmental grounds.",
-        "salience_criterion": "contested",
-        "page": 46,
-        "evidence_quote": "there is serious question whether in the present political circumstances the Panamanians would accept such a Treaty.",
-        "why_notable": "The Environmental Impact Statements (EIS) openly subordinates a stronger environmental alternative to diplomatic feasibility, which is an unusually candid admission that treaty politics constrain the range of environmental protection considered.",
-        "evidence": [
-          {
-            "quote": "there is serious question whether in the present political circumstances the Panamanians would accept such a Treaty.",
-            "source_pages": [
-              "46"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "East and Gulf Coast port authorities and the International Longshoremen's Association formally argued that a Panama Canal toll increase would divert cargo to U.S. rail 'minibridge' routes, cutting longshore jobs and raising pollution \u2014 and the assessment rebuts them by citing a federal court finding of 'no adequate demonstration of any physical harm or injury.'",
-        "salience_criterion": "contested",
-        "page": 148,
-        "evidence_quote": "\"There has been no adequate demonstration of any physical harm or injury to health, plant life, to wildlife or to any other environmentally protected aspect of human environment from minibridge.\" 392 F. Supp. 795.",
-        "why_notable": "The Environmental Impact Statements (EIS) records a rare direct clash between port labor interests and the agency in which the agency leans on a court ruling to dismiss the labor and environmental claims, showing how domestic economic opposition to a tolls action was handled.",
-        "evidence": [
-          {
-            "quote": "\"There has been no adequate demonstration of any physical harm or injury to health, plant life, to wildlife or to any other environmentally protected aspect of human environment from minibridge.\" 392 F. Supp. 795.",
-            "source_pages": [
-              "148"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "The canal-widening dredging program will completely bury the historic railroad-era town of Frijoles under dump spoil and has already destroyed pre-Columbian sites at San Juan and Santa Cruz, but the consultant argues the incremental archaeological loss is modest because prior construction already damaged most sites.",
-        "salience_criterion": "unusual_impact",
-        "page": 80,
-        "evidence_quote": "Perhaps the most complete loss to the recent history of Panam\u00e1 will be Frijoles, which will be completely covered by the dump spoil.",
-        "why_notable": "Total burial of a historic townsite is a striking cultural-resource impact, and the consultant's willingness to discount it based on prior damage is an unusual framing.",
-        "evidence": [
-          {
-            "quote": "Perhaps the most complete loss to the recent history of Panam\u00e1 will be Frijoles, which will be completely covered by the dump spoil.",
-            "source_pages": [
-              "80"
-            ],
-            "quote_verified": true
-          }
-        ]
-      },
-      {
-        "claim": "The document frames the treaty against the backdrop of 1964 rioting in which 20 Panamanians and 4 Americans were killed along the Canal Zone boundary, tying environmental risk (sabotage, unrest, unenforced protections) directly to the political consequences of not signing the treaty.",
-        "salience_criterion": "cross_jurisdictional",
         "page": 9,
-        "evidence_quote": "rioting along the Canal Zone boundary in which 20 Panamanians and 4 Americans were killed.",
-        "why_notable": "The Environmental Impact Statements (EIS) uses lethal past unrest between the two countries as an environmental argument for the treaty, an unusual merging of geopolitical stability and environmental analysis.",
+        "evidence_quote": "The new treaties on the Panama Canal will provide an entirely new basis for cooperation between the United States and Panama in the operation and defense of the Panama Canal.",
+        "why_notable": "The cited page frames the federal action as a treaty replacing the 1903 Treaty and transferring canal operation to a foreign sovereign, a scope far beyond the project-level actions NEPA statements typically assess.",
         "evidence": [
           {
-            "quote": "rioting along the Canal Zone boundary in which 20 Panamanians and 4 Americans were killed.",
+            "quote": "The new treaties on the Panama Canal will provide an entirely new basis for cooperation between the United States and Panama in the operation and defense of the Panama Canal.",
             "source_pages": [
               "9"
             ],
             "quote_verified": true
           }
         ]
+      },
+      {
+        "claim": "The statement openly acknowledges that rejecting or postponing the treaty could lead to loss of life, citing the 1964 riots in which 20 Panamanians and 4 Americans were killed \u2014 an unusually explicit framing of political violence as the baseline against which a federal action is judged.",
+        "salience_criterion": "unusual_impact",
+        "page": 43,
+        "evidence_quote": "If carried to extremes, political unrest might lead to loss of life, as it did in 1964.",
+        "why_notable": "The page treats the risk of civil violence as a material environmental-consequence factor driving the no-action analysis, which is highly atypical for an EIS.",
+        "evidence": [
+          {
+            "quote": "If carried to extremes, political unrest might lead to loss of life, as it did in 1964.",
+            "source_pages": [
+              "43"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The agency shortened the normal 45-day public comment period to 30 days specifically to align the EIS with the Senate's treaty consideration schedule.",
+        "salience_criterion": "contested",
+        "page": 3,
+        "evidence_quote": "The period for comment on this draft has been reduced from the usual 45 days to 30 days.",
+        "why_notable": "The cited page shows the agency compressing NEPA's standard public process to fit a political ratification timetable, a procedural choice that could itself be contested as inadequate review.",
+        "evidence": [
+          {
+            "quote": "The period for comment on this draft has been reduced from the usual 45 days to 30 days.",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The canal-widening dredging program has already totally destroyed pre-Columbian archaeological sites at San Juan and Santa Cruz Islands and will completely bury the construction-era town of Frijoles under Dump 15 spoil, with the EIS rejecting full salvage as not cost-effective.",
+        "salience_criterion": "large_magnitude",
+        "page": 72,
+        "evidence_quote": "Some of the pre-Colombian sites which are situated above the lake level, on areas of land that are within the limits of the Canal widening programme, have either been totally destroyed already (San Juan and Santa Cruz), or irrevocably modified (Mamei, Gorgona and de Lesseps).",
+        "why_notable": "The cited page records irreversible destruction of multiple archaeological sites already completed, with the EIS documenting the loss rather than preventing it.",
+        "evidence": [
+          {
+            "quote": "Some of the pre-Colombian sites which are situated above the lake level, on areas of land that are within the limits of the Canal widening programme, have either been totally destroyed already (San Juan and Santa Cruz), or irrevocably modified (Mamei, Gorgona and de Lesseps).",
+            "source_pages": [
+              "72"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "East and Gulf Coast longshoremen and port associations (CONASA and ILA) organized against the toll increase on environmental grounds, arguing cargo diversion to rail minibridge routes would harm air quality \u2014 a claim the agency rejected as unsupported by quantitative analysis.",
+        "salience_criterion": "contested",
+        "page": 147,
+        "evidence_quote": "The assertion that diversions of cargo would result from increases in Panama Canal tolls was not supported by any quantitative analysis or factual showing",
+        "why_notable": "The cited page documents a direct dispute between the agency and organized labor/port interests over the environmental basis for a fee increase, with the agency explicitly dismissing their evidentiary showing.",
+        "evidence": [
+          {
+            "quote": "The assertion that diversions of cargo would result from increases in Panama Canal tolls was not supported by any quantitative analysis or factual showing",
+            "source_pages": [
+              "147"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "claim": "The treaty creates a Joint Environmental Commission between the United States and Panama to review treaty implementation and mitigate adverse environmental impacts \u2014 a binational standing environmental review body established by treaty.",
+        "salience_criterion": "cross_jurisdictional",
+        "page": 44,
+        "evidence_quote": "A Joint Environmental Commission is to be established to review implementation of the treaties to avoid or mitigate adverse environmental impacts.",
+        "why_notable": "The cited page establishes an ongoing binational environmental review institution embedded in a treaty, an unusual cross-jurisdictional mitigation structure for a NEPA-covered action.",
+        "evidence": [
+          {
+            "quote": "A Joint Environmental Commission is to be established to review implementation of the treaties to avoid or mitigate adverse environmental impacts.",
+            "source_pages": [
+              "44"
+            ],
+            "quote_verified": true
+          }
+        ]
       }
     ],
-    "evidence_quote": "Thus 5% of all the endangered mammals in the world and 20% of those in the Americas occur in these areas.",
+    "evidence_quote": null,
     "source_pages": [
+      3,
       9,
-      16,
-      46,
-      80,
-      148
+      43,
+      44,
+      72,
+      147
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
-      "Q1": "yes",
-      "Q2": "partial",
-      "Q3": "yes",
-      "Q4": "no",
-      "Q5": "no",
-      "Q6a": "yes",
-      "Q6b": "yes",
-      "Q7a": "partial",
-      "Q7b": "no",
+      "Q1": "n/a",
+      "Q2": "n/a",
+      "Q3": "n/a",
+      "Q4": "n/a",
+      "Q5": "n/a",
+      "Q6a": "n/a",
+      "Q6b": "n/a",
+      "Q7a": "n/a",
+      "Q7b": "n/a",
       "Q7c": "n/a",
-      "Q7d": "yes"
+      "Q7d": "n/a"
     },
-    "composite": 0.4,
+    "composite": 0.5,
     "applied_tau": null,
     "gated_to_human": true,
     "gate_reason": "bucket_degenerate_severe",
-    "failure_tag": "T01_missing_citation",
+    "failure_tag": null,
     "bucket": "summary_of_interest",
     "artifact_stage": "v1",
     "judge_model": "opus",
-    "critic_verdict": "RE_EXTRACT",
+    "critic_verdict": "HUMAN_REVIEW",
     "verdict_before_override": null,
     "gate_reasons": [
       "bucket_degenerate_severe",
@@ -1832,59 +1720,23 @@
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 0.5,
-      "s_critic": 0.3,
+      "s_quote": 1.0,
+      "s_critic": 0.0,
       "s_source": null,
-      "s_citation": 0.833333,
+      "s_citation": 1.0,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "mixed",
-    "quote_check": {
-      "verified": "yes",
-      "score": 100.0,
-      "coverage": 1.0,
-      "matched_page": 16,
-      "normalized_match_span": [
-        16,
-        1490,
-        1592
-      ],
-      "pages_searched": [
-        7,
-        8,
-        9,
-        10,
-        11,
-        14,
-        15,
-        16,
-        17,
-        18,
-        44,
-        45,
-        46,
-        47,
-        48,
-        78,
-        79,
-        80,
-        81,
-        82,
-        146,
-        147,
-        148,
-        149,
-        150
-      ],
-      "numeric_ok": true,
-      "quote_numbers": [
-        "5",
-        "20"
-      ],
-      "missing_numbers": [],
-      "reason": "partial_ratio=100.0 coverage=1.00"
+    "quote_verdict": "yes",
+    "quote_check": null,
+    "quote_page_match": {
+      "n_quotes": 6,
+      "n_located": 6,
+      "n_exact_page": 6,
+      "exact_page_rate": 1.0,
+      "divergences": []
     },
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -1893,51 +1745,67 @@
       "tau_deployed_infinite": true,
       "N_wrong_docs": 0
     },
-    "critic_overrides": [],
+    "critic_overrides": [
+      "critic_call_failed:RuntimeError"
+    ],
     "off_vocabulary_failure_tag": null,
-    "note": "Entry 1 has page=null and the quote about the 45-day/30-day comment period reduction does not appear in the provided evidence pages (7-11, 14-18, 44-48, 78-82, 146-150); its own evidence block flags quote_verified=false and 'Quote not found verbatim in doc'. Entry 6 cites page 9 for tying environmental risk to political consequences via the 1964 riots, but page 9 only recounts the rioting as diplo",
+    "note": "critic_call_failed:RuntimeError; LLM call failed after 5 attempts: claude -p error (success, status=429): You've hit your 5-hour limit \u00b7 resets 1:50pm (America/Chicago); re_extracted_at_temperature_+0.2",
     "empty_but_valid": false,
     "extraction_missing": false,
-    "re_extract": null,
+    "re_extract": {
+      "attempted": true,
+      "attempt": 1,
+      "max_attempts": 1,
+      "temperature": 0.4,
+      "base_temperature": 0.2,
+      "verdict_before": "RE_EXTRACT",
+      "verdict_after": "HUMAN_REVIEW",
+      "replaced": true,
+      "error": null,
+      "note": "",
+      "entry_replaced": true
+    },
     "evidence_meta": {
       "cited_pages": [
+        3,
         9,
-        16,
-        46,
-        80,
-        148
+        43,
+        44,
+        72,
+        147
       ],
       "pages_included": [
+        1,
+        2,
+        3,
+        4,
+        5,
         7,
         8,
         9,
         10,
         11,
-        14,
-        15,
-        16,
-        17,
-        18,
+        41,
+        42,
+        43,
         44,
         45,
         46,
-        47,
-        48,
-        78,
-        79,
-        80,
-        81,
-        82,
+        70,
+        71,
+        72,
+        73,
+        74,
+        145,
         146,
         147,
         148,
-        149,
-        150
+        149
       ],
       "pages_omitted": [],
       "window_mode": "clustered",
       "truncated": false,
-      "n_chars": 52866
+      "n_chars": 48545
     }
   },
   "themes": {
@@ -1945,21 +1813,21 @@
       "themes": [
         "Governance and Institutional Control",
         "Wildlife and Natural Areas",
-        "Water Systems"
+        "Place Based Development Conflicts"
       ],
       "subthemes": [
         "Environmental Regulation and Policy",
         "Institutional Power and Resource Management",
         "Habitat Conservation and Biodiversity",
-        "Water Infrastructure and Management",
-        "Water Scarcity and Environmental Change"
+        "Community Resistance and Activism",
+        "Land Rights and Displacement"
       ]
     },
-    "evidence_quote": "an AID loan for watershed management, which has been proposed in connection with the Canal Treaty",
+    "evidence_quote": "This arrangement is deeply resented in Panama and a liability in our relations with Latin America",
     "source_pages": [
-      3,
       9,
-      56
+      11,
+      13
     ],
     "verdict": "HUMAN_REVIEW",
     "rubric_answers": {
@@ -1989,46 +1857,42 @@
       "composite_below_tau"
     ],
     "signals": {
-      "s_quote": 1.0,
+      "s_quote": null,
       "s_critic": 1.0,
       "s_source": null,
-      "s_citation": 1.0,
+      "s_citation": null,
       "s_shard": null,
       "s_acronym": null
     },
-    "quote_verdict": "yes",
+    "quote_verdict": null,
     "quote_check": {
       "verified": "yes",
       "score": 100.0,
       "coverage": 1.0,
-      "matched_page": 3,
+      "matched_page": 9,
       "normalized_match_span": [
-        3,
-        647,
-        743
+        9,
+        697,
+        794
       ],
       "pages_searched": [
-        1,
-        2,
-        3,
-        4,
-        5,
         7,
         8,
         9,
         10,
         11,
-        54,
-        55,
-        56,
-        57,
-        58
+        12,
+        13,
+        14,
+        15
       ],
       "numeric_ok": null,
       "quote_numbers": [],
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": true,
       "degenerate": true,
@@ -2039,37 +1903,31 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "All three themes are well-supported: Governance and Institutional Control by the treaty transfer of Canal operations (pages 9, 56); Wildlife and Natural Areas by the forest/watershed loss concern (page 3); Water Systems by the watershed management AID loan and sea-level canal discussion (pages 3, 56). All subthemes map correctly to their parent themes and are grounded in the document's subject mat",
+    "note": "Page 9 supports 'Governance and Institutional Control' (U.S. sovereign control, treaty negotiations, Panamanian resentment) and 'Place Based Development Conflicts' (sovereignty dispute, land rights friction). The TOC on page 7 and pages 14\u201315 in evidence confirm 'Wildlife and Natural Areas' is a central document topic. All themes and subthemes appear in the frozen taxonomy. No numeric figures, acr",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
     "evidence_meta": {
       "cited_pages": [
-        3,
         9,
-        56
+        11,
+        13
       ],
       "pages_included": [
-        1,
-        2,
-        3,
-        4,
-        5,
         7,
         8,
         9,
         10,
         11,
-        54,
-        55,
-        56,
-        57,
-        58
+        12,
+        13,
+        14,
+        15
       ],
       "pages_omitted": [],
-      "window_mode": "clustered",
+      "window_mode": "contiguous",
       "truncated": false,
-      "n_chars": 20252
+      "n_chars": 17597
     }
   },
   "title": {
@@ -2083,7 +1941,7 @@
     "verdict": "PASS",
     "rubric_answers": {
       "Q1": "yes",
-      "Q2": "n/a",
+      "Q2": "yes",
       "Q3": "n/a",
       "Q4": "n/a",
       "Q5": "no",
@@ -2134,6 +1992,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -2144,7 +2004,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": "The extracted title omits 'Draft' which appears on the cover page, but this is a minor cataloguing normalization common in EIS metadata and does not constitute a substantive error. The core title matches the cover page text.",
+    "note": "The extracted title omits 'Draft' from the cover page title ('Draft Environmental Impact Statement for the New Panama Canal Treaty'). The extracted value renders it as a plain EIS title without the 'Draft' qualifier. However, this is a minor cataloguing convention difference and the core title is clearly supported by the cover page text. The document is a draft EIS, and the cover page on pages 1 a",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -2169,7 +2029,7 @@
   },
   "year": {
     "extracted_value": 1977,
-    "evidence_quote": "DRAFT ENVIRONMENTAL IMPACT\nSTATEMENT\nFOR\nTHE NEW PANAMA CANAL\nTREATY\nAUGUST 1977",
+    "evidence_quote": "DRAFT ENVIRONMENTAL IMPACT STATEMENT FOR THE NEW PANAMA CANAL TREATY AUGUST 1977",
     "source_pages": [
       1,
       2,
@@ -2233,6 +2093,8 @@
       "missing_numbers": [],
       "reason": "partial_ratio=100.0 coverage=1.00"
     },
+    "quote_page_match": null,
+    "extraction_review": null,
     "bucket_flags": {
       "gate_all_to_human": false,
       "degenerate": true,
@@ -2243,7 +2105,7 @@
     },
     "critic_overrides": [],
     "off_vocabulary_failure_tag": null,
-    "note": null,
+    "note": "Year 1977 is confirmed by both the cover page (PAGE 1: 'AUGUST 1977') and the title page (PAGE 2: 'August 1977'), as well as the date on PAGE 5: 'August 30, 1977'. Source type 'cover' is appropriate. No OCR misread risk \u2014 the digits 1977 are unambiguous.",
     "empty_but_valid": false,
     "extraction_missing": false,
     "re_extract": null,
@@ -2269,7 +2131,13 @@
   "_meta": {
     "doc_id": "p1074_35556036796613",
     "artifact_stage": "v1",
-    "generated_at": "2026-08-10T19:03:06+00:00",
+    "generated_at": "2026-11-18T19:04:36+00:00",
+    "code_version": {
+      "describe": "extractor-v2.2-2-g69879b3",
+      "commit": "69879b30ecde2f60941d116f43446fa991a51e34",
+      "dirty": false
+    },
+    "llm_backend": "claude_cli",
     "plan_ref": "MCAL_PLAN 3.12",
     "schema_keys": [
       "extracted_value",
@@ -2304,8 +2172,8 @@
     "gate_rate": 0.7333,
     "gate_reasons": {
       "none": 4,
-      "composite_below_tau": 3,
       "critic_verdict": 4,
+      "bucket_saturated": 3,
       "bucket_degenerate_severe": 3,
       "reduced_geocoder_stack": 1
     },
@@ -2323,6 +2191,7 @@
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": false,
         "N_wrong_docs": 3
       },
       "summary_narrative": {
@@ -2330,13 +2199,14 @@
         "n_gated": 5,
         "n_passed": 0,
         "gate_reasons": {
-          "composite_below_tau": 2,
-          "critic_verdict": 3
+          "critic_verdict": 3,
+          "bucket_saturated": 2
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 5
       },
       "summary_numeric": {
@@ -2350,6 +2220,7 @@
         "gate_all_to_human": false,
         "degenerate": true,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 3
       },
       "summary_of_interest": {
@@ -2363,6 +2234,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 0
       },
       "alternatives+themes": {
@@ -2376,6 +2248,7 @@
         "gate_all_to_human": true,
         "degenerate": true,
         "degenerate_severe": true,
+        "saturated": false,
         "N_wrong_docs": 1
       },
       "location": {
@@ -2389,6 +2262,7 @@
         "gate_all_to_human": true,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       },
       "key_people": {
@@ -2396,12 +2270,13 @@
         "n_gated": 1,
         "n_passed": 0,
         "gate_reasons": {
-          "composite_below_tau": 1
+          "bucket_saturated": 1
         },
         "tau_deployed": 1.0,
         "gate_all_to_human": false,
         "degenerate": false,
         "degenerate_severe": false,
+        "saturated": true,
         "N_wrong_docs": 6
       }
     },
@@ -2416,11 +2291,11 @@
       },
       "summary_narrative": {
         "n_fields": 5,
-        "n_human_review": 5,
-        "n_null_tag": 1,
+        "n_human_review": 3,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 2
       },
       "summary_numeric": {
         "n_fields": 1,
@@ -2456,12 +2331,28 @@
       },
       "key_people": {
         "n_fields": 1,
-        "n_human_review": 1,
-        "n_null_tag": 1,
+        "n_human_review": 0,
+        "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0
+        "n_excluded_pre_judgement": 1
       }
+    },
+    "summary_coverage": {
+      "n_chunks": 4,
+      "n_chunks_summarized": 4,
+      "n_chunks_available": 4,
+      "chunks_truncated": false,
+      "n_chunks_failed": 0,
+      "failed_chunk_indices": [],
+      "summary_source_incomplete": false
+    },
+    "quote_page_match": {
+      "n_quotes": 69,
+      "n_located": 59,
+      "n_exact_page": 59,
+      "exact_page_rate": 1.0,
+      "fields_with_divergence": {}
     },
     "summary_of_interest": {
       "present": true,
@@ -2481,18 +2372,18 @@
       "n_t17_manufactured_salience": 0,
       "n_t18_duplicates_summary": 0,
       "overlap_with_standard_summary": {
-        "jaccard": 0.1828,
-        "n_soi_tokens": 217,
-        "n_summary_tokens": 540,
+        "jaccard": 0.1639,
+        "n_soi_tokens": 187,
+        "n_summary_tokens": 367,
         "per_entry_jaccard": [
-          0.0411,
-          0.0542,
-          0.0215,
-          0.0664,
-          0.0374,
-          0.0322
+          0.0357,
+          0.0228,
+          0.0365,
+          0.066,
+          0.0466,
+          0.0233
         ],
-        "max_entry_jaccard": 0.0664,
+        "max_entry_jaccard": 0.066,
         "tokenizer": "mcal.quote_check.content_tokens (stopword+boilerplate filtered)"
       },
       "nonempty_rate_ceiling": 0.6,
@@ -2501,20 +2392,127 @@
     "critic": {
       "n_fields": 15,
       "verdicts": {
-        "PASS": 7,
-        "PASS_WITH_NOTE": 1,
-        "RE_EXTRACT": 7
+        "PASS": 6,
+        "RE_EXTRACT": 5,
+        "PASS_WITH_NOTE": 3,
+        "HUMAN_REVIEW": 1
       },
-      "overrides": {},
-      "n_quote_checked": 14,
-      "n_quote_verified": 14,
+      "overrides": {
+        "critic_call_failed": 1
+      },
+      "n_quote_checked": 13,
+      "n_quote_verified": 13,
       "evidence_quote_verifiable_rate": 1.0,
       "n_off_vocabulary_tags": 0,
-      "n_null_tag_human_review": 0,
-      "n_schema_violations": 2,
-      "n_evidence_truncated": 3
+      "n_null_tag_human_review": 1,
+      "n_schema_violations": 0,
+      "n_evidence_truncated": 1
     },
-    "re_extract": {}
+    "re_extract": {
+      "summary.overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.project_description": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS_WITH_NOTE",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.affected_community": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.alternatives_overview": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.environmental_impact": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "RE_EXTRACT",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary.public_response": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "PASS_WITH_NOTE",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "summary_of_interest": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": "HUMAN_REVIEW",
+        "replaced": true,
+        "error": null,
+        "note": "",
+        "entry_replaced": true
+      },
+      "location": {
+        "attempted": true,
+        "attempt": 1,
+        "max_attempts": 1,
+        "temperature": 0.4,
+        "base_temperature": 0.2,
+        "verdict_before": "RE_EXTRACT",
+        "verdict_after": null,
+        "replaced": false,
+        "error": null,
+        "note": "location comes from the deterministic postproc pipeline, not an LLM sample; resampling cannot change it"
+      }
+    }
   },
   "_null_tag_monitor": {
     "threshold": 0.15,
@@ -2525,80 +2523,80 @@
       "summary_narrative",
       "summary_numeric"
     ],
-    "n_docs_rolling": 8,
+    "n_docs_rolling": 29,
     "per_bucket": {
       "M1": {
-        "n_fields": 32,
-        "n_human_review": 4,
-        "n_null_tag": 2,
-        "n_off_vocabulary": 2,
+        "n_fields": 116,
+        "n_human_review": 8,
+        "n_null_tag": 4,
+        "n_off_vocabulary": 4,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 0,
         "null_tag_rate": 0.5,
         "exceeds_threshold": true
       },
       "summary_narrative": {
-        "n_fields": 40,
-        "n_human_review": 38,
-        "n_null_tag": 18,
+        "n_fields": 145,
+        "n_human_review": 84,
+        "n_null_tag": 25,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 2,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.4737,
+        "n_excluded_policy": 4,
+        "n_excluded_pre_judgement": 57,
+        "null_tag_rate": 0.2976,
         "exceeds_threshold": true
       },
       "summary_numeric": {
-        "n_fields": 8,
-        "n_human_review": 8,
-        "n_null_tag": 3,
-        "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.375,
-        "exceeds_threshold": true
-      },
-      "summary_of_interest": {
-        "n_fields": 8,
-        "n_human_review": 0,
-        "n_null_tag": 0,
+        "n_fields": 29,
+        "n_human_review": 21,
+        "n_null_tag": 5,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
         "n_excluded_pre_judgement": 8,
+        "null_tag_rate": 0.2381,
+        "exceeds_threshold": true
+      },
+      "summary_of_interest": {
+        "n_fields": 29,
+        "n_human_review": 0,
+        "n_null_tag": 0,
+        "n_off_vocabulary": 0,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 28,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "alternatives+themes": {
-        "n_fields": 16,
+        "n_fields": 58,
         "n_human_review": 0,
         "n_null_tag": 0,
-        "n_off_vocabulary": 0,
+        "n_off_vocabulary": 1,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 16,
+        "n_excluded_pre_judgement": 58,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "location": {
-        "n_fields": 8,
+        "n_fields": 29,
         "n_human_review": 0,
         "n_null_tag": 0,
         "n_off_vocabulary": 0,
         "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 8,
+        "n_excluded_pre_judgement": 29,
         "null_tag_rate": null,
         "exceeds_threshold": false
       },
       "key_people": {
-        "n_fields": 8,
-        "n_human_review": 8,
-        "n_null_tag": 5,
+        "n_fields": 29,
+        "n_human_review": 15,
+        "n_null_tag": 7,
         "n_off_vocabulary": 0,
-        "n_excluded_policy": 0,
-        "n_excluded_pre_judgement": 0,
-        "null_tag_rate": 0.625,
+        "n_excluded_policy": 1,
+        "n_excluded_pre_judgement": 13,
+        "null_tag_rate": 0.4667,
         "exceeds_threshold": true
       }
     },
-    "path": "/Users/gracegormley/Desktop/EIS Job/spring_pipeline/May25/mcal/artifacts/null_tag_monitor.json",
+    "path": "/home/aerithn/Projects/spring_pipeline/.claude/worktrees/claude-cli-backend/metadata_pipeline/mcal/artifacts/null_tag_monitor.json",
     "halt_condition": false
   }
 }

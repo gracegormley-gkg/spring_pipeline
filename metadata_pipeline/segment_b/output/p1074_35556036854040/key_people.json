@@ -1,0 +1,209 @@
+{
+  "_inputs": "e03ba37e6e8415d8",
+  "value": {
+    "agency_preparers": [],
+    "cooperating_agencies": [],
+    "consulted_entities": [
+      {
+        "name": "Task Force",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Task Force",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Other Federal Agencies",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Other Federal Agencies",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "State Agencies",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "State Agencies",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Crow Tribe",
+        "bucket": "consulted_entities",
+        "role": "tribe",
+        "evidence": [
+          {
+            "quote": "Crow Tribe",
+            "source_pages": [
+              "3"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "public_commenters": [],
+    "era_gate": {
+      "year": 1976,
+      "year_critic_verdict": null,
+      "field_human_review": true,
+      "cooperating_human_review": true,
+      "skip_cooperating_extraction": false,
+      "allow_cooperating_fallback": false,
+      "tags": [],
+      "reason": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "dependent_fields_config": {
+        "year": [
+          "key_people"
+        ]
+      }
+    },
+    "human_review": true,
+    "human_review_fields": {
+      "agency_preparers": false,
+      "cooperating_agencies": true,
+      "consulted_entities": false,
+      "public_commenters": false
+    },
+    "tags": [],
+    "notes": [
+      "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "No heading matched the cooperating-agency whitelist and the era gate suppressed the designation-check fallback; empty list + HUMAN_REVIEW.",
+      "No comments-received / response-to-comments / hearing-transcript heading found; empty list per MCAL_PLAN 3.10 step 5."
+    ],
+    "sources": {
+      "agency_preparers": {
+        "source": "consultation_chapter",
+        "sections": [],
+        "extractor_ok": true,
+        "n": 0
+      },
+      "cooperating_agencies": {
+        "source": "fallback_suppressed_by_era_gate",
+        "sections": [],
+        "human_review": true,
+        "fallback_answer": null,
+        "fallback_reasoning": null,
+        "note": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+        "n": 0
+      },
+      "consulted_entities": {
+        "source": "ceq_consultation_chapter",
+        "n": 4,
+        "extractor_ok": true,
+        "n_excluded_as_cooperating": 0
+      },
+      "public_commenters": {
+        "source": "no_comment_chapter",
+        "sections": [],
+        "human_review": false,
+        "n": 0,
+        "extractor_ok": null,
+        "note": "No comments-received / response-to-comments / hearing-transcript heading found; empty list per MCAL_PLAN 3.10 step 5."
+      }
+    },
+    "counts": {
+      "agency_preparers": 0,
+      "cooperating_agencies": 0,
+      "consulted_entities": 4,
+      "public_commenters": 0
+    },
+    "role_check_items": [
+      {
+        "item_id": "consulted_entities[0]",
+        "bucket": "consulted_entities",
+        "entity": "Task Force",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Task Force",
+        "source_pages": [
+          "12"
+        ],
+        "quote_verified": true,
+        "cited_passage": "Tribal Entrepreneurship\nIndividual Indian Entrepreneurship\n-\n_\n-\n_\n-\n-V\nIII-1\nNon-Indian Development\n_\n_\n-\n_\n_\n-V\nIII-1\nCooperative Effort or Partnership\n-\n-\n-\n-\n-V\nIII-1\nCHAPTER IX - CONSULTATION & COORDINATION WITH OTHERS\n_\n_\n-\n-\n_\n-\nIX-1\nConsultation in Preparation of this EIS\nTask Force\n-\n_\n-\nmba\n-\n_\nIX-1\nOther Federal Agencies\n_\n_\n_\nesim\n_\n_\nIX-1\nState Agencies\n-\n_\n_\n_\n***\n_\nIX-2\nCrow Tribe\n-\n_\n_\n_\n_\n-\nIX-2\nReview of Statement\n-\n-\n-\n-\n-\nIX-3\nCHAPTER X - REFERENCES\n_\n-\n_\n-\n_\nX-1\n*"
+      },
+      {
+        "item_id": "consulted_entities[1]",
+        "bucket": "consulted_entities",
+        "entity": "Other Federal Agencies",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Other Federal Agencies",
+        "source_pages": [
+          "12"
+        ],
+        "quote_verified": true,
+        "cited_passage": "Tribal Entrepreneurship\nIndividual Indian Entrepreneurship\n-\n_\n-\n_\n-\n-V\nIII-1\nNon-Indian Development\n_\n_\n-\n_\n_\n-V\nIII-1\nCooperative Effort or Partnership\n-\n-\n-\n-\n-V\nIII-1\nCHAPTER IX - CONSULTATION & COORDINATION WITH OTHERS\n_\n_\n-\n-\n_\n-\nIX-1\nConsultation in Preparation of this EIS\nTask Force\n-\n_\n-\nmba\n-\n_\nIX-1\nOther Federal Agencies\n_\n_\n_\nesim\n_\n_\nIX-1\nState Agencies\n-\n_\n_\n_\n***\n_\nIX-2\nCrow Tribe\n-\n_\n_\n_\n_\n-\nIX-2\nReview of Statement\n-\n-\n-\n-\n-\nIX-3\nCHAPTER X - REFERENCES\n_\n-\n_\n-\n_\nX-1\n*"
+      },
+      {
+        "item_id": "consulted_entities[2]",
+        "bucket": "consulted_entities",
+        "entity": "State Agencies",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "State Agencies",
+        "source_pages": [
+          "12"
+        ],
+        "quote_verified": true,
+        "cited_passage": "Tribal Entrepreneurship\nIndividual Indian Entrepreneurship\n-\n_\n-\n_\n-\n-V\nIII-1\nNon-Indian Development\n_\n_\n-\n_\n_\n-V\nIII-1\nCooperative Effort or Partnership\n-\n-\n-\n-\n-V\nIII-1\nCHAPTER IX - CONSULTATION & COORDINATION WITH OTHERS\n_\n_\n-\n-\n_\n-\nIX-1\nConsultation in Preparation of this EIS\nTask Force\n-\n_\n-\nmba\n-\n_\nIX-1\nOther Federal Agencies\n_\n_\n_\nesim\n_\n_\nIX-1\nState Agencies\n-\n_\n_\n_\n***\n_\nIX-2\nCrow Tribe\n-\n_\n_\n_\n_\n-\nIX-2\nReview of Statement\n-\n-\n-\n-\n-\nIX-3\nCHAPTER X - REFERENCES\n_\n-\n_\n-\n_\nX-1\n*"
+      },
+      {
+        "item_id": "consulted_entities[3]",
+        "bucket": "consulted_entities",
+        "entity": "Crow Tribe",
+        "claimed_role": "tribe",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Crow Tribe",
+        "source_pages": [
+          "3"
+        ],
+        "quote_verified": true,
+        "cited_passage": "SUMMARY\n(X) DRAFT () FINAL ENVIRONMENTAL STATEMENT\n\nDEPARTMENT OF THE INTERIOR, BUREAU OF INDIAN AFFAIRS, BILLINGS, MONTANA\n\n1. Type of Action (X) Administrative () Legislative\n2. Description of Action:\nThe specific action is reconsideration of approval of existing coal leases between the Crow tribe and Westmoreland Resources by the Secretary of the Interior. The proposed leases involve stripmining of coal reserves located in Tracts II and III, Crow Indian Ceded Area, Big Horn County, Montana. Three levels of development are analysed: (1) low level production of 19 million tons per year for transport by rail from the tracts according to the terms of the Amended Leases; (2) high level production of 26 million tons per year for transport by rail; and (3) 14 million tons per year for rail transport, plus 6.5 million tons per year for energy conversion at a hypothetical nearby facility.\n3. Summary of Environmental Impacts and Adverse Environmental Effects:\n(a) Mining and reclamation operations will change topographic and aesthetics characteristics of the land, will disrupt natural environmental systems including soils, vegetation and wildlife, will destroy existing shallow ground-water aquifers and adversely affect residual ground-water quality and quantity, will modify quality and quantity of surface waters from mined areas, and will stimulate increased demand for water for industrial and municipal uses. Mining will increase dust and noise levels, will displace surface uses including recreation, will create various safety hazards, may destroy unsurveyed archeological sites, and will increase traffic and congestion on area roads, necessitating up-grading.\n(b) Mining and reclamation will remove surface lands from agricultural use, will produce large tracts of disturbed lands, and will then cause lands to be transferred back to new uses with new levels of productivity as reclamation occurs. Coal reserves will be depleted, and food production will be disturbed or displaced.\n(c) Royalty and wage incomes received by the Crow Tribe will be available for investment, tribal development, or family income. Changes in Reservation life will be minimal, but municipal services in Hardin and Lodge Grass will be strained. \n(d) Employment for the Crow Indians and others will be increased.\n(e) If an energy conversion plant is constructed, its impacts would be in addition to the coal mining impacts. Air quality degradation would occur, along with significant social and economic changes as employment and population levels shift up and down during the life of the project. Such a plant would require importation of water via pipelines from existing or proposed reservoirs in the region, and additional land would be required for disposal of plant wastes."
+      }
+    ]
+  }
+}

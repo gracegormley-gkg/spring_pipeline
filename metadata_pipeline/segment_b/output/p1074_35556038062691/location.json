@@ -1,0 +1,1035 @@
+{
+  "_inputs": "5cc558541a9e5da7",
+  "value": {
+    "scope": "site",
+    "justification": "The EIS analyzes discrete Community Development Block Grant improvement projects (parks, streets, sewers, housing rehabilitation) within specific named neighborhoods of the City of San Jose, California.",
+    "classifier_source": "sonnet",
+    "sites": [
+      {
+        "name": "City of San Jose",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "COMMUNITY DEVELOPMENT BLOCK GRANT THREE YEAR PLAN JULY 1978 - JUNE 1981",
+            "source_pages": [
+              "1"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 37.348605,
+          "lon": -121.904328,
+          "bbox": [
+            -121.905814,
+            37.34791,
+            -121.902891,
+            37.349313
+          ],
+          "source": "nominatim",
+          "confidence": 0.45,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": "Santa Clara County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "City of San Jose, San Jose, CA",
+          "matched_name": "City of San Jos\u00e9 Employee Parking Lot, Guadalupe Parkway, Civic Center, Japantown, San Jose, Santa Clara County, California, 95110, United States",
+          "bbox_synthetic": false,
+          "importance": 0.0,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "poi_city_matches_document_city"
+        },
+        "geocode_note": "POI accepted on city agreement.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Backesto Park",
+        "admin_hierarchy": {
+          "poi": "Backesto Park",
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Page 8. Second paragraph under Backesto Park discussion",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 37.352483,
+          "lon": -121.884607,
+          "bbox": [
+            -121.886017,
+            37.350828,
+            -121.882818,
+            37.353651
+          ],
+          "source": "nominatim",
+          "confidence": 0.572,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": "Santa Clara County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Backesto Park, San Jose, CA",
+          "matched_name": "Backesto Park, 520, Luna Park, San Jose, Santa Clara County, California, 95113, United States",
+          "bbox_synthetic": false,
+          "importance": 0.243,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "poi_city_matches_document_city"
+        },
+        "geocode_note": "POI accepted on city agreement.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Olinder neighborhood",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Olinder",
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Santa Clara County Archeological Site #230 is located in the vicinity of the Olinder neighborhood",
+            "source_pages": [
+              "6"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 37.334337,
+          "lon": -121.866329,
+          "bbox": [
+            -121.868234,
+            37.331165,
+            -121.865169,
+            37.338101
+          ],
+          "source": "nominatim",
+          "confidence": 0.49,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": "Santa Clara County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "neighborhood",
+          "query": "Olinder, San Jose, CA",
+          "matched_name": "Selma Olinder Park, Little Portugal, San Jose, Santa Clara County, California, United States",
+          "bbox_synthetic": false,
+          "importance": 0.08,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "neighborhood",
+          "acceptance_reason": "bbox_contained_in_city",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted neighborhood; bbox contained in city.",
+        "levels_tried": [
+          "poi",
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Alviso",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "Alviso",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The Alviso National Register Historic District is adjacent to the Alviso Project Area.",
+            "source_pages": [
+              "6"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 61.066692,
+          "lon": -107.991707,
+          "bbox": [
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
+          },
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
+          "bbox_synthetic": false,
+          "importance": 0.908,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ]
+        },
+        "geocode_note": "No finer level passed bbox containment (city_not_in_state); accepted state.",
+        "levels_tried": [
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Alma Neighborhood Center",
+        "admin_hierarchy": {
+          "poi": "Alma Neighborhood Center",
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Page 83. Discussion of Alma Neighborhood Center under Public Facilities.",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 61.066692,
+          "lon": -107.991707,
+          "bbox": [
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
+          },
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
+          "bbox_synthetic": false,
+          "importance": 0.908,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ]
+        },
+        "geocode_note": "No finer level passed bbox containment (city_not_in_state); accepted state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Alma CNRA",
+        "admin_hierarchy": {
+          "poi": "Alma CNRA",
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "Discussion under Alma CNRA to read",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 61.066692,
+          "lon": -107.991707,
+          "bbox": [
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
+          },
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
+          "bbox_synthetic": false,
+          "importance": 0.908,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ]
+        },
+        "geocode_note": "No finer level passed bbox containment (city_not_in_state); accepted state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Plata Arroyo Park",
+        "admin_hierarchy": {
+          "poi": "Plata Arroyo Park",
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "No EIR has been prepared on the development of Plata Arroyo Park.",
+            "source_pages": [
+              "5"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 37.357125,
+          "lon": -121.858632,
+          "bbox": [
+            -121.860466,
+            37.35624,
+            -121.855697,
+            37.358012
+          ],
+          "source": "nominatim",
+          "confidence": 0.49,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": "Santa Clara County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "poi",
+          "query": "Plata Arroyo Park, San Jose, CA",
+          "matched_name": "Plata Arroyo Park, Little Portugal, San Jose, Santa Clara County, California, 95116, United States",
+          "bbox_synthetic": false,
+          "importance": 0.08,
+          "confident": false,
+          "stack": "reduced",
+          "accepted_level": "poi",
+          "acceptance_reason": "poi_city_matches_document_city"
+        },
+        "geocode_note": "POI accepted on city agreement.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Gardner CNRA",
+        "admin_hierarchy": {
+          "poi": "Gardner CNRA",
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "These minor impacts would occur during construction of street and sewer improvements taking place in the Gardner and Alviso CNRA's.",
+            "source_pages": [
+              "24"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 61.066692,
+          "lon": -107.991707,
+          "bbox": [
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
+          },
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
+          "bbox_synthetic": false,
+          "importance": 0.908,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ]
+        },
+        "geocode_note": "No finer level passed bbox containment (city_not_in_state); accepted state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Alviso CNRA",
+        "admin_hierarchy": {
+          "poi": "Alviso CNRA",
+          "neighborhood": null,
+          "city": "Alviso",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "construction of street and sewer improvements taking place in the Gardner and Alviso CNRA's",
+            "source_pages": [
+              "24"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 61.066692,
+          "lon": -107.991707,
+          "bbox": [
+            -141.00275,
+            41.67656,
+            -52.323766,
+            83.336213
+          ],
+          "source": "nominatim",
+          "confidence": 0.85,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": null,
+            "county": null,
+            "state": null,
+            "country": "Canada"
+          },
+          "level": "state",
+          "query": "CA",
+          "matched_name": "Canada",
+          "bbox_synthetic": false,
+          "importance": 0.908,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "state",
+          "acceptance_reason": "no_level_passed_containment",
+          "failed_containment_checks": [
+            "city_not_in_state"
+          ]
+        },
+        "geocode_note": "No finer level passed bbox containment (city_not_in_state); accepted state.",
+        "levels_tried": [
+          "poi",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "Alum Rock",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": "Alum Rock",
+          "city": "San Jose",
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "primary",
+        "evidence": [
+          {
+            "quote": "The principal freeways serving the Alum Rock and Central Planning areas are U.S. 101 and Interstate 280 and 680.",
+            "source_pages": [
+              "21"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": {
+          "lat": 37.369642,
+          "lon": -121.824366,
+          "bbox": [
+            -121.842074,
+            37.354256,
+            -121.812157,
+            37.381351
+          ],
+          "source": "nominatim",
+          "confidence": 0.658,
+          "admin_hierarchy": {
+            "poi": null,
+            "neighborhood": null,
+            "city": "San Jose",
+            "county": "Santa Clara County",
+            "state": "California",
+            "country": "United States"
+          },
+          "level": "neighborhood",
+          "query": "Alum Rock, San Jose, CA",
+          "matched_name": "Alum Rock, San Jose, Santa Clara County, California, United States",
+          "bbox_synthetic": false,
+          "importance": 0.417,
+          "confident": true,
+          "stack": "reduced",
+          "accepted_level": "neighborhood",
+          "acceptance_reason": "bbox_contained_in_city",
+          "failed_containment_checks": []
+        },
+        "geocode_note": "Accepted neighborhood; bbox contained in city.",
+        "levels_tried": [
+          "neighborhood",
+          "city",
+          "state"
+        ]
+      },
+      {
+        "name": "County of San Diego",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": "San Diego",
+          "state": "CA",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "MEMORANDUM OF UNDERSTANDING RE: COUNTY OF SAN DIEGO Application for Federal Assistance under the Community Development Block Grant Program",
+            "source_pages": [
+              "7"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Bay Area",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "since the Bay Area has been designated as a nonattainment area for CO, and O.",
+            "source_pages": [
+              "12"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      },
+      {
+        "name": "Santa Clara Valley",
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": "CA",
+          "country": null
+        },
+        "role": "reference",
+        "evidence": [
+          {
+            "quote": "The major excess area is the Santa Clara Valley, centered on San Jose and extending to Sunnyvale.",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ],
+        "geocode": null,
+        "geocode_note": "",
+        "levels_tried": []
+      }
+    ],
+    "geocoded": [
+      {
+        "lat": 37.348605,
+        "lon": -121.904328,
+        "bbox": [
+          -121.905814,
+          37.34791,
+          -121.902891,
+          37.349313
+        ],
+        "source": "nominatim",
+        "confidence": 0.45,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": "Santa Clara County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "City of San Jose, San Jose, CA",
+        "matched_name": "City of San Jos\u00e9 Employee Parking Lot, Guadalupe Parkway, Civic Center, Japantown, San Jose, Santa Clara County, California, 95110, United States",
+        "bbox_synthetic": false,
+        "importance": 0.0,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "poi_city_matches_document_city",
+        "site_name": "City of San Jose",
+        "role": "primary"
+      },
+      {
+        "lat": 37.352483,
+        "lon": -121.884607,
+        "bbox": [
+          -121.886017,
+          37.350828,
+          -121.882818,
+          37.353651
+        ],
+        "source": "nominatim",
+        "confidence": 0.572,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": "Santa Clara County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Backesto Park, San Jose, CA",
+        "matched_name": "Backesto Park, 520, Luna Park, San Jose, Santa Clara County, California, 95113, United States",
+        "bbox_synthetic": false,
+        "importance": 0.243,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "poi_city_matches_document_city",
+        "site_name": "Backesto Park",
+        "role": "primary"
+      },
+      {
+        "lat": 37.334337,
+        "lon": -121.866329,
+        "bbox": [
+          -121.868234,
+          37.331165,
+          -121.865169,
+          37.338101
+        ],
+        "source": "nominatim",
+        "confidence": 0.49,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": "Santa Clara County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "neighborhood",
+        "query": "Olinder, San Jose, CA",
+        "matched_name": "Selma Olinder Park, Little Portugal, San Jose, Santa Clara County, California, United States",
+        "bbox_synthetic": false,
+        "importance": 0.08,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "neighborhood",
+        "acceptance_reason": "bbox_contained_in_city",
+        "failed_containment_checks": [],
+        "site_name": "Olinder neighborhood",
+        "role": "primary"
+      },
+      {
+        "lat": 61.066692,
+        "lon": -107.991707,
+        "bbox": [
+          -141.00275,
+          41.67656,
+          -52.323766,
+          83.336213
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": "Canada"
+        },
+        "level": "state",
+        "query": "CA",
+        "matched_name": "Canada",
+        "bbox_synthetic": false,
+        "importance": 0.908,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "state",
+        "acceptance_reason": "no_level_passed_containment",
+        "failed_containment_checks": [
+          "city_not_in_state"
+        ],
+        "site_name": "Alviso",
+        "role": "primary"
+      },
+      {
+        "lat": 61.066692,
+        "lon": -107.991707,
+        "bbox": [
+          -141.00275,
+          41.67656,
+          -52.323766,
+          83.336213
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": "Canada"
+        },
+        "level": "state",
+        "query": "CA",
+        "matched_name": "Canada",
+        "bbox_synthetic": false,
+        "importance": 0.908,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "state",
+        "acceptance_reason": "no_level_passed_containment",
+        "failed_containment_checks": [
+          "city_not_in_state"
+        ],
+        "site_name": "Alma Neighborhood Center",
+        "role": "primary"
+      },
+      {
+        "lat": 61.066692,
+        "lon": -107.991707,
+        "bbox": [
+          -141.00275,
+          41.67656,
+          -52.323766,
+          83.336213
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": "Canada"
+        },
+        "level": "state",
+        "query": "CA",
+        "matched_name": "Canada",
+        "bbox_synthetic": false,
+        "importance": 0.908,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "state",
+        "acceptance_reason": "no_level_passed_containment",
+        "failed_containment_checks": [
+          "city_not_in_state"
+        ],
+        "site_name": "Alma CNRA",
+        "role": "primary"
+      },
+      {
+        "lat": 37.357125,
+        "lon": -121.858632,
+        "bbox": [
+          -121.860466,
+          37.35624,
+          -121.855697,
+          37.358012
+        ],
+        "source": "nominatim",
+        "confidence": 0.49,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": "Santa Clara County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "poi",
+        "query": "Plata Arroyo Park, San Jose, CA",
+        "matched_name": "Plata Arroyo Park, Little Portugal, San Jose, Santa Clara County, California, 95116, United States",
+        "bbox_synthetic": false,
+        "importance": 0.08,
+        "confident": false,
+        "stack": "reduced",
+        "accepted_level": "poi",
+        "acceptance_reason": "poi_city_matches_document_city",
+        "site_name": "Plata Arroyo Park",
+        "role": "primary"
+      },
+      {
+        "lat": 61.066692,
+        "lon": -107.991707,
+        "bbox": [
+          -141.00275,
+          41.67656,
+          -52.323766,
+          83.336213
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": "Canada"
+        },
+        "level": "state",
+        "query": "CA",
+        "matched_name": "Canada",
+        "bbox_synthetic": false,
+        "importance": 0.908,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "state",
+        "acceptance_reason": "no_level_passed_containment",
+        "failed_containment_checks": [
+          "city_not_in_state"
+        ],
+        "site_name": "Gardner CNRA",
+        "role": "primary"
+      },
+      {
+        "lat": 61.066692,
+        "lon": -107.991707,
+        "bbox": [
+          -141.00275,
+          41.67656,
+          -52.323766,
+          83.336213
+        ],
+        "source": "nominatim",
+        "confidence": 0.85,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": null,
+          "county": null,
+          "state": null,
+          "country": "Canada"
+        },
+        "level": "state",
+        "query": "CA",
+        "matched_name": "Canada",
+        "bbox_synthetic": false,
+        "importance": 0.908,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "state",
+        "acceptance_reason": "no_level_passed_containment",
+        "failed_containment_checks": [
+          "city_not_in_state"
+        ],
+        "site_name": "Alviso CNRA",
+        "role": "primary"
+      },
+      {
+        "lat": 37.369642,
+        "lon": -121.824366,
+        "bbox": [
+          -121.842074,
+          37.354256,
+          -121.812157,
+          37.381351
+        ],
+        "source": "nominatim",
+        "confidence": 0.658,
+        "admin_hierarchy": {
+          "poi": null,
+          "neighborhood": null,
+          "city": "San Jose",
+          "county": "Santa Clara County",
+          "state": "California",
+          "country": "United States"
+        },
+        "level": "neighborhood",
+        "query": "Alum Rock, San Jose, CA",
+        "matched_name": "Alum Rock, San Jose, Santa Clara County, California, United States",
+        "bbox_synthetic": false,
+        "importance": 0.417,
+        "confident": true,
+        "stack": "reduced",
+        "accepted_level": "neighborhood",
+        "acceptance_reason": "bbox_contained_in_city",
+        "failed_containment_checks": [],
+        "site_name": "Alum Rock",
+        "role": "primary"
+      }
+    ],
+    "textual_location": "Bay Area",
+    "corridor": false,
+    "corridor_endpoints": null,
+    "tags": [
+      "T07_geocode_wrong_specificity"
+    ],
+    "human_review": false,
+    "notes": [
+      "3 non-primary site(s) retained but excluded from geocoding per MCAL_PLAN 3.9 step 3.",
+      "Reduced geocoder stack (Census + Nominatim only): PAD-US, GNIS or MAPBOX_TOKEN unavailable. The location bucket is gated to HUMAN_REVIEW in this mode (MCAL_PLAN 3.9a)."
+    ],
+    "geocoder_stack": "reduced",
+    "reduced_mode": true,
+    "hop_stats": {
+      "attempts": {
+        "census": 30,
+        "nominatim": 30
+      },
+      "hits": {
+        "nominatim": 25
+      },
+      "errors": {},
+      "skipped": {},
+      "hit_rates": {
+        "census": 0.0,
+        "nominatim": 0.833
+      }
+    },
+    "geocoder_assets": {
+      "stack": "reduced",
+      "precheck_missing": [
+        "MAPBOX_TOKEN"
+      ],
+      "gate_all_to_human": true
+    },
+    "site_extraction_meta": {
+      "project_area_section": null,
+      "extractor_ok": true,
+      "stated_region": "Bay Area",
+      "llm_corridor_endpoints": {
+        "from": null,
+        "to": null,
+        "via": null
+      },
+      "n_sites": 13,
+      "n_primary": 10
+    }
+  }
+}

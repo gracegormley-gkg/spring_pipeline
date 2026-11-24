@@ -1,0 +1,275 @@
+{
+  "_inputs": "6601593e00e0c89c",
+  "value": {
+    "agency_preparers": [],
+    "cooperating_agencies": [],
+    "consulted_entities": [
+      {
+        "name": "United States Environmental Protection Agency",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "The United States Environmental Protection Agency has advised that the 2,4D herbicide proposed use is registered for the control of wild hemp and can be used on ditch banks as well as other infested acreage.",
+            "source_pages": [
+              "16"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Cooperative Extension Service, State of Indiana, Purdue University",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "The Cooperative Extension Service, State of Indiana, Purdue University advised that the program, under the control of one agency far outweighs large indiscriminate individual herbicide application.",
+            "source_pages": [
+              "16"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Professor Knake of the Agronomy Department, University of Illinois",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "Professor Knake of the Agronomy Department, University of Illinois, suggests that precautions should be taken to avoid or at least minimize the possibility of 2,4D getting into the drainage ditches.",
+            "source_pages": [
+              "16"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "The United States Department of Agriculture",
+        "bucket": "consulted_entities",
+        "role": "consulted_agency",
+        "evidence": [
+          {
+            "quote": "The United States Department of Agriculture had no comments to make on the Draft Environmental Statement.",
+            "source_pages": [
+              "17"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "Sheldon Meyers, Director Office of Federal Activities",
+        "bucket": "consulted_entities",
+        "role": "recipient_of_draft",
+        "evidence": [
+          {
+            "quote": "We have reviewed the U.S. Department of Justice's draft environmental impact statement for the eradication of marijuana in Pulaski County, Indiana.",
+            "source_pages": [
+              "18"
+            ],
+            "quote_verified": true
+          }
+        ]
+      },
+      {
+        "name": "T. C. BYERLY",
+        "bucket": "consulted_entities",
+        "role": "recipient_of_draft",
+        "evidence": [
+          {
+            "quote": "We have examined the draft environmental statement for the $3,000.00 grant to spray marijuana fields in Pulaski County",
+            "source_pages": [
+              "19"
+            ],
+            "quote_verified": true
+          }
+        ]
+      }
+    ],
+    "public_commenters": [],
+    "era_gate": {
+      "year": 1972,
+      "year_critic_verdict": null,
+      "field_human_review": true,
+      "cooperating_human_review": true,
+      "skip_cooperating_extraction": false,
+      "allow_cooperating_fallback": false,
+      "tags": [],
+      "reason": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "dependent_fields_config": {
+        "year": [
+          "key_people"
+        ]
+      }
+    },
+    "human_review": true,
+    "human_review_fields": {
+      "agency_preparers": false,
+      "cooperating_agencies": true,
+      "consulted_entities": false,
+      "public_commenters": false
+    },
+    "tags": [],
+    "notes": [
+      "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+      "No heading matched the cooperating-agency whitelist and the era gate suppressed the designation-check fallback; empty list + HUMAN_REVIEW.",
+      "No comments-received / response-to-comments / hearing-transcript heading found; empty list per MCAL_PLAN 3.10 step 5."
+    ],
+    "sources": {
+      "agency_preparers": {
+        "source": "consultation_chapter",
+        "sections": [],
+        "extractor_ok": true,
+        "n": 0
+      },
+      "cooperating_agencies": {
+        "source": "fallback_suppressed_by_era_gate",
+        "sections": [],
+        "human_review": true,
+        "fallback_answer": null,
+        "fallback_reasoning": null,
+        "note": "year Critic verdict MISSING is not in ('PASS', 'PASS_WITH_NOTE'); key_people -> HUMAN_REVIEW unconditionally via the dependent-field cascade (settings.DEPENDENT_FIELDS). The era is unknown, so the designation-check fallback is suppressed; a whitelisted heading is still honoured.",
+        "n": 0
+      },
+      "consulted_entities": {
+        "source": "ceq_consultation_chapter",
+        "n": 6,
+        "extractor_ok": true,
+        "n_excluded_as_cooperating": 0
+      },
+      "public_commenters": {
+        "source": "no_comment_chapter",
+        "sections": [],
+        "human_review": false,
+        "n": 0,
+        "extractor_ok": null,
+        "note": "No comments-received / response-to-comments / hearing-transcript heading found; empty list per MCAL_PLAN 3.10 step 5."
+      }
+    },
+    "counts": {
+      "agency_preparers": 0,
+      "cooperating_agencies": 0,
+      "consulted_entities": 6,
+      "public_commenters": 0
+    },
+    "role_check_items": [
+      {
+        "item_id": "consulted_entities[0]",
+        "bucket": "consulted_entities",
+        "entity": "United States Environmental Protection Agency",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "The United States Environmental Protection Agency has advised that the 2,4D herbicide proposed use is registered for the control of wild hemp and can be used on ditch banks as well as other infested acreage.",
+        "source_pages": [
+          "16"
+        ],
+        "quote_verified": true,
+        "cited_passage": "A helicopter will be used on a windless (0-10 miles per hour) day so that there will be little if any drift of the spray. Spraying will be done beginning at 5:00 a.m. If wind reaches 7 miles per hour a check will be made of the direction of the spray to assure that it is being sprayed in the right location. If wind reaches 10 miles per hour, spraying will not be continued.\nA helicopter has the advantage of low altitude flying which will allow more precise control of the chemical, thus reducing environmental impacts, a more efficient use of the herbicide, and less hazard to the aircraft and its operator.\nVIII. Consultation and Coordination\nThe United States Environmental Protection Agency has advised that the 2,4D herbicide proposed use is registered for the control of wild hemp and can be used on ditch banks as well as other infested acreage. They advised that the program will have no serious impact on the environment.\nThe Cooperative Extension Service, State of Indiana, Purdue University advised that the program, under the control of one agency far outweighs large indiscriminate individual herbicide application. The Extension Service also advised that the use of granulars eliminates the danger of spray mist settling into the drainage ditches or damaging crops.\nProfessor Knake of the Agronomy Department, University of Illinois, suggests that precautions should be taken to avoid or at least minimize the possibility of 2,4D getting into the drainage ditches. He advised that the firm selected to spray the fields has done work previously for the Chicago Metropolitan Sanitary District and the work of this company was well accepted."
+      },
+      {
+        "item_id": "consulted_entities[1]",
+        "bucket": "consulted_entities",
+        "entity": "Cooperative Extension Service, State of Indiana, Purdue University",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "The Cooperative Extension Service, State of Indiana, Purdue University advised that the program, under the control of one agency far outweighs large indiscriminate individual herbicide application.",
+        "source_pages": [
+          "16"
+        ],
+        "quote_verified": true,
+        "cited_passage": "A helicopter will be used on a windless (0-10 miles per hour) day so that there will be little if any drift of the spray. Spraying will be done beginning at 5:00 a.m. If wind reaches 7 miles per hour a check will be made of the direction of the spray to assure that it is being sprayed in the right location. If wind reaches 10 miles per hour, spraying will not be continued.\nA helicopter has the advantage of low altitude flying which will allow more precise control of the chemical, thus reducing environmental impacts, a more efficient use of the herbicide, and less hazard to the aircraft and its operator.\nVIII. Consultation and Coordination\nThe United States Environmental Protection Agency has advised that the 2,4D herbicide proposed use is registered for the control of wild hemp and can be used on ditch banks as well as other infested acreage. They advised that the program will have no serious impact on the environment.\nThe Cooperative Extension Service, State of Indiana, Purdue University advised that the program, under the control of one agency far outweighs large indiscriminate individual herbicide application. The Extension Service also advised that the use of granulars eliminates the danger of spray mist settling into the drainage ditches or damaging crops.\nProfessor Knake of the Agronomy Department, University of Illinois, suggests that precautions should be taken to avoid or at least minimize the possibility of 2,4D getting into the drainage ditches. He advised that the firm selected to spray the fields has done work previously for the Chicago Metropolitan Sanitary District and the work of this company was well accepted."
+      },
+      {
+        "item_id": "consulted_entities[2]",
+        "bucket": "consulted_entities",
+        "entity": "Professor Knake of the Agronomy Department, University of Illinois",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "Professor Knake of the Agronomy Department, University of Illinois, suggests that precautions should be taken to avoid or at least minimize the possibility of 2,4D getting into the drainage ditches.",
+        "source_pages": [
+          "16"
+        ],
+        "quote_verified": true,
+        "cited_passage": "A helicopter will be used on a windless (0-10 miles per hour) day so that there will be little if any drift of the spray. Spraying will be done beginning at 5:00 a.m. If wind reaches 7 miles per hour a check will be made of the direction of the spray to assure that it is being sprayed in the right location. If wind reaches 10 miles per hour, spraying will not be continued.\nA helicopter has the advantage of low altitude flying which will allow more precise control of the chemical, thus reducing environmental impacts, a more efficient use of the herbicide, and less hazard to the aircraft and its operator.\nVIII. Consultation and Coordination\nThe United States Environmental Protection Agency has advised that the 2,4D herbicide proposed use is registered for the control of wild hemp and can be used on ditch banks as well as other infested acreage. They advised that the program will have no serious impact on the environment.\nThe Cooperative Extension Service, State of Indiana, Purdue University advised that the program, under the control of one agency far outweighs large indiscriminate individual herbicide application. The Extension Service also advised that the use of granulars eliminates the danger of spray mist settling into the drainage ditches or damaging crops.\nProfessor Knake of the Agronomy Department, University of Illinois, suggests that precautions should be taken to avoid or at least minimize the possibility of 2,4D getting into the drainage ditches. He advised that the firm selected to spray the fields has done work previously for the Chicago Metropolitan Sanitary District and the work of this company was well accepted."
+      },
+      {
+        "item_id": "consulted_entities[3]",
+        "bucket": "consulted_entities",
+        "entity": "The United States Department of Agriculture",
+        "claimed_role": "consulted_agency",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "The United States Department of Agriculture had no comments to make on the Draft Environmental Statement.",
+        "source_pages": [
+          "17"
+        ],
+        "quote_verified": true,
+        "cited_passage": "The United States Department of Agriculture had no comments to make on the Draft Environmental Statement."
+      },
+      {
+        "item_id": "consulted_entities[4]",
+        "bucket": "consulted_entities",
+        "entity": "Sheldon Meyers, Director Office of Federal Activities",
+        "claimed_role": "recipient_of_draft",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "We have reviewed the U.S. Department of Justice's draft environmental impact statement for the eradication of marijuana in Pulaski County, Indiana.",
+        "source_pages": [
+          "18"
+        ],
+        "quote_verified": true,
+        "cited_passage": "UNITED STATES ENVIRONMENTAL PROTECTION AGENCY WASHINGTON, D.C. 20460\nMAY 4 1972\nMr. Thomas J. Madden\nActing Assistant Administrator\nOffice of the General Counsel\nU.S. Department of Justice\nLaw Enforcement Assistance Administration\nWashington, D.C. 20530\nDear Mr. Madden:\nWe have reviewed the U.S. Department of Justice's draft environmental impact statement for the eradication of marijuana in Pulaski County, Indiana. We recognize the urgency of the situation and we realize that treatment with a herbicide may be the best answer for the control of this weed infestation. The 2,4-D herbicide proposed for use is registered for the control of wild hemp and can be used on ditch banks as well as other infested acreage. The use of a commercial concern for application of this material insures that proper precautions will be followed.\nWe feel that the proposed eradication program will have no serious impact on the environment.\nWe thank you for the opportunity to review this draft statement and ask that you send us five copies of the final statement.\nSincerely yours,\nSheldon Meyers, Director Office of Federal Activities\nSheldon Mergere"
+      },
+      {
+        "item_id": "consulted_entities[5]",
+        "bucket": "consulted_entities",
+        "entity": "T. C. BYERLY",
+        "claimed_role": "recipient_of_draft",
+        "question": "Is this entity described in the cited passage as (a) a formally-designated cooperating agency under NEPA 40 CFR 1501.8 (or its predecessor CEQ guidance), (b) a public commenter, or (c) neither?",
+        "options": {
+          "a": "formally-designated cooperating agency",
+          "b": "public commenter",
+          "c": "neither"
+        },
+        "expected_answer": "c",
+        "evidence_quote": "We have examined the draft environmental statement for the $3,000.00 grant to spray marijuana fields in Pulaski County",
+        "source_pages": [
+          "19"
+        ],
+        "quote_verified": true,
+        "cited_passage": "DEPARTMENT OF AGRICULTURE \nWASHINGTON, D. C. 20250\nMay 3, 1972\n5 mult 1972\nMr. Thomas J. Madden\nActing Assistant Administrator\nOffice of General Counsel\nU. S. Department of Justice\nLaw Enforcement Assistance Administration\nWashington, D.C. 20530\nDear Mr. Madden:\nWe have examined the draft environmental statement for the $3,000.00 grant to spray marijuana fields in Pulaski County,\n\nIndiana. We have no comments.\nSincerely,\nT. C. BYERLY\nCoordinator, Environmental\nQuality Activities\nCHARLE OF THE CHARLES OF THE CHARLES"
+      }
+    ]
+  }
+}

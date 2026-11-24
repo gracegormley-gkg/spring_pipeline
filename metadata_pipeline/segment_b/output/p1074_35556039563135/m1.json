@@ -1,0 +1,109 @@
+{
+  "title": {
+    "value": "Lincoln Hwy upgrade from Cicero Ave. to Chicago Road, Cook County : environmental impact statement.",
+    "confidence": "high",
+    "sources": [
+      "inventory index (MARC 245$ab)"
+    ]
+  },
+  "year": {
+    "value": 1976,
+    "confidence": "high",
+    "sources": [
+      "NUL",
+      "regex (first 3 pages)"
+    ],
+    "note": "NUL=1972 disagrees with regex=1976 \u2014 flag",
+    "adjudication": {
+      "year": 1976,
+      "source_type": "signature",
+      "confidence": "high",
+      "candidates": [
+        {
+          "year": 1976,
+          "count": 4,
+          "pages": [
+            1,
+            2,
+            4,
+            6
+          ],
+          "source_types": [
+            "signature",
+            "cover"
+          ],
+          "best_source": "signature"
+        },
+        {
+          "year": 1973,
+          "count": 2,
+          "pages": [
+            29,
+            30
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        },
+        {
+          "year": 1969,
+          "count": 1,
+          "pages": [
+            29
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        },
+        {
+          "year": 1974,
+          "count": 1,
+          "pages": [
+            28
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        },
+        {
+          "year": 1995,
+          "count": 1,
+          "pages": [
+            30
+          ],
+          "source_types": [
+            "body"
+          ],
+          "best_source": "body"
+        }
+      ],
+      "evidence_quote": "DEPARTMENT OF TRANSPORTATION FEDERAL HIGHWAY ADMINISTRATION DATE: DEC 3 1976 Illinois - Section 4(f) Determination for the SUBJECT Reconstruction of U.S. Route 30",
+      "note": "disagrees_with_m1:1972; Three independent signature-block dates all read 1976, making this the highest-priority and unambiguous publication year."
+    },
+    "m1_value": 1972,
+    "source_type": "signature"
+  },
+  "eis_type": {
+    "value": "ROD",
+    "confidence": "medium",
+    "sources": [
+      "Sonnet (first 2 pages)"
+    ],
+    "evidence": "Section 4(f) Determination...it is our finding that (1) there are no feasible and prudent alternatives",
+    "regex_hits": [],
+    "regex_label": null,
+    "selection_rule": "earliest match in first page"
+  },
+  "lead_agency": {
+    "value": [
+      "Federal Highway Administration"
+    ],
+    "confidence": "high",
+    "sources": [
+      "NUL"
+    ]
+  }
+}
